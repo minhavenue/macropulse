@@ -202,7 +202,9 @@ def run_derived(ind, entries, prev_latest, today, stale_days, now_s):
     except KeyError as e:
         inputs, series = [str(e)], []
     entry.update({"fetchedAt": now_s, "method": "derived", "derivedFrom": inputs, "errors": [],
-                  "source": "Tính từ: " + ", ".join(entries[i]["name"] for i in inputs if i in entries),
+                  "source": "Tính từ: " + ", ".join(entries[i]["name"] for i in inputs if i in entries)
+                  + (" (không chính thức)" if any("không chính thức" in (entries[i].get("source") or "")
+                                                  for i in inputs if i in entries) else ""),
                   "url": None})
     if not series:
         entry.update({"value": None, "asOf": None, "status": "error", "reasons": ["thiếu số đầu vào để tính"],

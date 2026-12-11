@@ -1,5 +1,5 @@
 {
-  "_huong_dan": "Số nhập tay cho chỉ số không có nguồn tự động. Mỗi mục BẮT BUỘC có: value (số), asOf (ngày số liệu áp dụng, YYYY-MM-DD), source (tên nguồn), url (link mở được). Không đủ thì bộ thu thập bỏ qua và báo lỗi. Tùy chọn: note, enteredAt, history [[ngày, số], ...]. Không bịa số: chưa có nguồn thì để trống.",
+  "_huong_dan": "Số nhập tay cho chỉ số không có nguồn tự động. Mỗi mục BẮT BUỘC có: value (số), asOf (ngày số liệu áp dụng, YYYY-MM-DD), source (tên nguồn), url (link mở được). Không đủ thì bộ thu thập bỏ qua và báo lỗi. Tùy chọn: note, enteredAt, history [[ngày, số], ...], unofficial: true (nguồn là báo/trang tổng hợp, không phải cơ quan công bố gốc -> hiện nhãn \"(không chính thức)\"). Không bịa số: chưa có nguồn thì để trống.",
   "entries": {
     "fed_dots_hikes_next_year": {
       "value": 2,
@@ -7,6 +7,7 @@
       "source": "Central Banking – dot plot FOMC 9/12/2026",
       "url": "https://www.centralbanking.com/node/7978186",
       "note": "Trung vị dot plot: thêm 2 lần tăng trong năm 2027",
+      "unofficial": true,
       "enteredAt": "2026-12-11"
     },
     "boj_rate": {
@@ -15,6 +16,7 @@
       "source": "investinglive (dẫn Kyodo)",
       "url": "https://investinglive.com/central-banks/boj-tells-tokyo-it-will-lift-rates-to-1-5-next-week-with-2-in-sight-by-june/",
       "note": "Lãi suất trước cuộc họp 17–18/12/2026; thị trường chờ tăng lên 1,5%",
+      "unofficial": true,
       "enteredAt": "2026-12-11"
     },
     "wb_vn_gdp_forecast": {
@@ -22,6 +24,7 @@
       "asOf": "2026-12-09",
       "source": "VIR – World Bank nâng dự báo GDP Việt Nam 2026",
       "url": "https://vir.com.vn/world-bank-raises-vietnam-growth-forecast-to-92-per-cent-166923.html",
+      "unofficial": true,
       "enteredAt": "2026-12-11"
     }
   },

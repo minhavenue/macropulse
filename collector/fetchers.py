@@ -361,19 +361,19 @@ def _vnd_rows(endpoint, code, datefield, ctx):
 def vnd_index(p, ctx):
     rows = _vnd_rows("vnmarket_prices", p["code"], "date", ctx)
     series = [(r["date"], r.get(p["field"])) for r in rows]
-    return _result(series, "https://dstock.vndirect.com.vn/", "VNDirect (dữ liệu sàn HOSE)")
+    return _result(series, "https://dstock.vndirect.com.vn/", "VNDirect – dữ liệu sàn HOSE (không chính thức)")
 
 
 def vnd_stock(p, ctx):
     rows = _vnd_rows("stock_prices", p["code"], "date", ctx)
     series = [(r["date"], r.get("close")) for r in rows]
-    return _result(series, f"https://dstock.vndirect.com.vn/tong-quan/{p['code']}", "VNDirect (dữ liệu sàn)")
+    return _result(series, f"https://dstock.vndirect.com.vn/tong-quan/{p['code']}", "VNDirect – dữ liệu sàn (không chính thức)")
 
 
 def vnd_foreign(p, ctx):
     rows = _vnd_rows("foreigns", p["code"], "tradingDate", ctx)
     series = [(r["tradingDate"], r["netVal"] / 1e9) for r in rows if r.get("netVal") is not None]
-    return _result(series, "https://dstock.vndirect.com.vn/", "VNDirect (giao dịch khối ngoại)")
+    return _result(series, "https://dstock.vndirect.com.vn/", "VNDirect – giao dịch khối ngoại (không chính thức)")
 
 
 def vci_index(p, ctx):
@@ -483,7 +483,8 @@ def manual(p, ctx):
     if not url.startswith("http") or not re.match(r"\d{4}-\d{2}-\d{2}$", asof) or not src:
         raise FetchError("nhập tay thiếu link, ngày (YYYY-MM-DD) hoặc tên nguồn")
     series = [(d, v) for d, v in e.get("history", [])] + [(asof, float(e["value"]))]
-    r = _result(series, url, src + " (nhập tay)", asof, e.get("note", ""))
+    tag = " (nhập tay, không chính thức)" if e.get("unofficial") else " (nhập tay)"
+    r = _result(series, url, src + tag, asof, e.get("note", ""))
     r["method"] = "manual"
     return r
 

@@ -18,7 +18,7 @@ VN_TZ = timezone(timedelta(hours=7))
 USABLE = ("ok", "manual", "stale")
 OPS = {">": lambda a, b: a > b, "<": lambda a, b: a < b, ">=": lambda a, b: a >= b, "<=": lambda a, b: a <= b}
 DISCLAIMER = ("Nhận định sinh tự động theo quy tắc cố định từ số liệu công khai, chỉ để tham khảo. "
-              "Không phải tư vấn đầu tư cá nhân; tự chịu trách nhiệm với quyết định của mình.")
+              "Không phải tư vấn đầu tư cá nhân.")
 
 
 # ---------------- tiện ích ----------------
