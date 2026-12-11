@@ -1,21 +1,21 @@
 {
- "generatedAt": "2026-12-11 17:34",
- "dataGeneratedAt": "2026-12-11 17:34",
+ "generatedAt": "2026-12-11 19:20",
+ "dataGeneratedAt": "2026-12-11 19:20",
  "overrides": {},
- "headline": "Chỉ số vĩ mô tổng hợp 53,8/100 – Trung tính. 0 cảnh báo nguy hiểm, 4 cảnh báo chú ý. Kịch bản có xác suất cao nhất: Cơ sở: thắt chặt kéo dài, không đổ vỡ (55%).",
+ "headline": "Chỉ số vĩ mô tổng hợp 54,3/100 – Trung tính. 0 cảnh báo nguy hiểm, 4 cảnh báo chú ý. Kịch bản có xác suất cao nhất: Cơ sở: thắt chặt kéo dài, không đổ vỡ (55%).",
  "overall": {
-  "score": 53.8,
+  "score": 54.3,
   "label": "Trung tính"
  },
  "assets": {
   "vn_equity": {
    "id": "vn_equity",
    "title": "Chứng khoán Việt Nam",
-   "macro": 50.4,
+   "macro": 50.8,
    "macroCoverage": 0.87,
    "market": 30.1,
    "marketCoverage": 1.0,
-   "composite": 42.3,
+   "composite": 42.5,
    "stanceKey": "neutral_bad",
    "stance": "Thị trường yếu, vĩ mô chưa rõ hướng: ưu tiên quản trị rủi ro, giảm dần tỷ trọng.",
    "macroLabel": "Trung tính",
@@ -33,7 +33,7 @@
     "Lãi suất huy động 12 tháng",
     "Căng thẳng tín dụng (chênh lệch HY)"
    ],
-   "text": "Chứng khoán Việt Nam: vĩ mô trung tính (50,4 điểm), thị trường yếu (30,1 điểm). Thị trường yếu, vĩ mô chưa rõ hướng: ưu tiên quản trị rủi ro, giảm dần tỷ trọng.",
+   "text": "Chứng khoán Việt Nam: vĩ mô trung tính (50,8 điểm), thị trường yếu (30,1 điểm). Thị trường yếu, vĩ mô chưa rõ hướng: ưu tiên quản trị rủi ro, giảm dần tỷ trọng.",
    "basedOn": [
     "foreign_net_20d",
     "vn_export_ytd_growth",
@@ -44,21 +44,21 @@
   "crypto": {
    "id": "crypto",
    "title": "Tiền điện tử",
-   "macro": 33.2,
+   "macro": 33.6,
    "macroCoverage": 0.85,
-   "market": 23.0,
+   "market": 22.9,
    "marketCoverage": 0.75,
-   "composite": 29.1,
+   "composite": 29.3,
    "stanceKey": "bad_bad",
    "stance": "Cả vĩ mô và thị trường đều bất lợi: tham khảo tỷ trọng ở cận dưới, ưu tiên tiền mặt và tài sản phòng thủ; chỉ mua thăm dò khi có tín hiệu đảo chiều.",
    "macroLabel": "Bất lợi",
    "marketLabel": "Rất yếu",
    "supports": [
-    "Đòn bẩy crypto (funding rate) (66,3 điểm: Funding rate BTC (8 giờ) -0,005 %)",
-    "Rủi ro gỡ carry trade đồng yên (62,6 điểm: USD/JPY thay đổi 30 ngày: +1,57 %)"
+    "Đòn bẩy crypto (funding rate) (65,9 điểm: Funding rate BTC (8 giờ) -0,0037 %)",
+    "Rủi ro gỡ carry trade đồng yên (62,6 điểm: USD/JPY thay đổi 30 ngày: +1,55 %)"
    ],
    "headwinds": [
-    "Xu hướng Bitcoin (10 điểm: Bitcoin 46.786 USD, cách TB 200 phiên -33,29 %)",
+    "Xu hướng Bitcoin (10 điểm: Bitcoin 46.879 USD, cách TB 200 phiên -33,16 %)",
     "Dòng tiền ETF Bitcoin (20 phiên) (15,3 điểm: Dòng tiền ETF BTC (20 phiên) -4.933 triệu USD)"
    ],
    "missing": [
@@ -67,7 +67,7 @@
     "Tăng trưởng stablecoin (30 ngày)",
     "Open interest BTC (7 ngày)"
    ],
-   "text": "Tiền điện tử: vĩ mô bất lợi (33,2 điểm), thị trường rất yếu (23 điểm). Cả vĩ mô và thị trường đều bất lợi: tham khảo tỷ trọng ở cận dưới, ưu tiên tiền mặt và tài sản phòng thủ; chỉ mua thăm dò khi có tín hiệu đảo chiều.",
+   "text": "Tiền điện tử: vĩ mô bất lợi (33,6 điểm), thị trường rất yếu (22,9 điểm). Cả vĩ mô và thị trường đều bất lợi: tham khảo tỷ trọng ở cận dưới, ưu tiên tiền mặt và tài sản phòng thủ; chỉ mua thăm dò khi có tín hiệu đảo chiều.",
    "basedOn": [
     "btc",
     "btc_etf_flow_20d",
@@ -122,18 +122,18 @@
   "global_equity": {
    "id": "global_equity",
    "title": "Chứng khoán quốc tế",
-   "macro": 39.7,
+   "macro": 40.6,
    "macroCoverage": 0.85,
    "market": 32.2,
    "marketCoverage": 1.0,
-   "composite": 36.7,
+   "composite": 37.2,
    "stanceKey": "bad_bad",
    "stance": "Cả vĩ mô và thị trường đều bất lợi: tham khảo tỷ trọng ở cận dưới, ưu tiên tiền mặt và tài sản phòng thủ; chỉ mua thăm dò khi có tín hiệu đảo chiều.",
    "macroLabel": "Bất lợi",
    "marketLabel": "Yếu",
    "supports": [
     "Thị trường lao động Mỹ (66,7 điểm: Thất nghiệp Mỹ 4 %; 95 ngày -0,1 điểm %)",
-    "Giá dầu Brent (60,5 điểm: Dầu Brent 84,16 USD/thùng; 30 ngày -9,27 %)"
+    "Giá dầu Brent (62,6 điểm: Dầu Brent 83,29 USD/thùng; 30 ngày -10,21 %)"
    ],
    "headwinds": [
     "Xu hướng S&P 500 (32,2 điểm: S&P 500 7.047 điểm, cách TB 200 phiên -4,44 %)",
@@ -142,7 +142,7 @@
    "missing": [
     "Căng thẳng tín dụng (chênh lệch HY)"
    ],
-   "text": "Chứng khoán quốc tế: vĩ mô bất lợi (39,7 điểm), thị trường yếu (32,2 điểm). Cả vĩ mô và thị trường đều bất lợi: tham khảo tỷ trọng ở cận dưới, ưu tiên tiền mặt và tài sản phòng thủ; chỉ mua thăm dò khi có tín hiệu đảo chiều.",
+   "text": "Chứng khoán quốc tế: vĩ mô bất lợi (40,6 điểm), thị trường yếu (32,2 điểm). Cả vĩ mô và thị trường đều bất lợi: tham khảo tỷ trọng ở cận dưới, ưu tiên tiền mặt và tài sản phòng thủ; chỉ mua thăm dò khi có tín hiệu đảo chiều.",
    "basedOn": [
     "brent",
     "spx",
@@ -156,20 +156,26 @@
    "id": "fed_policy",
    "title": "Chính sách tiền tệ toàn cầu",
    "layer": "A",
-   "score": 30.0,
-   "label": "Thắt chặt",
+   "score": 29.9,
+   "label": "Căng thẳng",
    "factors": [
     "fed_rate",
     "dxy"
    ],
    "coverage": 1.0,
-   "missing": []
+   "missing": [],
+   "trend": {
+    "delta": 0.8,
+    "days": 7,
+    "factors": 2,
+    "dir": "flat"
+   }
   },
   "plumbing": {
    "id": "plumbing",
    "title": "Thanh khoản ngầm & lãi suất thực",
    "layer": "A",
-   "score": 23.9,
+   "score": 25.1,
    "label": "Căng thẳng",
    "factors": [
     "us10y",
@@ -182,7 +188,13 @@
    "missing": [
     "Căng thẳng tín dụng (chênh lệch HY)",
     "Cung tiền M2 Mỹ"
-   ]
+   ],
+   "trend": {
+    "delta": -0.7,
+    "days": 7,
+    "factors": 3,
+    "dir": "flat"
+   }
   },
   "global_growth": {
    "id": "global_growth",
@@ -195,32 +207,50 @@
     "us_labor"
    ],
    "coverage": 1.0,
-   "missing": []
+   "missing": [],
+   "trend": {
+    "delta": 0.0,
+    "days": 7,
+    "factors": 2,
+    "dir": "flat"
+   }
   },
   "geopolitics": {
    "id": "geopolitics",
    "title": "Địa chính trị & hàng hóa",
    "layer": "A",
-   "score": 60.5,
+   "score": 62.6,
    "label": "Thuận lợi",
    "factors": [
     "oil"
    ],
    "coverage": 1.0,
-   "missing": []
+   "missing": [],
+   "trend": {
+    "delta": 22.7,
+    "days": 7,
+    "factors": 1,
+    "dir": "up"
+   }
   },
   "asia": {
    "id": "asia",
    "title": "Châu Á (Trung Quốc, Nhật/carry trade)",
    "layer": "A",
-   "score": 58.1,
+   "score": 59.0,
    "label": "Thuận lợi",
    "factors": [
     "yen_carry",
     "china"
    ],
    "coverage": 1.0,
-   "missing": []
+   "missing": [],
+   "trend": {
+    "delta": -0.6,
+    "days": 7,
+    "factors": 2,
+    "dir": "flat"
+   }
   },
   "vn_monetary": {
    "id": "vn_monetary",
@@ -239,7 +269,13 @@
    "missing": [
     "Lãi suất liên ngân hàng qua đêm",
     "Lãi suất huy động 12 tháng"
-   ]
+   ],
+   "trend": {
+    "delta": -6.9,
+    "days": 7,
+    "factors": 2,
+    "dir": "down"
+   }
   },
   "vn_real": {
    "id": "vn_real",
@@ -252,7 +288,13 @@
     "vn_fdi"
    ],
    "coverage": 1.0,
-   "missing": []
+   "missing": [],
+   "trend": {
+    "delta": 0.0,
+    "days": 7,
+    "factors": 1,
+    "dir": "flat"
+   }
   },
   "trade": {
    "id": "trade",
@@ -265,7 +307,13 @@
     "vn_trade_balance"
    ],
    "coverage": 1.0,
-   "missing": []
+   "missing": [],
+   "trend": {
+    "delta": 0.0,
+    "days": 7,
+    "factors": 2,
+    "dir": "flat"
+   }
   },
   "vn_flows": {
    "id": "vn_flows",
@@ -278,7 +326,13 @@
     "vn_liquidity"
    ],
    "coverage": 1.0,
-   "missing": []
+   "missing": [],
+   "trend": {
+    "delta": -1.7,
+    "days": 7,
+    "factors": 2,
+    "dir": "flat"
+   }
   },
   "equities": {
    "id": "equities",
@@ -291,13 +345,19 @@
     "spx_trend"
    ],
    "coverage": 1.0,
-   "missing": []
+   "missing": [],
+   "trend": {
+    "delta": -6.6,
+    "days": 7,
+    "factors": 2,
+    "dir": "down"
+   }
   },
   "crypto": {
    "id": "crypto",
    "title": "Thị trường tiền điện tử",
    "layer": "B",
-   "score": 30.5,
+   "score": 30.4,
    "label": "Yếu",
    "factors": [
     "btc_trend",
@@ -310,7 +370,13 @@
    "missing": [
     "Tăng trưởng stablecoin (30 ngày)",
     "Open interest BTC (7 ngày)"
-   ]
+   ],
+   "trend": {
+    "delta": 0.5,
+    "days": 7,
+    "factors": 2,
+    "dir": "flat"
+   }
   },
   "real_estate": {
    "id": "real_estate",
@@ -324,7 +390,13 @@
     "re_breadth"
    ],
    "coverage": 1.0,
-   "missing": []
+   "missing": [],
+   "trend": {
+    "delta": 8.2,
+    "days": 7,
+    "factors": 3,
+    "dir": "up"
+   }
   }
  },
  "factors": {
@@ -407,19 +479,19 @@
     {
      "id": "dxy",
      "name": "Chỉ số USD (DXY)",
-     "value": 105.097,
+     "value": 105.136,
      "unit": "điểm",
-     "asOf": "2026-12-11 17:24",
+     "asOf": "2026-12-11 19:10",
      "source": "Yahoo Finance (không chính thức)",
      "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
      "status": "ok"
     }
    ],
    "missing": [],
-   "trendAdj": -7.1,
-   "x": 105.097,
-   "score": 22.5,
-   "detail": "Chỉ số USD (DXY) 105,1 điểm; 30 ngày +2,13 %",
+   "trendAdj": -7.2,
+   "x": 105.136,
+   "score": 22.2,
+   "detail": "Chỉ số USD (DXY) 105,1 điểm; 30 ngày +2,16 %",
    "staleInputs": [],
    "label": "Rất bất lợi"
   },
@@ -487,18 +559,18 @@
     {
      "id": "vix",
      "name": "Chỉ số biến động VIX",
-     "value": 26.27,
+     "value": 25.06,
      "unit": "điểm",
-     "asOf": "2026-12-11 17:19",
+     "asOf": "2026-12-11 19:05",
      "source": "Yahoo Finance (không chính thức)",
      "url": "https://finance.yahoo.com/quote/%5EVIX",
      "status": "ok"
     }
    ],
    "missing": [],
-   "x": 26.27,
-   "score": 31.2,
-   "detail": "Chỉ số biến động VIX 26,27 điểm",
+   "x": 25.06,
+   "score": 34.8,
+   "detail": "Chỉ số biến động VIX 25,06 điểm",
    "staleInputs": [],
    "label": "Bất lợi"
   },
@@ -519,19 +591,19 @@
     {
      "id": "brent",
      "name": "Dầu Brent",
-     "value": 84.16,
+     "value": 83.29,
      "unit": "USD/thùng",
-     "asOf": "2026-12-11 17:24",
+     "asOf": "2026-12-11 19:10",
      "source": "Yahoo Finance (không chính thức)",
      "url": "https://finance.yahoo.com/quote/BZ%3DF",
      "status": "ok"
     }
    ],
    "missing": [],
-   "trendAdj": 9.3,
-   "x": 84.16,
-   "score": 60.5,
-   "detail": "Dầu Brent 84,16 USD/thùng; 30 ngày -9,27 %",
+   "trendAdj": 10.0,
+   "x": 83.29,
+   "score": 62.6,
+   "detail": "Dầu Brent 83,29 USD/thùng; 30 ngày -10,21 %",
    "staleInputs": [],
    "label": "Thuận lợi"
   },
@@ -543,18 +615,18 @@
     {
      "id": "usdjpy",
      "name": "USD/JPY",
-     "value": 161.189,
+     "value": 161.162,
      "unit": "JPY",
-     "asOf": "2026-12-11 17:34",
+     "asOf": "2026-12-11 19:20",
      "source": "Yahoo Finance (không chính thức)",
      "url": "https://finance.yahoo.com/quote/JPY%3DX",
      "status": "ok"
     }
    ],
    "missing": [],
-   "x": 1.5652,
+   "x": 1.5482,
    "score": 62.6,
-   "detail": "USD/JPY thay đổi 30 ngày: +1,57 %",
+   "detail": "USD/JPY thay đổi 30 ngày: +1,55 %",
    "staleInputs": [],
    "label": "Thuận lợi"
   },
@@ -566,20 +638,20 @@
     {
      "id": "usdcny",
      "name": "USD/CNY",
-     "value": 6.6776,
+     "value": 6.6682,
      "unit": "CNY",
-     "asOf": "2026-12-11 17:34",
+     "asOf": "2026-12-11 19:16",
      "source": "Yahoo Finance (không chính thức)",
      "url": "https://finance.yahoo.com/quote/CNY%3DX",
      "status": "ok"
     }
    ],
    "missing": [],
-   "x": 0.1094,
-   "score": 53.6,
-   "detail": "USD/CNY thay đổi 30 ngày: +0,1094 %",
+   "x": -0.0315,
+   "score": 55.3,
+   "detail": "USD/CNY thay đổi 30 ngày: -0,0315 %",
    "staleInputs": [],
-   "label": "Trung tính"
+   "label": "Thuận lợi"
   },
   "vn_fx": {
    "id": "vn_fx",
@@ -871,18 +943,18 @@
     {
      "id": "btc",
      "name": "Bitcoin",
-     "value": 46785.707485,
+     "value": 46878.507806,
      "unit": "USD",
-     "asOf": "2026-12-11 17:33",
+     "asOf": "2026-12-11 19:18",
      "source": "CoinGecko",
      "url": "https://www.coingecko.com/en/coins/bitcoin",
      "status": "ok"
     }
    ],
    "missing": [],
-   "x": -33.2943,
+   "x": -33.1624,
    "score": 10.0,
-   "detail": "Bitcoin 46.786 USD, cách TB 200 phiên -33,29 %",
+   "detail": "Bitcoin 46.879 USD, cách TB 200 phiên -33,16 %",
    "staleInputs": [],
    "label": "Rất bất lợi"
   },
@@ -926,7 +998,7 @@
     {
      "id": "btc_funding",
      "name": "Funding rate BTC (8 giờ)",
-     "value": -0.005009,
+     "value": -0.003665,
      "unit": "%",
      "asOf": "2026-12-11 23:00",
      "source": "Okx",
@@ -935,9 +1007,9 @@
     }
    ],
    "missing": [],
-   "x": -0.005,
-   "score": 66.3,
-   "detail": "Funding rate BTC (8 giờ) -0,005 %",
+   "x": -0.0037,
+   "score": 65.9,
+   "detail": "Funding rate BTC (8 giờ) -0,0037 %",
    "staleInputs": [],
    "label": "Thuận lợi"
   },
@@ -1153,9 +1225,9 @@
        {
         "id": "dxy",
         "name": "Chỉ số USD (DXY)",
-        "value": 105.097,
+        "value": 105.136,
         "unit": "điểm",
-        "asOf": "2026-12-11 17:24",
+        "asOf": "2026-12-11 19:10",
         "source": "Yahoo Finance (không chính thức)",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
         "status": "ok"
@@ -1163,15 +1235,15 @@
       ]
      },
      {
-      "text": "Chỉ số USD (DXY) thay đổi 30 ngày 2,13 % > 1 %",
+      "text": "Chỉ số USD (DXY) thay đổi 30 ngày 2,16 % > 1 %",
       "result": true,
       "refs": [
        {
         "id": "dxy",
         "name": "Chỉ số USD (DXY)",
-        "value": 105.097,
+        "value": 105.136,
         "unit": "điểm",
-        "asOf": "2026-12-11 17:24",
+        "asOf": "2026-12-11 19:10",
         "source": "Yahoo Finance (không chính thức)",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
         "status": "ok"
@@ -1187,15 +1259,15 @@
     "action": "Không dùng đòn bẩy; giải ngân chia nhỏ.",
     "conditions": [
      {
-      "text": "Chỉ số biến động VIX 26,27 điểm > 25 điểm",
+      "text": "Chỉ số biến động VIX 25,06 điểm > 25 điểm",
       "result": true,
       "refs": [
        {
         "id": "vix",
         "name": "Chỉ số biến động VIX",
-        "value": 26.27,
+        "value": 25.06,
         "unit": "điểm",
-        "asOf": "2026-12-11 17:19",
+        "asOf": "2026-12-11 19:05",
         "source": "Yahoo Finance (không chính thức)",
         "url": "https://finance.yahoo.com/quote/%5EVIX",
         "status": "ok"
@@ -1283,13 +1355,13 @@
     "action": "Mua vàng miếng chịu rủi ro chênh lệch thu hẹp; cân nhắc vàng nhẫn hoặc chờ.",
     "conditions": [
      {
-      "text": "Chênh lệch SJC – thế giới 16,85 triệu đồng/lượng > 10 triệu đồng/lượng",
+      "text": "Chênh lệch SJC – thế giới 16,42 triệu đồng/lượng > 10 triệu đồng/lượng",
       "result": true,
       "refs": [
        {
         "id": "sjc_premium",
         "name": "Chênh lệch SJC – thế giới",
-        "value": 16.847,
+        "value": 16.423,
         "unit": "triệu đồng/lượng",
         "asOf": "2026-12-11",
         "source": "Tính từ: Vàng SJC bán ra (TP.HCM), Vàng thế giới quy đổi",
@@ -1455,15 +1527,15 @@
     "action": "Rủi ro lạm phát chi phí đẩy: hạn chế nhóm hưởng bất lợi từ giá nhiên liệu (hàng không, vận tải).",
     "conditions": [
      {
-      "text": "Dầu Brent 84,16 USD/thùng > 95 USD/thùng",
+      "text": "Dầu Brent 83,29 USD/thùng > 95 USD/thùng",
       "result": false,
       "refs": [
        {
         "id": "brent",
         "name": "Dầu Brent",
-        "value": 84.16,
+        "value": 83.29,
         "unit": "USD/thùng",
-        "asOf": "2026-12-11 17:24",
+        "asOf": "2026-12-11 19:10",
         "source": "Yahoo Finance (không chính thức)",
         "url": "https://finance.yahoo.com/quote/BZ%3DF",
         "status": "ok"
@@ -1479,15 +1551,15 @@
     "action": "Kịch bản tiêu cực đang mạnh lên: ưu tiên tiền mặt, vàng.",
     "conditions": [
      {
-      "text": "Dầu Brent 84,16 USD/thùng > 110 USD/thùng",
+      "text": "Dầu Brent 83,29 USD/thùng > 110 USD/thùng",
       "result": false,
       "refs": [
        {
         "id": "brent",
         "name": "Dầu Brent",
-        "value": 84.16,
+        "value": 83.29,
         "unit": "USD/thùng",
-        "asOf": "2026-12-11 17:24",
+        "asOf": "2026-12-11 19:10",
         "source": "Yahoo Finance (không chính thức)",
         "url": "https://finance.yahoo.com/quote/BZ%3DF",
         "status": "ok"
@@ -1503,15 +1575,15 @@
     "action": "Giảm rủi ro, chờ biến động hạ nhiệt trước khi mua lại.",
     "conditions": [
      {
-      "text": "Chỉ số biến động VIX 26,27 điểm > 35 điểm",
+      "text": "Chỉ số biến động VIX 25,06 điểm > 35 điểm",
       "result": false,
       "refs": [
        {
         "id": "vix",
         "name": "Chỉ số biến động VIX",
-        "value": 26.27,
+        "value": 25.06,
         "unit": "điểm",
-        "asOf": "2026-12-11 17:19",
+        "asOf": "2026-12-11 19:05",
         "source": "Yahoo Finance (không chính thức)",
         "url": "https://finance.yahoo.com/quote/%5EVIX",
         "status": "ok"
@@ -1527,13 +1599,13 @@
     "action": "Rủi ro quét thanh lý: cắt đòn bẩy phái sinh.",
     "conditions": [
      {
-      "text": "Funding rate BTC (8 giờ) -0,005 % > 0,05 %",
+      "text": "Funding rate BTC (8 giờ) -0,0037 % > 0,05 %",
       "result": false,
       "refs": [
        {
         "id": "btc_funding",
         "name": "Funding rate BTC (8 giờ)",
-        "value": -0.005009,
+        "value": -0.003665,
         "unit": "%",
         "asOf": "2026-12-11 23:00",
         "source": "Okx",
@@ -1591,15 +1663,15 @@
     "action": "Rủi ro bán tháo dây chuyền ở tài sản rủi ro toàn cầu, nhất là crypto.",
     "conditions": [
      {
-      "text": "USD/JPY thay đổi 30 ngày 1,57 % < -3 %",
+      "text": "USD/JPY thay đổi 30 ngày 1,55 % < -3 %",
       "result": false,
       "refs": [
        {
         "id": "usdjpy",
         "name": "USD/JPY",
-        "value": 161.189,
+        "value": 161.162,
         "unit": "JPY",
-        "asOf": "2026-12-11 17:34",
+        "asOf": "2026-12-11 19:20",
         "source": "Yahoo Finance (không chính thức)",
         "url": "https://finance.yahoo.com/quote/JPY%3DX",
         "status": "ok"
@@ -1741,15 +1813,15 @@
       "result": true,
       "conditions": [
        {
-        "text": "Dầu Brent 84,16 USD/thùng < 95 USD/thùng",
+        "text": "Dầu Brent 83,29 USD/thùng < 95 USD/thùng",
         "result": true,
         "refs": [
          {
           "id": "brent",
           "name": "Dầu Brent",
-          "value": 84.16,
+          "value": 83.29,
           "unit": "USD/thùng",
-          "asOf": "2026-12-11 17:24",
+          "asOf": "2026-12-11 19:10",
           "source": "Yahoo Finance (không chính thức)",
           "url": "https://finance.yahoo.com/quote/BZ%3DF",
           "status": "ok"
@@ -1815,9 +1887,9 @@
          {
           "id": "dxy",
           "name": "Chỉ số USD (DXY)",
-          "value": 105.097,
+          "value": 105.136,
           "unit": "điểm",
-          "asOf": "2026-12-11 17:24",
+          "asOf": "2026-12-11 19:10",
           "source": "Yahoo Finance (không chính thức)",
           "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
           "status": "ok"
@@ -1851,9 +1923,9 @@
          {
           "id": "dxy",
           "name": "Chỉ số USD (DXY)",
-          "value": 105.097,
+          "value": 105.136,
           "unit": "điểm",
-          "asOf": "2026-12-11 17:24",
+          "asOf": "2026-12-11 19:10",
           "source": "Yahoo Finance (không chính thức)",
           "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
           "status": "ok"
@@ -1941,9 +2013,9 @@
          {
           "id": "dxy",
           "name": "Chỉ số USD (DXY)",
-          "value": 105.097,
+          "value": 105.136,
           "unit": "điểm",
-          "asOf": "2026-12-11 17:24",
+          "asOf": "2026-12-11 19:10",
           "source": "Yahoo Finance (không chính thức)",
           "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
           "status": "ok"
@@ -1993,15 +2065,15 @@
       "result": false,
       "conditions": [
        {
-        "text": "Dầu Brent 84,16 USD/thùng > 110 USD/thùng",
+        "text": "Dầu Brent 83,29 USD/thùng > 110 USD/thùng",
         "result": false,
         "refs": [
          {
           "id": "brent",
           "name": "Dầu Brent",
-          "value": 84.16,
+          "value": 83.29,
           "unit": "USD/thùng",
-          "asOf": "2026-12-11 17:24",
+          "asOf": "2026-12-11 19:10",
           "source": "Yahoo Finance (không chính thức)",
           "url": "https://finance.yahoo.com/quote/BZ%3DF",
           "status": "ok"
@@ -2037,15 +2109,15 @@
       "result": false,
       "conditions": [
        {
-        "text": "Chỉ số biến động VIX 26,27 điểm > 35 điểm",
+        "text": "Chỉ số biến động VIX 25,06 điểm > 35 điểm",
         "result": false,
         "refs": [
          {
           "id": "vix",
           "name": "Chỉ số biến động VIX",
-          "value": 26.27,
+          "value": 25.06,
           "unit": "điểm",
-          "asOf": "2026-12-11 17:19",
+          "asOf": "2026-12-11 19:05",
           "source": "Yahoo Finance (không chính thức)",
           "url": "https://finance.yahoo.com/quote/%5EVIX",
           "status": "ok"
@@ -2083,15 +2155,15 @@
       "result": false,
       "conditions": [
        {
-        "text": "Dầu Brent 84,16 USD/thùng < 75 USD/thùng",
+        "text": "Dầu Brent 83,29 USD/thùng < 75 USD/thùng",
         "result": false,
         "refs": [
          {
           "id": "brent",
           "name": "Dầu Brent",
-          "value": 84.16,
+          "value": 83.29,
           "unit": "USD/thùng",
-          "asOf": "2026-12-11 17:24",
+          "asOf": "2026-12-11 19:10",
           "source": "Yahoo Finance (không chính thức)",
           "url": "https://finance.yahoo.com/quote/BZ%3DF",
           "status": "ok"
@@ -2105,15 +2177,15 @@
       "result": false,
       "conditions": [
        {
-        "text": "Chỉ số biến động VIX 26,27 điểm < 16 điểm",
+        "text": "Chỉ số biến động VIX 25,06 điểm < 16 điểm",
         "result": false,
         "refs": [
          {
           "id": "vix",
           "name": "Chỉ số biến động VIX",
-          "value": 26.27,
+          "value": 25.06,
           "unit": "điểm",
-          "asOf": "2026-12-11 17:19",
+          "asOf": "2026-12-11 19:05",
           "source": "Yahoo Finance (không chính thức)",
           "url": "https://finance.yahoo.com/quote/%5EVIX",
           "status": "ok"
@@ -2173,7 +2245,7 @@
       10,
       25
      ],
-     "reason": "điểm 42,3"
+     "reason": "điểm 42,5"
     },
     {
      "id": "global_equity",
@@ -2183,7 +2255,7 @@
       5,
       15
      ],
-     "reason": "điểm 36,7"
+     "reason": "điểm 37,2"
     },
     {
      "id": "crypto",
@@ -2193,7 +2265,7 @@
       0,
       3
      ],
-     "reason": "điểm 29,1"
+     "reason": "điểm 29,3"
     },
     {
      "id": "real_estate",
@@ -2213,7 +2285,7 @@
       10,
       20
      ],
-     "reason": "ngược chiều điểm Chứng khoán quốc tế 36,7"
+     "reason": "ngược chiều điểm Chứng khoán quốc tế 37,2"
     }
    ]
   },
@@ -2235,7 +2307,7 @@
       15,
       35
      ],
-     "reason": "điểm 42,3"
+     "reason": "điểm 42,5"
     },
     {
      "id": "global_equity",
@@ -2245,7 +2317,7 @@
       10,
       25
      ],
-     "reason": "điểm 36,7"
+     "reason": "điểm 37,2"
     },
     {
      "id": "crypto",
@@ -2255,7 +2327,7 @@
       0,
       8
      ],
-     "reason": "điểm 29,1"
+     "reason": "điểm 29,3"
     },
     {
      "id": "real_estate",
@@ -2275,7 +2347,7 @@
       5,
       15
      ],
-     "reason": "ngược chiều điểm Chứng khoán quốc tế 36,7"
+     "reason": "ngược chiều điểm Chứng khoán quốc tế 37,2"
     }
    ]
   },
@@ -2297,7 +2369,7 @@
       20,
       40
      ],
-     "reason": "điểm 42,3"
+     "reason": "điểm 42,5"
     },
     {
      "id": "global_equity",
@@ -2307,7 +2379,7 @@
       15,
       30
      ],
-     "reason": "điểm 36,7"
+     "reason": "điểm 37,2"
     },
     {
      "id": "crypto",
@@ -2317,7 +2389,7 @@
       5,
       20
      ],
-     "reason": "điểm 29,1"
+     "reason": "điểm 29,3"
     },
     {
      "id": "real_estate",
@@ -2337,7 +2409,7 @@
       0,
       10
      ],
-     "reason": "ngược chiều điểm Chứng khoán quốc tế 36,7"
+     "reason": "ngược chiều điểm Chứng khoán quốc tế 37,2"
     }
    ]
   },
@@ -2361,9 +2433,9 @@
       {
        "id": "dxy",
        "name": "Chỉ số USD (DXY)",
-       "value": 105.097,
+       "value": 105.136,
        "unit": "điểm",
-       "asOf": "2026-12-11 17:24",
+       "asOf": "2026-12-11 19:10",
        "source": "Yahoo Finance (không chính thức)",
        "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
        "status": "ok"
@@ -2443,15 +2515,15 @@
    "status": "trong ngưỡng",
    "conditions": [
     {
-     "text": "Dầu Brent 84,16 USD/thùng > 95 USD/thùng",
+     "text": "Dầu Brent 83,29 USD/thùng > 95 USD/thùng",
      "result": false,
      "refs": [
       {
        "id": "brent",
        "name": "Dầu Brent",
-       "value": 84.16,
+       "value": 83.29,
        "unit": "USD/thùng",
-       "asOf": "2026-12-11 17:24",
+       "asOf": "2026-12-11 19:10",
        "source": "Yahoo Finance (không chính thức)",
        "url": "https://finance.yahoo.com/quote/BZ%3DF",
        "status": "ok"
@@ -2505,13 +2577,13 @@
      ]
     },
     {
-     "text": "Funding rate BTC (8 giờ) -0,005 % > 0,05 %",
+     "text": "Funding rate BTC (8 giờ) -0,0037 % > 0,05 %",
      "result": false,
      "refs": [
       {
        "id": "btc_funding",
        "name": "Funding rate BTC (8 giờ)",
-       "value": -0.005009,
+       "value": -0.003665,
        "unit": "%",
        "asOf": "2026-12-11 23:00",
        "source": "Okx",
