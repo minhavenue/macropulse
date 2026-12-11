@@ -1,0 +1,37 @@
+{
+  "_huong_dan": "Số nhập tay cho chỉ số không có nguồn tự động. Mỗi mục BẮT BUỘC có: value (số), asOf (ngày số liệu áp dụng, YYYY-MM-DD), source (tên nguồn), url (link mở được). Không đủ thì bộ thu thập bỏ qua và báo lỗi. Tùy chọn: note, enteredAt, history [[ngày, số], ...]. Không bịa số: chưa có nguồn thì để trống.",
+  "entries": {
+    "fed_dots_hikes_next_year": {
+      "value": 2,
+      "asOf": "2026-12-09",
+      "source": "Central Banking – dot plot FOMC 9/12/2026",
+      "url": "https://www.centralbanking.com/node/7978186",
+      "note": "Trung vị dot plot: thêm 2 lần tăng trong năm 2027",
+      "enteredAt": "2026-12-11"
+    },
+    "boj_rate": {
+      "value": 1.25,
+      "asOf": "2026-12-11",
+      "source": "investinglive (dẫn Kyodo)",
+      "url": "https://investinglive.com/central-banks/boj-tells-tokyo-it-will-lift-rates-to-1-5-next-week-with-2-in-sight-by-june/",
+      "note": "Lãi suất trước cuộc họp 17–18/12/2026; thị trường chờ tăng lên 1,5%",
+      "enteredAt": "2026-12-11"
+    },
+    "wb_vn_gdp_forecast": {
+      "value": 9.2,
+      "asOf": "2026-12-09",
+      "source": "VIR – World Bank nâng dự báo GDP Việt Nam 2026",
+      "url": "https://vir.com.vn/world-bank-raises-vietnam-growth-forecast-to-92-per-cent-166923.html",
+      "enteredAt": "2026-12-11"
+    }
+  },
+  "_chua_co_nguon": [
+    "vn_gdp_growth (GDP 9 tháng 2026, báo cáo quý III của Cục Thống kê)",
+    "vn_credit_growth_ytd (NHNN công bố qua họp báo)",
+    "vn_fx_reserves",
+    "vn_interbank_on (trang NHNN tải bằng JavaScript)",
+    "vn_deposit_12m (biểu lãi suất Big 4)",
+    "re_cpi_housing_mom, re_mortgage_rate, re_credit_growth, re_bond_maturing_12m",
+    "re_supply_hcm, re_absorption_hcm, re_price_hcm, re_supply_hn, re_absorption_hn, re_price_hn (báo cáo quý Savills, DKRA, CBRE)"
+  ]
+}

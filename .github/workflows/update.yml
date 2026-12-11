@@ -1,0 +1,69 @@
+name: Cập nhật số liệu
+
+on:
+  schedule:
+    - cron: "30 0 * * *"     # 07:30 giờ Việt Nam, mọi ngày (crypto cập nhật cả cuối tuần)
+    - cron: "30 8 * * 1-5"   # 15:30 giờ Việt Nam, thứ 2 đến thứ 6
+  workflow_dispatch:         # nút "Run workflow" / nút "Cập nhật ngay" trong app
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: macropulse-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Chạy test (không cần mạng)
+        run: python -I tests/run_tests.py
+
+      - name: Lấy số liệu, phân tích, lịch sự kiện
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python -I collector/collect.py
+
+      - name: Lưu số liệu và lịch sử vào kho
+        run: |
+          git config user.name "macropulse-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Không có thay đổi"
+          else
+            git commit -m "Cập nhật số liệu $(TZ=Asia/Ho_Chi_Minh date '+%Y-%m-%d %H:%M')"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - name: Chuẩn bị trang web
+        run: |
+          mkdir -p _site/data
+          cp index.html _site/
+          cp data/latest.json data/analysis.json data/events.json data/runs.json _site/data/
+          touch _site/.nojekyll
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

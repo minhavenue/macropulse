@@ -1,0 +1,2679 @@
+{
+ "generatedAt": "2026-12-11 16:54",
+ "dataGeneratedAt": "2026-12-11 16:53",
+ "overrides": {},
+ "headline": "Chỉ số vĩ mô tổng hợp 53,8/100 – Trung tính. 0 cảnh báo nguy hiểm, 4 cảnh báo chú ý. Kịch bản có xác suất cao nhất: Cơ sở: thắt chặt kéo dài, không đổ vỡ (55%).",
+ "overall": {
+  "score": 53.8,
+  "label": "Trung tính"
+ },
+ "assets": {
+  "vn_equity": {
+   "id": "vn_equity",
+   "title": "Chứng khoán Việt Nam",
+   "macro": 50.3,
+   "macroCoverage": 0.87,
+   "market": 30.1,
+   "marketCoverage": 1.0,
+   "composite": 42.2,
+   "stanceKey": "neutral_bad",
+   "stance": "Thị trường yếu, vĩ mô chưa rõ hướng: ưu tiên quản trị rủi ro, giảm dần tỷ trọng.",
+   "macroLabel": "Trung tính",
+   "marketLabel": "Yếu",
+   "supports": [
+    "Tăng trưởng GDP Việt Nam (90 điểm: Dự báo GDP Việt Nam năm nay (World Bank) 9,2 %)",
+    "Tăng trưởng xuất khẩu (80 điểm: Tăng trưởng xuất khẩu lũy kế 31 %)"
+   ],
+   "headwinds": [
+    "Dòng vốn khối ngoại (20 phiên) (18,7 điểm: Khối ngoại ròng (20 phiên) -14.212 tỷ đồng)",
+    "Xu hướng VN-Index (25,7 điểm: VN-Index 1.660 điểm, cách TB 200 phiên -6,42 %)"
+   ],
+   "missing": [
+    "Lãi suất liên ngân hàng qua đêm",
+    "Lãi suất huy động 12 tháng",
+    "Căng thẳng tín dụng (chênh lệch HY)"
+   ],
+   "text": "Chứng khoán Việt Nam: vĩ mô trung tính (50,3 điểm), thị trường yếu (30,1 điểm). Thị trường yếu, vĩ mô chưa rõ hướng: ưu tiên quản trị rủi ro, giảm dần tỷ trọng.",
+   "basedOn": [
+    "foreign_net_20d",
+    "vn_export_ytd_growth",
+    "vnindex",
+    "wb_vn_gdp_forecast"
+   ]
+  },
+  "crypto": {
+   "id": "crypto",
+   "title": "Tiền điện tử",
+   "macro": 32.9,
+   "macroCoverage": 0.85,
+   "market": 22.6,
+   "marketCoverage": 0.75,
+   "composite": 28.8,
+   "stanceKey": "bad_bad",
+   "stance": "Cả vĩ mô và thị trường đều bất lợi: tham khảo tỷ trọng ở cận dưới, ưu tiên tiền mặt và tài sản phòng thủ; chỉ mua thăm dò khi có tín hiệu đảo chiều.",
+   "macroLabel": "Bất lợi",
+   "marketLabel": "Rất yếu",
+   "supports": [
+    "Đòn bẩy crypto (funding rate) (64,4 điểm: Funding rate BTC (8 giờ) 0,0012 %)",
+    "Rủi ro gỡ carry trade đồng yên (62,6 điểm: USD/JPY thay đổi 30 ngày: +1,54 %)"
+   ],
+   "headwinds": [
+    "Xu hướng Bitcoin (10 điểm: Bitcoin 46.793 USD, cách TB 200 phiên -33,28 %)",
+    "Dòng tiền ETF Bitcoin (20 phiên) (15,3 điểm: Dòng tiền ETF BTC (20 phiên) -4.933 triệu USD)"
+   ],
+   "missing": [
+    "Cung tiền M2 Mỹ",
+    "Căng thẳng tín dụng (chênh lệch HY)",
+    "Tăng trưởng stablecoin (30 ngày)",
+    "Open interest BTC (7 ngày)"
+   ],
+   "text": "Tiền điện tử: vĩ mô bất lợi (32,9 điểm), thị trường rất yếu (22,6 điểm). Cả vĩ mô và thị trường đều bất lợi: tham khảo tỷ trọng ở cận dưới, ưu tiên tiền mặt và tài sản phòng thủ; chỉ mua thăm dò khi có tín hiệu đảo chiều.",
+   "basedOn": [
+    "btc",
+    "btc_etf_flow_20d",
+    "btc_funding",
+    "usdjpy"
+   ]
+  },
+  "real_estate": {
+   "id": "real_estate",
+   "title": "Bất động sản Việt Nam",
+   "macro": 62.0,
+   "macroCoverage": 0.45,
+   "market": 52.5,
+   "marketCoverage": 1.0,
+   "composite": 58.2,
+   "stanceKey": "insufficient",
+   "stance": "Chưa đủ dữ liệu để kết luận (độ phủ dữ liệu thấp).",
+   "macroLabel": "Thuận lợi",
+   "marketLabel": "Đi ngang",
+   "supports": [
+    "Xu hướng ngành BĐS (VNREAL) (64,5 điểm: Chỉ số ngành BĐS (VNREAL) 3.176 điểm, cách TB 200 phiên +4,82 %)",
+    "Tăng trưởng GDP Việt Nam (90 điểm: Dự báo GDP Việt Nam năm nay (World Bank) 9,2 %)"
+   ],
+   "headwinds": [
+    "Độ rộng rổ cổ phiếu BĐS (trên TB 50 phiên) (32,7 điểm: 3/11 mã trên TB 50 phiên (27,27 %))",
+    "Tỷ giá USD/VND (32,5 điểm: USD/VND – Vietcombank bán ra 26.250 VND; 30 ngày +1,59 %)"
+   ],
+   "missing": [
+    "Lãi suất liên ngân hàng qua đêm",
+    "Lãi suất huy động 12 tháng",
+    "Lãi suất vay mua nhà",
+    "Tín dụng BĐS"
+   ],
+   "text": "Bất động sản Việt Nam: vĩ mô thuận lợi (62 điểm), thị trường đi ngang (52,5 điểm). Chưa đủ dữ liệu để kết luận (độ phủ dữ liệu thấp).",
+   "basedOn": [
+    "ip_bcm",
+    "ip_idc",
+    "ip_kbc",
+    "re_dig",
+    "re_dxg",
+    "re_kdh",
+    "re_nlg",
+    "re_nvl",
+    "re_pdr",
+    "re_vhm",
+    "re_vic",
+    "usdvnd_vcb_sell",
+    "vnreal",
+    "wb_vn_gdp_forecast"
+   ]
+  },
+  "global_equity": {
+   "id": "global_equity",
+   "title": "Chứng khoán quốc tế",
+   "macro": 39.2,
+   "macroCoverage": 0.85,
+   "market": 32.2,
+   "marketCoverage": 1.0,
+   "composite": 36.4,
+   "stanceKey": "bad_bad",
+   "stance": "Cả vĩ mô và thị trường đều bất lợi: tham khảo tỷ trọng ở cận dưới, ưu tiên tiền mặt và tài sản phòng thủ; chỉ mua thăm dò khi có tín hiệu đảo chiều.",
+   "macroLabel": "Bất lợi",
+   "marketLabel": "Yếu",
+   "supports": [
+    "Thị trường lao động Mỹ (66,7 điểm: Thất nghiệp Mỹ 4 %; 95 ngày -0,1 điểm %)",
+    "Giá dầu Brent (60,7 điểm: Dầu Brent 84,11 USD/thùng; 30 ngày -9,33 %)"
+   ],
+   "headwinds": [
+    "Xu hướng S&P 500 (32,2 điểm: S&P 500 7.047 điểm, cách TB 200 phiên -4,44 %)",
+    "Lợi suất TPCP Mỹ 10 năm (24,5 điểm: Lợi suất TPCP Mỹ 10 năm 4,93 %; 30 ngày -0,05 điểm %)"
+   ],
+   "missing": [
+    "Căng thẳng tín dụng (chênh lệch HY)"
+   ],
+   "text": "Chứng khoán quốc tế: vĩ mô bất lợi (39,2 điểm), thị trường yếu (32,2 điểm). Cả vĩ mô và thị trường đều bất lợi: tham khảo tỷ trọng ở cận dưới, ưu tiên tiền mặt và tài sản phòng thủ; chỉ mua thăm dò khi có tín hiệu đảo chiều.",
+   "basedOn": [
+    "brent",
+    "spx",
+    "us10y",
+    "us_unemployment"
+   ]
+  }
+ },
+ "pillars": {
+  "fed_policy": {
+   "id": "fed_policy",
+   "title": "Chính sách tiền tệ toàn cầu",
+   "layer": "A",
+   "score": 29.9,
+   "label": "Căng thẳng",
+   "factors": [
+    "fed_rate",
+    "dxy"
+   ],
+   "coverage": 1.0,
+   "missing": []
+  },
+  "plumbing": {
+   "id": "plumbing",
+   "title": "Thanh khoản ngầm & lãi suất thực",
+   "layer": "A",
+   "score": 22.9,
+   "label": "Căng thẳng",
+   "factors": [
+    "us10y",
+    "real10y",
+    "credit_stress",
+    "volatility",
+    "liquidity_m2"
+   ],
+   "coverage": 0.6,
+   "missing": [
+    "Căng thẳng tín dụng (chênh lệch HY)",
+    "Cung tiền M2 Mỹ"
+   ]
+  },
+  "global_growth": {
+   "id": "global_growth",
+   "title": "Tăng trưởng & lạm phát Mỹ",
+   "layer": "A",
+   "score": 60.6,
+   "label": "Thuận lợi",
+   "factors": [
+    "us_inflation",
+    "us_labor"
+   ],
+   "coverage": 1.0,
+   "missing": []
+  },
+  "geopolitics": {
+   "id": "geopolitics",
+   "title": "Địa chính trị & hàng hóa",
+   "layer": "A",
+   "score": 60.7,
+   "label": "Thuận lợi",
+   "factors": [
+    "oil"
+   ],
+   "coverage": 1.0,
+   "missing": []
+  },
+  "asia": {
+   "id": "asia",
+   "title": "Châu Á (Trung Quốc, Nhật/carry trade)",
+   "layer": "A",
+   "score": 59.0,
+   "label": "Thuận lợi",
+   "factors": [
+    "yen_carry",
+    "china"
+   ],
+   "coverage": 1.0,
+   "missing": []
+  },
+  "vn_monetary": {
+   "id": "vn_monetary",
+   "title": "Tiền tệ & tỷ giá Việt Nam",
+   "layer": "A",
+   "score": 54.6,
+   "label": "Trung tính",
+   "factors": [
+    "vn_fx",
+    "vn_fx_band",
+    "vn_interbank",
+    "vn_deposit",
+    "vn_inflation"
+   ],
+   "coverage": 0.6,
+   "missing": [
+    "Lãi suất liên ngân hàng qua đêm",
+    "Lãi suất huy động 12 tháng"
+   ]
+  },
+  "vn_real": {
+   "id": "vn_real",
+   "title": "Tăng trưởng Việt Nam",
+   "layer": "A",
+   "score": 80.2,
+   "label": "Rất thuận lợi",
+   "factors": [
+    "vn_gdp",
+    "vn_fdi"
+   ],
+   "coverage": 1.0,
+   "missing": []
+  },
+  "trade": {
+   "id": "trade",
+   "title": "Thương mại & thuế quan",
+   "layer": "A",
+   "score": 62.7,
+   "label": "Thuận lợi",
+   "factors": [
+    "vn_exports",
+    "vn_trade_balance"
+   ],
+   "coverage": 1.0,
+   "missing": []
+  },
+  "vn_flows": {
+   "id": "vn_flows",
+   "title": "Dòng vốn & thanh khoản VN",
+   "layer": "B",
+   "score": 35.9,
+   "label": "Yếu",
+   "factors": [
+    "vn_foreign",
+    "vn_liquidity"
+   ],
+   "coverage": 1.0,
+   "missing": []
+  },
+  "equities": {
+   "id": "equities",
+   "title": "Thị trường chứng khoán",
+   "layer": "B",
+   "score": 29.0,
+   "label": "Rất yếu",
+   "factors": [
+    "vn_trend",
+    "spx_trend"
+   ],
+   "coverage": 1.0,
+   "missing": []
+  },
+  "crypto": {
+   "id": "crypto",
+   "title": "Thị trường tiền điện tử",
+   "layer": "B",
+   "score": 29.9,
+   "label": "Rất yếu",
+   "factors": [
+    "btc_trend",
+    "btc_etf",
+    "stablecoin",
+    "crypto_leverage",
+    "oi_heat"
+   ],
+   "coverage": 0.6,
+   "missing": [
+    "Tăng trưởng stablecoin (30 ngày)",
+    "Open interest BTC (7 ngày)"
+   ]
+  },
+  "real_estate": {
+   "id": "real_estate",
+   "title": "Bất động sản Việt Nam",
+   "layer": "B",
+   "score": 51.2,
+   "label": "Đi ngang",
+   "factors": [
+    "re_trend",
+    "re_relative",
+    "re_breadth"
+   ],
+   "coverage": 1.0,
+   "missing": []
+  }
+ },
+ "factors": {
+  "fed_rate": {
+   "id": "fed_rate",
+   "name": "Lãi suất Fed",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "fed_upper",
+     "name": "Lãi suất Fed (cận trên)",
+     "value": 4.0,
+     "unit": "%",
+     "asOf": "2026-12-09",
+     "source": "Fed New York",
+     "url": "https://www.newyorkfed.org/markets/reference-rates/effr",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "trendAdj": -7.5,
+   "x": 4.0,
+   "score": 37.5,
+   "detail": "Lãi suất Fed (cận trên) 4 %; 90 ngày +0,25 điểm %",
+   "staleInputs": [],
+   "label": "Bất lợi"
+  },
+  "us10y": {
+   "id": "us10y",
+   "name": "Lợi suất TPCP Mỹ 10 năm",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "us10y",
+     "name": "Lợi suất TPCP Mỹ 10 năm",
+     "value": 4.93,
+     "unit": "%",
+     "asOf": "2026-12-10",
+     "source": "Bộ Tài chính Mỹ (U.S. Treasury)",
+     "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "trendAdj": 1.7,
+   "x": 4.93,
+   "score": 24.5,
+   "detail": "Lợi suất TPCP Mỹ 10 năm 4,93 %; 30 ngày -0,05 điểm %",
+   "staleInputs": [],
+   "label": "Rất bất lợi"
+  },
+  "real10y": {
+   "id": "real10y",
+   "name": "Lãi suất thực 10 năm",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "real10y",
+     "name": "Lãi suất thực 10 năm (TIPS)",
+     "value": 2.8,
+     "unit": "%",
+     "asOf": "2026-12-10",
+     "source": "Bộ Tài chính Mỹ (U.S. Treasury)",
+     "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": 2.8,
+   "score": 16.0,
+   "detail": "Lãi suất thực 10 năm (TIPS) 2,8 %",
+   "staleInputs": [],
+   "label": "Rất bất lợi"
+  },
+  "dxy": {
+   "id": "dxy",
+   "name": "Sức mạnh USD (DXY)",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "dxy",
+     "name": "Chỉ số USD (DXY)",
+     "value": 105.126,
+     "unit": "điểm",
+     "asOf": "2026-12-11 16:43",
+     "source": "Yahoo Finance (không chính thức)",
+     "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "trendAdj": -7.2,
+   "x": 105.126,
+   "score": 22.3,
+   "detail": "Chỉ số USD (DXY) 105,1 điểm; 30 ngày +2,15 %",
+   "staleInputs": [],
+   "label": "Rất bất lợi"
+  },
+  "us_inflation": {
+   "id": "us_inflation",
+   "name": "Lạm phát lõi Mỹ",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "us_core_cpi_yoy",
+     "name": "CPI lõi Mỹ (so cùng kỳ)",
+     "value": 2.8881,
+     "unit": "%",
+     "asOf": "2026-11-30",
+     "source": "Cục Thống kê Lao động Mỹ (BLS)",
+     "url": "https://data.bls.gov/timeseries/CUUR0000SA0L1E",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": 2.8881,
+   "score": 54.5,
+   "detail": "CPI lõi Mỹ (so cùng kỳ) 2,89 %",
+   "staleInputs": [],
+   "label": "Trung tính"
+  },
+  "us_labor": {
+   "id": "us_labor",
+   "name": "Thị trường lao động Mỹ",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "us_unemployment",
+     "name": "Thất nghiệp Mỹ",
+     "value": 4.0,
+     "unit": "%",
+     "asOf": "2026-11-30",
+     "source": "Cục Thống kê Lao động Mỹ (BLS)",
+     "url": "https://data.bls.gov/timeseries/LNS14000000",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "trendAdj": 1.7,
+   "x": 4.0,
+   "score": 66.7,
+   "detail": "Thất nghiệp Mỹ 4 %; 95 ngày -0,1 điểm %",
+   "staleInputs": [],
+   "label": "Thuận lợi"
+  },
+  "credit_stress": {
+   "id": "credit_stress",
+   "name": "Căng thẳng tín dụng (chênh lệch HY)",
+   "available": false,
+   "basedOn": [],
+   "missing": [
+    "hy_spread"
+   ]
+  },
+  "volatility": {
+   "id": "volatility",
+   "name": "Biến động thị trường (VIX)",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "vix",
+     "name": "Chỉ số biến động VIX",
+     "value": 27.26,
+     "unit": "điểm",
+     "asOf": "2026-12-11 16:38",
+     "source": "Yahoo Finance (không chính thức)",
+     "url": "https://finance.yahoo.com/quote/%5EVIX",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": 27.26,
+   "score": 28.2,
+   "detail": "Chỉ số biến động VIX 27,26 điểm",
+   "staleInputs": [],
+   "label": "Rất bất lợi"
+  },
+  "liquidity_m2": {
+   "id": "liquidity_m2",
+   "name": "Cung tiền M2 Mỹ",
+   "available": false,
+   "basedOn": [],
+   "missing": [
+    "m2_yoy"
+   ]
+  },
+  "oil": {
+   "id": "oil",
+   "name": "Giá dầu Brent",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "brent",
+     "name": "Dầu Brent",
+     "value": 84.11,
+     "unit": "USD/thùng",
+     "asOf": "2026-12-11 16:43",
+     "source": "Yahoo Finance (không chính thức)",
+     "url": "https://finance.yahoo.com/quote/BZ%3DF",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "trendAdj": 9.3,
+   "x": 84.11,
+   "score": 60.7,
+   "detail": "Dầu Brent 84,11 USD/thùng; 30 ngày -9,33 %",
+   "staleInputs": [],
+   "label": "Thuận lợi"
+  },
+  "yen_carry": {
+   "id": "yen_carry",
+   "name": "Rủi ro gỡ carry trade đồng yên",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "usdjpy",
+     "name": "USD/JPY",
+     "value": 161.153,
+     "unit": "JPY",
+     "asOf": "2026-12-11 16:53",
+     "source": "Yahoo Finance (không chính thức)",
+     "url": "https://finance.yahoo.com/quote/JPY%3DX",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": 1.5425,
+   "score": 62.6,
+   "detail": "USD/JPY thay đổi 30 ngày: +1,54 %",
+   "staleInputs": [],
+   "label": "Thuận lợi"
+  },
+  "china": {
+   "id": "china",
+   "name": "Đồng nhân dân tệ",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "usdcny",
+     "name": "USD/CNY",
+     "value": 6.667,
+     "unit": "CNY",
+     "asOf": "2026-12-11 16:52",
+     "source": "Yahoo Finance (không chính thức)",
+     "url": "https://finance.yahoo.com/quote/CNY%3DX",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": -0.0495,
+   "score": 55.5,
+   "detail": "USD/CNY thay đổi 30 ngày: -0,0495 %",
+   "staleInputs": [],
+   "label": "Thuận lợi"
+  },
+  "vn_fx": {
+   "id": "vn_fx",
+   "name": "Tỷ giá USD/VND",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "usdvnd_vcb_sell",
+     "name": "USD/VND – Vietcombank bán ra",
+     "value": 26250.0,
+     "unit": "VND",
+     "asOf": "2026-12-11",
+     "source": "Vietcombank",
+     "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "trendAdj": -15.9,
+   "x": 26250.0,
+   "score": 32.5,
+   "detail": "USD/VND – Vietcombank bán ra 26.250 VND; 30 ngày +1,59 %",
+   "staleInputs": [],
+   "label": "Bất lợi"
+  },
+  "vn_fx_band": {
+   "id": "vn_fx_band",
+   "name": "Khoảng cách tới trần biên độ tỷ giá",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "usdvnd_vcb_sell",
+     "name": "USD/VND – Vietcombank bán ra",
+     "value": 26250.0,
+     "unit": "VND",
+     "asOf": "2026-12-11",
+     "source": "Vietcombank",
+     "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
+     "status": "ok"
+    },
+    {
+     "id": "usdvnd_central",
+     "name": "Tỷ giá trung tâm NHNN",
+     "value": 25689.0,
+     "unit": "VND",
+     "asOf": "2026-12-11",
+     "source": "Ngân hàng Nhà nước Việt Nam",
+     "url": "https://sbv.gov.vn/t%E1%BB%B7-gi%C3%A1",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": 2.1838,
+   "score": 64.2,
+   "detail": "USD/VND – Vietcombank bán ra 26.250 cao hơn Tỷ giá trung tâm NHNN 25.689: +2,18 %",
+   "staleInputs": [],
+   "label": "Thuận lợi"
+  },
+  "vn_interbank": {
+   "id": "vn_interbank",
+   "name": "Lãi suất liên ngân hàng qua đêm",
+   "available": false,
+   "basedOn": [],
+   "missing": [
+    "vn_interbank_on"
+   ]
+  },
+  "vn_deposit": {
+   "id": "vn_deposit",
+   "name": "Lãi suất huy động 12 tháng",
+   "available": false,
+   "basedOn": [],
+   "missing": [
+    "vn_deposit_12m"
+   ]
+  },
+  "vn_inflation": {
+   "id": "vn_inflation",
+   "name": "Lạm phát Việt Nam",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "vn_cpi_yoy",
+     "name": "CPI Việt Nam (so cùng kỳ)",
+     "value": 3.14,
+     "unit": "%",
+     "asOf": "2026-11-30",
+     "source": "Cục Thống kê (Bộ Tài chính)",
+     "url": "https://www.nso.gov.vn/bai-top/2026/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-mot-va-11-thang-nam-2026/",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": 3.14,
+   "score": 67.2,
+   "detail": "CPI Việt Nam (so cùng kỳ) 3,14 %",
+   "staleInputs": [],
+   "label": "Thuận lợi"
+  },
+  "vn_gdp": {
+   "id": "vn_gdp",
+   "name": "Tăng trưởng GDP Việt Nam",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "wb_vn_gdp_forecast",
+     "name": "Dự báo GDP Việt Nam năm nay (World Bank)",
+     "value": 9.2,
+     "unit": "%",
+     "asOf": "2026-12-09",
+     "source": "VIR – World Bank nâng dự báo GDP Việt Nam 2026 (nhập tay)",
+     "url": "https://vir.com.vn/world-bank-raises-vietnam-growth-forecast-to-92-per-cent-166923.html",
+     "status": "manual"
+    }
+   ],
+   "missing": [],
+   "x": 9.2,
+   "score": 90.0,
+   "detail": "Dự báo GDP Việt Nam năm nay (World Bank) 9,2 %",
+   "staleInputs": [],
+   "label": "Rất thuận lợi"
+  },
+  "vn_exports": {
+   "id": "vn_exports",
+   "name": "Tăng trưởng xuất khẩu",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "vn_export_ytd_growth",
+     "name": "Tăng trưởng xuất khẩu lũy kế",
+     "value": 31.0,
+     "unit": "%",
+     "asOf": "2026-11-30",
+     "source": "Cục Thống kê (Bộ Tài chính)",
+     "url": "https://www.nso.gov.vn/bai-top/2026/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-mot-va-11-thang-nam-2026/",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": 31.0,
+   "score": 80.0,
+   "detail": "Tăng trưởng xuất khẩu lũy kế 31 %",
+   "staleInputs": [],
+   "label": "Rất thuận lợi"
+  },
+  "vn_fdi": {
+   "id": "vn_fdi",
+   "name": "FDI giải ngân",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "vn_fdi_disbursed_growth",
+     "name": "Tăng trưởng FDI giải ngân",
+     "value": 13.6,
+     "unit": "%",
+     "asOf": "2026-11-30",
+     "source": "Cục Thống kê (Bộ Tài chính)",
+     "url": "https://www.nso.gov.vn/bai-top/2026/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-mot-va-11-thang-nam-2026/",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": 13.6,
+   "score": 70.4,
+   "detail": "Tăng trưởng FDI giải ngân 13,6 %",
+   "staleInputs": [],
+   "label": "Rất thuận lợi"
+  },
+  "vn_trade_balance": {
+   "id": "vn_trade_balance",
+   "name": "Cán cân thương mại",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "vn_trade_balance_ytd",
+     "name": "Cán cân thương mại lũy kế",
+     "value": -7.81,
+     "unit": "tỷ USD",
+     "asOf": "2026-11-30",
+     "source": "Cục Thống kê (Bộ Tài chính)",
+     "url": "https://www.nso.gov.vn/bai-top/2026/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-mot-va-11-thang-nam-2026/",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": -7.81,
+   "score": 45.4,
+   "detail": "Cán cân thương mại lũy kế -7,81 tỷ USD",
+   "staleInputs": [],
+   "label": "Trung tính"
+  },
+  "vn_trend": {
+   "id": "vn_trend",
+   "name": "Xu hướng VN-Index",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "vnindex",
+     "name": "VN-Index",
+     "value": 1660.1,
+     "unit": "điểm",
+     "asOf": "2026-12-11",
+     "source": "VNDirect (dữ liệu sàn HOSE)",
+     "url": "https://dstock.vndirect.com.vn/",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": -6.4212,
+   "score": 25.7,
+   "detail": "VN-Index 1.660 điểm, cách TB 200 phiên -6,42 %",
+   "staleInputs": [],
+   "label": "Rất bất lợi"
+  },
+  "vn_foreign": {
+   "id": "vn_foreign",
+   "name": "Dòng vốn khối ngoại (20 phiên)",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "foreign_net_20d",
+     "name": "Khối ngoại ròng (20 phiên)",
+     "value": -14212.4852,
+     "unit": "tỷ đồng",
+     "asOf": "2026-12-11",
+     "source": "Tính từ: Khối ngoại mua/bán ròng HOSE",
+     "url": null,
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": -14212.4852,
+   "score": 18.7,
+   "detail": "Khối ngoại ròng (20 phiên) -14.212 tỷ đồng",
+   "staleInputs": [],
+   "label": "Rất bất lợi"
+  },
+  "vn_liquidity": {
+   "id": "vn_liquidity",
+   "name": "Thanh khoản HOSE (TB 20 phiên)",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "hose_value_20d",
+     "name": "Giá trị giao dịch HOSE (TB 20 phiên)",
+     "value": 14155.1545,
+     "unit": "tỷ đồng",
+     "asOf": "2026-12-11",
+     "source": "Tính từ: Giá trị giao dịch HOSE",
+     "url": null,
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": 14155.1545,
+   "score": 53.1,
+   "detail": "Giá trị giao dịch HOSE (TB 20 phiên) 14.155 tỷ đồng",
+   "staleInputs": [],
+   "label": "Trung tính"
+  },
+  "spx_trend": {
+   "id": "spx_trend",
+   "name": "Xu hướng S&P 500",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "spx",
+     "name": "S&P 500",
+     "value": 7046.57,
+     "unit": "điểm",
+     "asOf": "2026-12-11 04:26",
+     "source": "Yahoo Finance (không chính thức)",
+     "url": "https://finance.yahoo.com/quote/%5EGSPC",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": -4.4397,
+   "score": 32.2,
+   "detail": "S&P 500 7.047 điểm, cách TB 200 phiên -4,44 %",
+   "staleInputs": [],
+   "label": "Bất lợi"
+  },
+  "btc_trend": {
+   "id": "btc_trend",
+   "name": "Xu hướng Bitcoin",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "btc",
+     "name": "Bitcoin",
+     "value": 46793.485603,
+     "unit": "USD",
+     "asOf": "2026-12-11 16:52",
+     "source": "CoinGecko",
+     "url": "https://www.coingecko.com/en/coins/bitcoin",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": -33.2832,
+   "score": 10.0,
+   "detail": "Bitcoin 46.793 USD, cách TB 200 phiên -33,28 %",
+   "staleInputs": [],
+   "label": "Rất bất lợi"
+  },
+  "btc_etf": {
+   "id": "btc_etf",
+   "name": "Dòng tiền ETF Bitcoin (20 phiên)",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "btc_etf_flow_20d",
+     "name": "Dòng tiền ETF BTC (20 phiên)",
+     "value": -4933.1,
+     "unit": "triệu USD",
+     "asOf": "2026-12-10",
+     "source": "Tính từ: Dòng tiền ETF BTC giao ngay (ngày)",
+     "url": null,
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": -4933.1,
+   "score": 15.3,
+   "detail": "Dòng tiền ETF BTC (20 phiên) -4.933 triệu USD",
+   "staleInputs": [],
+   "label": "Rất bất lợi"
+  },
+  "stablecoin": {
+   "id": "stablecoin",
+   "name": "Tăng trưởng stablecoin (30 ngày)",
+   "available": false,
+   "basedOn": [],
+   "missing": [
+    "stablecoin_mcap (chưa đủ lịch sử)"
+   ]
+  },
+  "crypto_leverage": {
+   "id": "crypto_leverage",
+   "name": "Đòn bẩy crypto (funding rate)",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "btc_funding",
+     "name": "Funding rate BTC (8 giờ)",
+     "value": 0.001189,
+     "unit": "%",
+     "asOf": "2026-12-11 16:53",
+     "source": "Binance",
+     "url": "https://www.binance.com/en/futures/funding-history/perpetual/real-time-funding-rate",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": 0.0012,
+   "score": 64.4,
+   "detail": "Funding rate BTC (8 giờ) 0,0012 %",
+   "staleInputs": [],
+   "label": "Thuận lợi"
+  },
+  "oi_heat": {
+   "id": "oi_heat",
+   "name": "Open interest BTC (7 ngày)",
+   "available": false,
+   "basedOn": [],
+   "missing": [
+    "btc_oi (chưa đủ lịch sử)"
+   ]
+  },
+  "re_trend": {
+   "id": "re_trend",
+   "name": "Xu hướng ngành BĐS (VNREAL)",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "vnreal",
+     "name": "Chỉ số ngành BĐS (VNREAL)",
+     "value": 3176.44,
+     "unit": "điểm",
+     "asOf": "2026-12-11",
+     "source": "VNDirect (dữ liệu sàn HOSE)",
+     "url": "https://dstock.vndirect.com.vn/",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": 4.8234,
+   "score": 64.5,
+   "detail": "Chỉ số ngành BĐS (VNREAL) 3.176 điểm, cách TB 200 phiên +4,82 %",
+   "staleInputs": [],
+   "label": "Thuận lợi"
+  },
+  "re_relative": {
+   "id": "re_relative",
+   "name": "BĐS so với VN-Index (30 ngày)",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "re_vs_vnindex",
+     "name": "Sức mạnh tương đối BĐS / VN-Index (30 ngày)",
+     "value": 2.5202,
+     "unit": "điểm %",
+     "asOf": "2026-12-11",
+     "source": "Tính từ: Chỉ số ngành BĐS (VNREAL), VN-Index",
+     "url": null,
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": 2.5202,
+   "score": 56.3,
+   "detail": "Sức mạnh tương đối BĐS / VN-Index (30 ngày) 2,52 điểm %",
+   "staleInputs": [],
+   "label": "Thuận lợi"
+  },
+  "re_breadth": {
+   "id": "re_breadth",
+   "name": "Độ rộng rổ cổ phiếu BĐS (trên TB 50 phiên)",
+   "available": true,
+   "basedOn": [
+    {
+     "id": "re_vhm",
+     "name": "VHM – Vinhomes",
+     "value": 54.9,
+     "unit": "nghìn đồng",
+     "asOf": "2026-12-11",
+     "source": "VNDirect (dữ liệu sàn)",
+     "url": "https://dstock.vndirect.com.vn/tong-quan/VHM",
+     "status": "ok"
+    },
+    {
+     "id": "re_vic",
+     "name": "VIC – Vingroup",
+     "value": 247.5,
+     "unit": "nghìn đồng",
+     "asOf": "2026-12-11",
+     "source": "VNDirect (dữ liệu sàn)",
+     "url": "https://dstock.vndirect.com.vn/tong-quan/VIC",
+     "status": "ok"
+    },
+    {
+     "id": "re_nvl",
+     "name": "NVL – Novaland",
+     "value": 9.98,
+     "unit": "nghìn đồng",
+     "asOf": "2026-12-11",
+     "source": "VNDirect (dữ liệu sàn)",
+     "url": "https://dstock.vndirect.com.vn/tong-quan/NVL",
+     "status": "ok"
+    },
+    {
+     "id": "re_kdh",
+     "name": "KDH – Khang Điền",
+     "value": 13.15,
+     "unit": "nghìn đồng",
+     "asOf": "2026-12-11",
+     "source": "VNDirect (dữ liệu sàn)",
+     "url": "https://dstock.vndirect.com.vn/tong-quan/KDH",
+     "status": "ok"
+    },
+    {
+     "id": "re_dxg",
+     "name": "DXG – Đất Xanh",
+     "value": 9.94,
+     "unit": "nghìn đồng",
+     "asOf": "2026-12-11",
+     "source": "VNDirect (dữ liệu sàn)",
+     "url": "https://dstock.vndirect.com.vn/tong-quan/DXG",
+     "status": "ok"
+    },
+    {
+     "id": "re_nlg",
+     "name": "NLG – Nam Long",
+     "value": 19.9,
+     "unit": "nghìn đồng",
+     "asOf": "2026-12-11",
+     "source": "VNDirect (dữ liệu sàn)",
+     "url": "https://dstock.vndirect.com.vn/tong-quan/NLG",
+     "status": "ok"
+    },
+    {
+     "id": "re_pdr",
+     "name": "PDR – Phát Đạt",
+     "value": 10.55,
+     "unit": "nghìn đồng",
+     "asOf": "2026-12-11",
+     "source": "VNDirect (dữ liệu sàn)",
+     "url": "https://dstock.vndirect.com.vn/tong-quan/PDR",
+     "status": "ok"
+    },
+    {
+     "id": "re_dig",
+     "name": "DIG – DIC Corp",
+     "value": 9.15,
+     "unit": "nghìn đồng",
+     "asOf": "2026-12-11",
+     "source": "VNDirect (dữ liệu sàn)",
+     "url": "https://dstock.vndirect.com.vn/tong-quan/DIG",
+     "status": "ok"
+    },
+    {
+     "id": "ip_kbc",
+     "name": "KBC – Kinh Bắc (KCN)",
+     "value": 26.8,
+     "unit": "nghìn đồng",
+     "asOf": "2026-12-11",
+     "source": "VNDirect (dữ liệu sàn)",
+     "url": "https://dstock.vndirect.com.vn/tong-quan/KBC",
+     "status": "ok"
+    },
+    {
+     "id": "ip_idc",
+     "name": "IDC – IDICO (KCN)",
+     "value": 36.4,
+     "unit": "nghìn đồng",
+     "asOf": "2026-12-11",
+     "source": "VNDirect (dữ liệu sàn)",
+     "url": "https://dstock.vndirect.com.vn/tong-quan/IDC",
+     "status": "ok"
+    },
+    {
+     "id": "ip_bcm",
+     "name": "BCM – Becamex (KCN)",
+     "value": 31.85,
+     "unit": "nghìn đồng",
+     "asOf": "2026-12-11",
+     "source": "VNDirect (dữ liệu sàn)",
+     "url": "https://dstock.vndirect.com.vn/tong-quan/BCM",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": 27.2727,
+   "score": 32.7,
+   "detail": "3/11 mã trên TB 50 phiên (27,27 %)",
+   "staleInputs": [],
+   "label": "Bất lợi"
+  },
+  "re_mortgage": {
+   "id": "re_mortgage",
+   "name": "Lãi suất vay mua nhà",
+   "available": false,
+   "basedOn": [],
+   "missing": [
+    "re_mortgage_rate"
+   ]
+  },
+  "re_credit": {
+   "id": "re_credit",
+   "name": "Tín dụng BĐS",
+   "available": false,
+   "basedOn": [],
+   "missing": [
+    "re_credit_growth"
+   ]
+  }
+ },
+ "alerts": {
+  "active": [
+   {
+    "id": "dxy_strong",
+    "level": "warn",
+    "title": "USD mạnh lên",
+    "action": "Áp lực lên tỷ giá và dòng vốn vào thị trường mới nổi: theo dõi khối ngoại.",
+    "conditions": [
+     {
+      "text": "Chỉ số USD (DXY) 105,1 điểm > 105 điểm",
+      "result": true,
+      "refs": [
+       {
+        "id": "dxy",
+        "name": "Chỉ số USD (DXY)",
+        "value": 105.126,
+        "unit": "điểm",
+        "asOf": "2026-12-11 16:43",
+        "source": "Yahoo Finance (không chính thức)",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
+        "status": "ok"
+       }
+      ]
+     },
+     {
+      "text": "Chỉ số USD (DXY) thay đổi 30 ngày 2,15 % > 1 %",
+      "result": true,
+      "refs": [
+       {
+        "id": "dxy",
+        "name": "Chỉ số USD (DXY)",
+        "value": 105.126,
+        "unit": "điểm",
+        "asOf": "2026-12-11 16:43",
+        "source": "Yahoo Finance (không chính thức)",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "vix_high",
+    "level": "warn",
+    "title": "Biến động thị trường Mỹ tăng",
+    "action": "Không dùng đòn bẩy; giải ngân chia nhỏ.",
+    "conditions": [
+     {
+      "text": "Chỉ số biến động VIX 27,26 điểm > 25 điểm",
+      "result": true,
+      "refs": [
+       {
+        "id": "vix",
+        "name": "Chỉ số biến động VIX",
+        "value": 27.26,
+        "unit": "điểm",
+        "asOf": "2026-12-11 16:38",
+        "source": "Yahoo Finance (không chính thức)",
+        "url": "https://finance.yahoo.com/quote/%5EVIX",
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "etf_outflow",
+    "level": "warn",
+    "title": "ETF Bitcoin rút ròng mạnh",
+    "action": "Dòng tiền tổ chức đang rời đi: chưa giải ngân mạnh vào crypto.",
+    "conditions": [
+     {
+      "text": "Dòng tiền ETF BTC (20 phiên) -4.933 triệu USD < -3.000 triệu USD",
+      "result": true,
+      "refs": [
+       {
+        "id": "btc_etf_flow_20d",
+        "name": "Dòng tiền ETF BTC (20 phiên)",
+        "value": -4933.1,
+        "unit": "triệu USD",
+        "asOf": "2026-12-10",
+        "source": "Tính từ: Dòng tiền ETF BTC giao ngay (ngày)",
+        "url": null,
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "foreign_selling",
+    "level": "warn",
+    "title": "Khối ngoại bán ròng mạnh",
+    "action": "Áp lực cung lên cổ phiếu vốn hóa lớn: ưu tiên cổ phiếu có dòng tiền trong nước.",
+    "conditions": [
+     {
+      "text": "Khối ngoại ròng (20 phiên) -14.212 tỷ đồng < -10.000 tỷ đồng",
+      "result": true,
+      "refs": [
+       {
+        "id": "foreign_net_20d",
+        "name": "Khối ngoại ròng (20 phiên)",
+        "value": -14212.4852,
+        "unit": "tỷ đồng",
+        "asOf": "2026-12-11",
+        "source": "Tính từ: Khối ngoại mua/bán ròng HOSE",
+        "url": null,
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "fear_extreme",
+    "level": "info",
+    "title": "Tâm lý crypto sợ hãi cực độ",
+    "action": "Trong quá khứ thường gần vùng đáy ngắn hạn, nhưng không phải tín hiệu mua chắc chắn; chỉ tích lũy nhỏ, chia nhiều lần.",
+    "conditions": [
+     {
+      "text": "Chỉ số Sợ hãi & Tham lam 5 điểm <= 15 điểm",
+      "result": true,
+      "refs": [
+       {
+        "id": "fear_greed",
+        "name": "Chỉ số Sợ hãi & Tham lam",
+        "value": 5.0,
+        "unit": "điểm",
+        "asOf": "2026-12-11",
+        "source": "alternative.me",
+        "url": "https://alternative.me/crypto/fear-and-greed-index/",
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sjc_premium",
+    "level": "info",
+    "title": "Vàng SJC chênh cao so với thế giới",
+    "action": "Mua vàng miếng chịu rủi ro chênh lệch thu hẹp; cân nhắc vàng nhẫn hoặc chờ.",
+    "conditions": [
+     {
+      "text": "Chênh lệch SJC – thế giới 16,69 triệu đồng/lượng > 10 triệu đồng/lượng",
+      "result": true,
+      "refs": [
+       {
+        "id": "sjc_premium",
+        "name": "Chênh lệch SJC – thế giới",
+        "value": 16.688,
+        "unit": "triệu đồng/lượng",
+        "asOf": "2026-12-11",
+        "source": "Tính từ: Vàng SJC bán ra (TP.HCM), Vàng thế giới quy đổi",
+        "url": null,
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "vn_below_ma200",
+    "level": "info",
+    "title": "VN-Index dưới trung bình 200 phiên",
+    "action": "Xu hướng dài hạn chưa tích cực: giải ngân từng phần.",
+    "conditions": [
+     {
+      "text": "VN-Index so với TB 200 phiên -6,42 % < 0 %",
+      "result": true,
+      "refs": [
+       {
+        "id": "vnindex",
+        "name": "VN-Index",
+        "value": 1660.1,
+        "unit": "điểm",
+        "asOf": "2026-12-11",
+        "source": "VNDirect (dữ liệu sàn HOSE)",
+        "url": "https://dstock.vndirect.com.vn/",
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "inactive": [
+   {
+    "id": "usdvnd_pressure",
+    "level": "warn",
+    "title": "Áp lực tỷ giá USD/VND",
+    "action": "Hạn chế cổ phiếu nhạy tỷ giá (nợ USD, nhập khẩu); cân nhắc phòng rủi ro tỷ giá cho phần tiền VND.",
+    "conditions": [
+     {
+      "text": "USD/VND – Vietcombank bán ra 26.250 VND > 26.400 VND",
+      "result": false,
+      "refs": [
+       {
+        "id": "usdvnd_vcb_sell",
+        "name": "USD/VND – Vietcombank bán ra",
+        "value": 26250.0,
+        "unit": "VND",
+        "asOf": "2026-12-11",
+        "source": "Vietcombank",
+        "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
+        "status": "ok"
+       }
+      ]
+     },
+     {
+      "text": "USD/VND – Vietcombank bán ra thay đổi 30 ngày 1,59 % > 1 %",
+      "result": true,
+      "refs": [
+       {
+        "id": "usdvnd_vcb_sell",
+        "name": "USD/VND – Vietcombank bán ra",
+        "value": 26250.0,
+        "unit": "VND",
+        "asOf": "2026-12-11",
+        "source": "Vietcombank",
+        "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "usdvnd_band",
+    "level": "danger",
+    "title": "Tỷ giá sát trần biên độ",
+    "action": "Khả năng NHNN can thiệp (bán USD, hút tiền) làm lãi suất liên ngân hàng tăng: thận trọng với cổ phiếu và BĐS.",
+    "conditions": [
+     {
+      "text": "USD/VND – Vietcombank bán ra so với Tỷ giá trung tâm NHNN 2,18 % > 4,5 %",
+      "result": false,
+      "refs": [
+       {
+        "id": "usdvnd_vcb_sell",
+        "name": "USD/VND – Vietcombank bán ra",
+        "value": 26250.0,
+        "unit": "VND",
+        "asOf": "2026-12-11",
+        "source": "Vietcombank",
+        "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
+        "status": "ok"
+       },
+       {
+        "id": "usdvnd_central",
+        "name": "Tỷ giá trung tâm NHNN",
+        "value": 25689.0,
+        "unit": "VND",
+        "asOf": "2026-12-11",
+        "source": "Ngân hàng Nhà nước Việt Nam",
+        "url": "https://sbv.gov.vn/t%E1%BB%B7-gi%C3%A1",
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "us10y_high",
+    "level": "warn",
+    "title": "Lợi suất Mỹ 10 năm cao",
+    "action": "Chi phí vốn toàn cầu cao: không tăng tỷ trọng tài sản rủi ro, ưu tiên định giá thấp.",
+    "conditions": [
+     {
+      "text": "Lợi suất TPCP Mỹ 10 năm 4,93 % > 5 %",
+      "result": false,
+      "refs": [
+       {
+        "id": "us10y",
+        "name": "Lợi suất TPCP Mỹ 10 năm",
+        "value": 4.93,
+        "unit": "%",
+        "asOf": "2026-12-10",
+        "source": "Bộ Tài chính Mỹ (U.S. Treasury)",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "us10y_extreme",
+    "level": "danger",
+    "title": "Lợi suất Mỹ 10 năm vượt vùng nguy hiểm",
+    "action": "Hạ tỷ trọng cổ phiếu và crypto về cận dưới biên độ.",
+    "conditions": [
+     {
+      "text": "Lợi suất TPCP Mỹ 10 năm 4,93 % > 5,25 %",
+      "result": false,
+      "refs": [
+       {
+        "id": "us10y",
+        "name": "Lợi suất TPCP Mỹ 10 năm",
+        "value": 4.93,
+        "unit": "%",
+        "asOf": "2026-12-10",
+        "source": "Bộ Tài chính Mỹ (U.S. Treasury)",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "oil_high",
+    "level": "warn",
+    "title": "Giá dầu cao",
+    "action": "Rủi ro lạm phát chi phí đẩy: hạn chế nhóm hưởng bất lợi từ giá nhiên liệu (hàng không, vận tải).",
+    "conditions": [
+     {
+      "text": "Dầu Brent 84,11 USD/thùng > 95 USD/thùng",
+      "result": false,
+      "refs": [
+       {
+        "id": "brent",
+        "name": "Dầu Brent",
+        "value": 84.11,
+        "unit": "USD/thùng",
+        "asOf": "2026-12-11 16:43",
+        "source": "Yahoo Finance (không chính thức)",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF",
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "oil_extreme",
+    "level": "danger",
+    "title": "Sốc giá dầu",
+    "action": "Kịch bản tiêu cực đang mạnh lên: ưu tiên tiền mặt, vàng.",
+    "conditions": [
+     {
+      "text": "Dầu Brent 84,11 USD/thùng > 110 USD/thùng",
+      "result": false,
+      "refs": [
+       {
+        "id": "brent",
+        "name": "Dầu Brent",
+        "value": 84.11,
+        "unit": "USD/thùng",
+        "asOf": "2026-12-11 16:43",
+        "source": "Yahoo Finance (không chính thức)",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF",
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "vix_extreme",
+    "level": "danger",
+    "title": "Hoảng loạn trên thị trường Mỹ",
+    "action": "Giảm rủi ro, chờ biến động hạ nhiệt trước khi mua lại.",
+    "conditions": [
+     {
+      "text": "Chỉ số biến động VIX 27,26 điểm > 35 điểm",
+      "result": false,
+      "refs": [
+       {
+        "id": "vix",
+        "name": "Chỉ số biến động VIX",
+        "value": 27.26,
+        "unit": "điểm",
+        "asOf": "2026-12-11 16:38",
+        "source": "Yahoo Finance (không chính thức)",
+        "url": "https://finance.yahoo.com/quote/%5EVIX",
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "crypto_leverage",
+    "level": "danger",
+    "title": "Đòn bẩy crypto quá nóng",
+    "action": "Rủi ro quét thanh lý: cắt đòn bẩy phái sinh.",
+    "conditions": [
+     {
+      "text": "Funding rate BTC (8 giờ) 0,0012 % > 0,05 %",
+      "result": false,
+      "refs": [
+       {
+        "id": "btc_funding",
+        "name": "Funding rate BTC (8 giờ)",
+        "value": 0.001189,
+        "unit": "%",
+        "asOf": "2026-12-11 16:53",
+        "source": "Binance",
+        "url": "https://www.binance.com/en/futures/funding-history/perpetual/real-time-funding-rate",
+        "status": "ok"
+       }
+      ]
+     },
+     {
+      "text": "Open interest BTC (Binance) thay đổi 7 ngày: thiếu số",
+      "result": null,
+      "refs": [
+       {
+        "id": "btc_oi",
+        "name": "Open interest BTC (Binance)",
+        "value": 113307.318,
+        "unit": "BTC",
+        "asOf": "2026-12-11 16:53",
+        "source": "Binance",
+        "url": "https://www.binance.com/en/futures/BTCUSDT",
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "greed_extreme",
+    "level": "warn",
+    "title": "Tâm lý crypto tham lam cực độ",
+    "action": "Cân nhắc chốt lời một phần.",
+    "conditions": [
+     {
+      "text": "Chỉ số Sợ hãi & Tham lam 5 điểm >= 85 điểm",
+      "result": false,
+      "refs": [
+       {
+        "id": "fear_greed",
+        "name": "Chỉ số Sợ hãi & Tham lam",
+        "value": 5.0,
+        "unit": "điểm",
+        "asOf": "2026-12-11",
+        "source": "alternative.me",
+        "url": "https://alternative.me/crypto/fear-and-greed-index/",
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "yen_carry",
+    "level": "warn",
+    "title": "Đồng yên tăng mạnh (rủi ro gỡ carry trade)",
+    "action": "Rủi ro bán tháo dây chuyền ở tài sản rủi ro toàn cầu, nhất là crypto.",
+    "conditions": [
+     {
+      "text": "USD/JPY thay đổi 30 ngày 1,54 % < -3 %",
+      "result": false,
+      "refs": [
+       {
+        "id": "usdjpy",
+        "name": "USD/JPY",
+        "value": 161.153,
+        "unit": "JPY",
+        "asOf": "2026-12-11 16:53",
+        "source": "Yahoo Finance (không chính thức)",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX",
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "curve_inverted",
+    "level": "info",
+    "title": "Đường cong lợi suất Mỹ đảo ngược",
+    "action": "Tín hiệu suy thoái sớm; theo dõi việc làm Mỹ.",
+    "conditions": [
+     {
+      "text": "Chênh lệch 10 năm – 2 năm 0,15 điểm % < 0 điểm %",
+      "result": false,
+      "refs": [
+       {
+        "id": "curve_2s10s",
+        "name": "Chênh lệch 10 năm – 2 năm",
+        "value": 0.15,
+        "unit": "điểm %",
+        "asOf": "2026-12-10",
+        "source": "Tính từ: Lợi suất TPCP Mỹ 10 năm, Lợi suất TPCP Mỹ 2 năm",
+        "url": null,
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "vn_cpi_high",
+    "level": "warn",
+    "title": "Lạm phát Việt Nam vượt mục tiêu",
+    "action": "NHNN khó nới lỏng: lãi suất có thể tăng.",
+    "conditions": [
+     {
+      "text": "CPI Việt Nam (so cùng kỳ) 3,14 % > 4,5 %",
+      "result": false,
+      "refs": [
+       {
+        "id": "vn_cpi_yoy",
+        "name": "CPI Việt Nam (so cùng kỳ)",
+        "value": 3.14,
+        "unit": "%",
+        "asOf": "2026-11-30",
+        "source": "Cục Thống kê (Bộ Tài chính)",
+        "url": "https://www.nso.gov.vn/bai-top/2026/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-mot-va-11-thang-nam-2026/",
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "unevaluated": [
+   {
+    "id": "interbank_high",
+    "level": "danger",
+    "title": "Lãi suất liên ngân hàng tăng nóng",
+    "action": "Thanh khoản VND căng: giảm margin, thận trọng với BĐS và cổ phiếu vay nợ cao.",
+    "conditions": [
+     {
+      "text": "Lãi suất liên ngân hàng qua đêm: thiếu số",
+      "result": null,
+      "refs": [
+       {
+        "id": "vn_interbank_on",
+        "name": "Lãi suất liên ngân hàng qua đêm",
+        "value": null,
+        "unit": "%",
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "status": "missing"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "scenarios": {
+  "items": [
+   {
+    "id": "base",
+    "name": "Cơ sở: thắt chặt kéo dài, không đổ vỡ",
+    "desc": "Fed giữ lãi suất cao, USD mạnh vừa phải, Việt Nam vẫn tăng trưởng cao nhưng tỷ giá chịu áp lực.",
+    "prior": 55,
+    "probability": 55,
+    "implications": {
+     "vn_equity": "Đi ngang, phân hóa theo ngành",
+     "crypto": "Tích lũy biên độ rộng",
+     "real_estate": "Phục hồi chậm, chọn lọc"
+    },
+    "confirm": [
+     {
+      "text": "US10Y trong vùng 4,5–5%",
+      "result": true,
+      "conditions": [
+       {
+        "text": "Lợi suất TPCP Mỹ 10 năm 4,93 % >= 4,5 %",
+        "result": true,
+        "refs": [
+         {
+          "id": "us10y",
+          "name": "Lợi suất TPCP Mỹ 10 năm",
+          "value": 4.93,
+          "unit": "%",
+          "asOf": "2026-12-10",
+          "source": "Bộ Tài chính Mỹ (U.S. Treasury)",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+          "status": "ok"
+         }
+        ]
+       },
+       {
+        "text": "Lợi suất TPCP Mỹ 10 năm 4,93 % <= 5 %",
+        "result": true,
+        "refs": [
+         {
+          "id": "us10y",
+          "name": "Lợi suất TPCP Mỹ 10 năm",
+          "value": 4.93,
+          "unit": "%",
+          "asOf": "2026-12-10",
+          "source": "Bộ Tài chính Mỹ (U.S. Treasury)",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+          "status": "ok"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": "Brent dưới ngưỡng cao",
+      "result": true,
+      "conditions": [
+       {
+        "text": "Dầu Brent 84,11 USD/thùng < 95 USD/thùng",
+        "result": true,
+        "refs": [
+         {
+          "id": "brent",
+          "name": "Dầu Brent",
+          "value": 84.11,
+          "unit": "USD/thùng",
+          "asOf": "2026-12-11 16:43",
+          "source": "Yahoo Finance (không chính thức)",
+          "url": "https://finance.yahoo.com/quote/BZ%3DF",
+          "status": "ok"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": "Tỷ giá VCB dưới ngưỡng áp lực",
+      "result": true,
+      "conditions": [
+       {
+        "text": "USD/VND – Vietcombank bán ra 26.250 VND < 26.400 VND",
+        "result": true,
+        "refs": [
+         {
+          "id": "usdvnd_vcb_sell",
+          "name": "USD/VND – Vietcombank bán ra",
+          "value": 26250.0,
+          "unit": "VND",
+          "asOf": "2026-12-11",
+          "source": "Vietcombank",
+          "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
+          "status": "ok"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "refute": [
+     {
+      "text": "US10Y vượt vùng nguy hiểm",
+      "result": false,
+      "conditions": [
+       {
+        "text": "Lợi suất TPCP Mỹ 10 năm 4,93 % > 5,25 %",
+        "result": false,
+        "refs": [
+         {
+          "id": "us10y",
+          "name": "Lợi suất TPCP Mỹ 10 năm",
+          "value": 4.93,
+          "unit": "%",
+          "asOf": "2026-12-10",
+          "source": "Bộ Tài chính Mỹ (U.S. Treasury)",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+          "status": "ok"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": "DXY dưới 100",
+      "result": false,
+      "conditions": [
+       {
+        "text": "Chỉ số USD (DXY) 105,1 điểm < 100 điểm",
+        "result": false,
+        "refs": [
+         {
+          "id": "dxy",
+          "name": "Chỉ số USD (DXY)",
+          "value": 105.126,
+          "unit": "điểm",
+          "asOf": "2026-12-11 16:43",
+          "source": "Yahoo Finance (không chính thức)",
+          "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
+          "status": "ok"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bull",
+    "name": "Tích cực: Fed đảo chiều, USD hạ nhiệt",
+    "desc": "Lạm phát Mỹ giảm, Fed ngừng tăng; USD yếu đi, vốn quay lại thị trường mới nổi.",
+    "prior": 20,
+    "probability": 16,
+    "implications": {
+     "vn_equity": "Khối ngoại mua ròng trở lại, xu hướng tăng",
+     "crypto": "Phục hồi mạnh theo thanh khoản",
+     "real_estate": "Lãi suất giảm hỗ trợ phục hồi"
+    },
+    "confirm": [
+     {
+      "text": "DXY dưới 100",
+      "result": false,
+      "conditions": [
+       {
+        "text": "Chỉ số USD (DXY) 105,1 điểm < 100 điểm",
+        "result": false,
+        "refs": [
+         {
+          "id": "dxy",
+          "name": "Chỉ số USD (DXY)",
+          "value": 105.126,
+          "unit": "điểm",
+          "asOf": "2026-12-11 16:43",
+          "source": "Yahoo Finance (không chính thức)",
+          "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
+          "status": "ok"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": "US10Y dưới 4,5%",
+      "result": false,
+      "conditions": [
+       {
+        "text": "Lợi suất TPCP Mỹ 10 năm 4,93 % < 4,5 %",
+        "result": false,
+        "refs": [
+         {
+          "id": "us10y",
+          "name": "Lợi suất TPCP Mỹ 10 năm",
+          "value": 4.93,
+          "unit": "%",
+          "asOf": "2026-12-10",
+          "source": "Bộ Tài chính Mỹ (U.S. Treasury)",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+          "status": "ok"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": "ETF Bitcoin vào ròng 20 phiên",
+      "result": false,
+      "conditions": [
+       {
+        "text": "Dòng tiền ETF BTC (20 phiên) -4.933 triệu USD > 0 triệu USD",
+        "result": false,
+        "refs": [
+         {
+          "id": "btc_etf_flow_20d",
+          "name": "Dòng tiền ETF BTC (20 phiên)",
+          "value": -4933.1,
+          "unit": "triệu USD",
+          "asOf": "2026-12-10",
+          "source": "Tính từ: Dòng tiền ETF BTC giao ngay (ngày)",
+          "url": null,
+          "status": "ok"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": "Khối ngoại mua ròng 20 phiên",
+      "result": false,
+      "conditions": [
+       {
+        "text": "Khối ngoại ròng (20 phiên) -14.212 tỷ đồng > 0 tỷ đồng",
+        "result": false,
+        "refs": [
+         {
+          "id": "foreign_net_20d",
+          "name": "Khối ngoại ròng (20 phiên)",
+          "value": -14212.4852,
+          "unit": "tỷ đồng",
+          "asOf": "2026-12-11",
+          "source": "Tính từ: Khối ngoại mua/bán ròng HOSE",
+          "url": null,
+          "status": "ok"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "refute": [
+     {
+      "text": "DXY trên 105",
+      "result": true,
+      "conditions": [
+       {
+        "text": "Chỉ số USD (DXY) 105,1 điểm > 105 điểm",
+        "result": true,
+        "refs": [
+         {
+          "id": "dxy",
+          "name": "Chỉ số USD (DXY)",
+          "value": 105.126,
+          "unit": "điểm",
+          "asOf": "2026-12-11 16:43",
+          "source": "Yahoo Finance (không chính thức)",
+          "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
+          "status": "ok"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": "Dot plot còn dự kiến tăng lãi suất",
+      "result": true,
+      "conditions": [
+       {
+        "text": "Số lần tăng lãi suất năm tới theo dot plot 2 lần > 0 lần",
+        "result": true,
+        "refs": [
+         {
+          "id": "fed_dots_hikes_next_year",
+          "name": "Số lần tăng lãi suất năm tới theo dot plot",
+          "value": 2.0,
+          "unit": "lần",
+          "asOf": "2026-12-09",
+          "source": "Central Banking – dot plot FOMC 9/12/2026 (nhập tay)",
+          "url": "https://www.centralbanking.com/node/7978186",
+          "status": "manual"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bear",
+    "name": "Tiêu cực: sốc lãi suất và giá dầu",
+    "desc": "Dầu tăng vọt do xung đột, lạm phát quay lại, lợi suất Mỹ vượt 5,25%, USD tăng mạnh.",
+    "prior": 25,
+    "probability": 29,
+    "implications": {
+     "vn_equity": "Giảm mạnh, khối ngoại bán ròng",
+     "crypto": "Giảm sâu, thanh lý đòn bẩy",
+     "real_estate": "Thanh khoản đóng băng, áp lực trái phiếu đáo hạn"
+    },
+    "confirm": [
+     {
+      "text": "Brent trên 110 USD",
+      "result": false,
+      "conditions": [
+       {
+        "text": "Dầu Brent 84,11 USD/thùng > 110 USD/thùng",
+        "result": false,
+        "refs": [
+         {
+          "id": "brent",
+          "name": "Dầu Brent",
+          "value": 84.11,
+          "unit": "USD/thùng",
+          "asOf": "2026-12-11 16:43",
+          "source": "Yahoo Finance (không chính thức)",
+          "url": "https://finance.yahoo.com/quote/BZ%3DF",
+          "status": "ok"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": "US10Y trên 5,25%",
+      "result": false,
+      "conditions": [
+       {
+        "text": "Lợi suất TPCP Mỹ 10 năm 4,93 % > 5,25 %",
+        "result": false,
+        "refs": [
+         {
+          "id": "us10y",
+          "name": "Lợi suất TPCP Mỹ 10 năm",
+          "value": 4.93,
+          "unit": "%",
+          "asOf": "2026-12-10",
+          "source": "Bộ Tài chính Mỹ (U.S. Treasury)",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+          "status": "ok"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": "VIX trên 35",
+      "result": false,
+      "conditions": [
+       {
+        "text": "Chỉ số biến động VIX 27,26 điểm > 35 điểm",
+        "result": false,
+        "refs": [
+         {
+          "id": "vix",
+          "name": "Chỉ số biến động VIX",
+          "value": 27.26,
+          "unit": "điểm",
+          "asOf": "2026-12-11 16:38",
+          "source": "Yahoo Finance (không chính thức)",
+          "url": "https://finance.yahoo.com/quote/%5EVIX",
+          "status": "ok"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": "Tỷ giá VCB trên 26.800",
+      "result": false,
+      "conditions": [
+       {
+        "text": "USD/VND – Vietcombank bán ra 26.250 VND > 26.800 VND",
+        "result": false,
+        "refs": [
+         {
+          "id": "usdvnd_vcb_sell",
+          "name": "USD/VND – Vietcombank bán ra",
+          "value": 26250.0,
+          "unit": "VND",
+          "asOf": "2026-12-11",
+          "source": "Vietcombank",
+          "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
+          "status": "ok"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "refute": [
+     {
+      "text": "Brent dưới 75 USD",
+      "result": false,
+      "conditions": [
+       {
+        "text": "Dầu Brent 84,11 USD/thùng < 75 USD/thùng",
+        "result": false,
+        "refs": [
+         {
+          "id": "brent",
+          "name": "Dầu Brent",
+          "value": 84.11,
+          "unit": "USD/thùng",
+          "asOf": "2026-12-11 16:43",
+          "source": "Yahoo Finance (không chính thức)",
+          "url": "https://finance.yahoo.com/quote/BZ%3DF",
+          "status": "ok"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": "VIX dưới 16",
+      "result": false,
+      "conditions": [
+       {
+        "text": "Chỉ số biến động VIX 27,26 điểm < 16 điểm",
+        "result": false,
+        "refs": [
+         {
+          "id": "vix",
+          "name": "Chỉ số biến động VIX",
+          "value": 27.26,
+          "unit": "điểm",
+          "asOf": "2026-12-11 16:38",
+          "source": "Yahoo Finance (không chính thức)",
+          "url": "https://finance.yahoo.com/quote/%5EVIX",
+          "status": "ok"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "signals": [
+   {
+    "text": "Dot plot dự kiến tăng tiếp",
+    "shift": {
+     "bear": 4,
+     "bull": -4
+    },
+    "conditions": [
+     {
+      "text": "Số lần tăng lãi suất năm tới theo dot plot 2 lần > 0 lần",
+      "result": true,
+      "refs": [
+       {
+        "id": "fed_dots_hikes_next_year",
+        "name": "Số lần tăng lãi suất năm tới theo dot plot",
+        "value": 2.0,
+        "unit": "lần",
+        "asOf": "2026-12-09",
+        "source": "Central Banking – dot plot FOMC 9/12/2026 (nhập tay)",
+        "url": "https://www.centralbanking.com/node/7978186",
+        "status": "manual"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "top": "base"
+ },
+ "allocation": {
+  "conservative": {
+   "label": "Thận trọng (ưu tiên bảo toàn vốn)",
+   "classes": [
+    {
+     "id": "cash",
+     "name": "Tiền mặt/Trái phiếu",
+     "pct": 60,
+     "band": null,
+     "reason": "phần còn lại"
+    },
+    {
+     "id": "vn_equity",
+     "name": "CP Việt Nam",
+     "pct": 15,
+     "band": [
+      10,
+      25
+     ],
+     "reason": "điểm 42,2"
+    },
+    {
+     "id": "global_equity",
+     "name": "CP Quốc tế",
+     "pct": 7,
+     "band": [
+      5,
+      15
+     ],
+     "reason": "điểm 36,4"
+    },
+    {
+     "id": "crypto",
+     "name": "Crypto",
+     "pct": 0,
+     "band": [
+      0,
+      3
+     ],
+     "reason": "điểm 28,8"
+    },
+    {
+     "id": "real_estate",
+     "name": "Bất động sản",
+     "pct": 0,
+     "band": [
+      0,
+      10
+     ],
+     "reason": "thiếu dữ liệu nên dùng cận dưới"
+    },
+    {
+     "id": "gold",
+     "name": "Vàng/Hàng hóa",
+     "pct": 18,
+     "band": [
+      10,
+      20
+     ],
+     "reason": "ngược chiều điểm Chứng khoán quốc tế 36,4"
+    }
+   ]
+  },
+  "balanced": {
+   "label": "Cân bằng (tăng trưởng có phòng thủ)",
+   "classes": [
+    {
+     "id": "cash",
+     "name": "Tiền mặt/Trái phiếu",
+     "pct": 49,
+     "band": null,
+     "reason": "phần còn lại"
+    },
+    {
+     "id": "vn_equity",
+     "name": "CP Việt Nam",
+     "pct": 21,
+     "band": [
+      15,
+      35
+     ],
+     "reason": "điểm 42,2"
+    },
+    {
+     "id": "global_equity",
+     "name": "CP Quốc tế",
+     "pct": 12,
+     "band": [
+      10,
+      25
+     ],
+     "reason": "điểm 36,4"
+    },
+    {
+     "id": "crypto",
+     "name": "Crypto",
+     "pct": 0,
+     "band": [
+      0,
+      8
+     ],
+     "reason": "điểm 28,8"
+    },
+    {
+     "id": "real_estate",
+     "name": "Bất động sản",
+     "pct": 5,
+     "band": [
+      5,
+      15
+     ],
+     "reason": "thiếu dữ liệu nên dùng cận dưới"
+    },
+    {
+     "id": "gold",
+     "name": "Vàng/Hàng hóa",
+     "pct": 13,
+     "band": [
+      5,
+      15
+     ],
+     "reason": "ngược chiều điểm Chứng khoán quốc tế 36,4"
+    }
+   ]
+  },
+  "aggressive": {
+   "label": "Tăng trưởng (chấp nhận biến động)",
+   "classes": [
+    {
+     "id": "cash",
+     "name": "Tiền mặt/Trái phiếu",
+     "pct": 39,
+     "band": null,
+     "reason": "phần còn lại"
+    },
+    {
+     "id": "vn_equity",
+     "name": "CP Việt Nam",
+     "pct": 26,
+     "band": [
+      20,
+      40
+     ],
+     "reason": "điểm 42,2"
+    },
+    {
+     "id": "global_equity",
+     "name": "CP Quốc tế",
+     "pct": 17,
+     "band": [
+      15,
+      30
+     ],
+     "reason": "điểm 36,4"
+    },
+    {
+     "id": "crypto",
+     "name": "Crypto",
+     "pct": 5,
+     "band": [
+      5,
+      20
+     ],
+     "reason": "điểm 28,8"
+    },
+    {
+     "id": "real_estate",
+     "name": "Bất động sản",
+     "pct": 5,
+     "band": [
+      5,
+      20
+     ],
+     "reason": "thiếu dữ liệu nên dùng cận dưới"
+    },
+    {
+     "id": "gold",
+     "name": "Vàng/Hàng hóa",
+     "pct": 8,
+     "band": [
+      0,
+      10
+     ],
+     "reason": "ngược chiều điểm Chứng khoán quốc tế 36,4"
+    }
+   ]
+  },
+  "riskRules": [
+   "Không dùng đòn bẩy khi điểm vĩ mô của tài sản dưới 45.",
+   "Tái cân bằng khi một nhóm lệch quá 5 điểm % so với tỷ trọng tham khảo.",
+   "Người giữ tài sản bằng VND: khi cảnh báo tỷ giá bật, cân nhắc giữ một phần tiền ở USD hoặc vàng để phòng rủi ro tỷ giá.",
+   "Crypto chỉ nên là phần vốn chấp nhận mất lớn; không vượt cận trên biên độ."
+  ]
+ },
+ "checklist": [
+  {
+   "id": "c1",
+   "text": "DXY và lợi suất US10Y so với ngưỡng",
+   "status": "vượt ngưỡng",
+   "conditions": [
+    {
+     "text": "Chỉ số USD (DXY) 105,1 điểm > 105 điểm",
+     "result": true,
+     "refs": [
+      {
+       "id": "dxy",
+       "name": "Chỉ số USD (DXY)",
+       "value": 105.126,
+       "unit": "điểm",
+       "asOf": "2026-12-11 16:43",
+       "source": "Yahoo Finance (không chính thức)",
+       "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
+       "status": "ok"
+      }
+     ]
+    },
+    {
+     "text": "Lợi suất TPCP Mỹ 10 năm 4,93 % > 5 %",
+     "result": false,
+     "refs": [
+      {
+       "id": "us10y",
+       "name": "Lợi suất TPCP Mỹ 10 năm",
+       "value": 4.93,
+       "unit": "%",
+       "asOf": "2026-12-10",
+       "source": "Bộ Tài chính Mỹ (U.S. Treasury)",
+       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+       "status": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "Tỷ giá USD/VND và khoảng cách tới trần biên độ",
+   "status": "trong ngưỡng",
+   "conditions": [
+    {
+     "text": "USD/VND – Vietcombank bán ra 26.250 VND > 26.400 VND",
+     "result": false,
+     "refs": [
+      {
+       "id": "usdvnd_vcb_sell",
+       "name": "USD/VND – Vietcombank bán ra",
+       "value": 26250.0,
+       "unit": "VND",
+       "asOf": "2026-12-11",
+       "source": "Vietcombank",
+       "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
+       "status": "ok"
+      }
+     ]
+    },
+    {
+     "text": "USD/VND – Vietcombank bán ra so với Tỷ giá trung tâm NHNN 2,18 % > 4,5 %",
+     "result": false,
+     "refs": [
+      {
+       "id": "usdvnd_vcb_sell",
+       "name": "USD/VND – Vietcombank bán ra",
+       "value": 26250.0,
+       "unit": "VND",
+       "asOf": "2026-12-11",
+       "source": "Vietcombank",
+       "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
+       "status": "ok"
+      },
+      {
+       "id": "usdvnd_central",
+       "name": "Tỷ giá trung tâm NHNN",
+       "value": 25689.0,
+       "unit": "VND",
+       "asOf": "2026-12-11",
+       "source": "Ngân hàng Nhà nước Việt Nam",
+       "url": "https://sbv.gov.vn/t%E1%BB%B7-gi%C3%A1",
+       "status": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "Giá dầu Brent",
+   "status": "trong ngưỡng",
+   "conditions": [
+    {
+     "text": "Dầu Brent 84,11 USD/thùng > 95 USD/thùng",
+     "result": false,
+     "refs": [
+      {
+       "id": "brent",
+       "name": "Dầu Brent",
+       "value": 84.11,
+       "unit": "USD/thùng",
+       "asOf": "2026-12-11 16:43",
+       "source": "Yahoo Finance (không chính thức)",
+       "url": "https://finance.yahoo.com/quote/BZ%3DF",
+       "status": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "Khối ngoại và thanh khoản HOSE",
+   "status": "vượt ngưỡng",
+   "conditions": [
+    {
+     "text": "Khối ngoại ròng (20 phiên) -14.212 tỷ đồng < -10.000 tỷ đồng",
+     "result": true,
+     "refs": [
+      {
+       "id": "foreign_net_20d",
+       "name": "Khối ngoại ròng (20 phiên)",
+       "value": -14212.4852,
+       "unit": "tỷ đồng",
+       "asOf": "2026-12-11",
+       "source": "Tính từ: Khối ngoại mua/bán ròng HOSE",
+       "url": null,
+       "status": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "Dòng tiền ETF Bitcoin và đòn bẩy",
+   "status": "vượt ngưỡng",
+   "conditions": [
+    {
+     "text": "Dòng tiền ETF BTC (20 phiên) -4.933 triệu USD < -3.000 triệu USD",
+     "result": true,
+     "refs": [
+      {
+       "id": "btc_etf_flow_20d",
+       "name": "Dòng tiền ETF BTC (20 phiên)",
+       "value": -4933.1,
+       "unit": "triệu USD",
+       "asOf": "2026-12-10",
+       "source": "Tính từ: Dòng tiền ETF BTC giao ngay (ngày)",
+       "url": null,
+       "status": "ok"
+      }
+     ]
+    },
+    {
+     "text": "Funding rate BTC (8 giờ) 0,0012 % > 0,05 %",
+     "result": false,
+     "refs": [
+      {
+       "id": "btc_funding",
+       "name": "Funding rate BTC (8 giờ)",
+       "value": 0.001189,
+       "unit": "%",
+       "asOf": "2026-12-11 16:53",
+       "source": "Binance",
+       "url": "https://www.binance.com/en/futures/funding-history/perpetual/real-time-funding-rate",
+       "status": "ok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "text": "Lạm phát Việt Nam so với mục tiêu",
+   "status": "trong ngưỡng",
+   "conditions": [
+    {
+     "text": "CPI Việt Nam (so cùng kỳ) 3,14 % > 4,5 %",
+     "result": false,
+     "refs": [
+      {
+       "id": "vn_cpi_yoy",
+       "name": "CPI Việt Nam (so cùng kỳ)",
+       "value": 3.14,
+       "unit": "%",
+       "asOf": "2026-11-30",
+       "source": "Cục Thống kê (Bộ Tài chính)",
+       "url": "https://www.nso.gov.vn/bai-top/2026/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-mot-va-11-thang-nam-2026/",
+       "status": "ok"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "forecasts": [
+  {
+   "id": "fed_dots_hikes_next_year",
+   "name": "Số lần tăng lãi suất năm tới theo dot plot",
+   "value": 2.0,
+   "unit": "lần",
+   "asOf": "2026-12-09",
+   "source": "Central Banking – dot plot FOMC 9/12/2026 (nhập tay)",
+   "url": "https://www.centralbanking.com/node/7978186",
+   "status": "manual",
+   "note": "Trung vị dot plot: thêm 2 lần tăng trong năm 2027"
+  },
+  {
+   "id": "wb_vn_gdp_forecast",
+   "name": "Dự báo GDP Việt Nam năm nay (World Bank)",
+   "value": 9.2,
+   "unit": "%",
+   "asOf": "2026-12-09",
+   "source": "VIR – World Bank nâng dự báo GDP Việt Nam 2026 (nhập tay)",
+   "url": "https://vir.com.vn/world-bank-raises-vietnam-growth-forecast-to-92-per-cent-166923.html",
+   "status": "manual",
+   "note": ""
+  },
+  {
+   "id": "boj_rate",
+   "name": "Lãi suất điều hành BOJ",
+   "value": 1.25,
+   "unit": "%",
+   "asOf": "2026-12-11",
+   "source": "investinglive (dẫn Kyodo) (nhập tay)",
+   "url": "https://investinglive.com/central-banks/boj-tells-tokyo-it-will-lift-rates-to-1-5-next-week-with-2-in-sight-by-june/",
+   "status": "manual",
+   "note": "Lãi suất trước cuộc họp 17–18/12/2026; thị trường chờ tăng lên 1,5%"
+  }
+ ],
+ "thresholds": {
+  "usdvnd_high": {
+   "value": 26400,
+   "unit": "VND",
+   "note": "Giá USD Vietcombank bán ra"
+  },
+  "usdvnd_extreme": {
+   "value": 26800,
+   "unit": "VND"
+  },
+  "fx_band_warn": {
+   "value": 4.5,
+   "unit": "%",
+   "note": "Giá VCB bán cao hơn tỷ giá trung tâm (trần biên độ là +5%)"
+  },
+  "us10y_high": {
+   "value": 5.0,
+   "unit": "%"
+  },
+  "us10y_extreme": {
+   "value": 5.25,
+   "unit": "%"
+  },
+  "us10y_low": {
+   "value": 4.5,
+   "unit": "%"
+  },
+  "dxy_high": {
+   "value": 105,
+   "unit": "điểm"
+  },
+  "dxy_low": {
+   "value": 100,
+   "unit": "điểm"
+  },
+  "brent_high": {
+   "value": 95,
+   "unit": "USD/thùng"
+  },
+  "brent_extreme": {
+   "value": 110,
+   "unit": "USD/thùng"
+  },
+  "vix_high": {
+   "value": 25,
+   "unit": "điểm"
+  },
+  "vix_extreme": {
+   "value": 35,
+   "unit": "điểm"
+  },
+  "interbank_high": {
+   "value": 7,
+   "unit": "%"
+  },
+  "funding_hot": {
+   "value": 0.05,
+   "unit": "%/8 giờ"
+  },
+  "oi_jump_7d": {
+   "value": 15,
+   "unit": "%"
+  },
+  "etf_outflow_20d": {
+   "value": -3000,
+   "unit": "triệu USD"
+  },
+  "foreign_sell_20d": {
+   "value": -10000,
+   "unit": "tỷ đồng"
+  },
+  "fear_extreme": {
+   "value": 15,
+   "unit": "điểm"
+  },
+  "greed_extreme": {
+   "value": 85,
+   "unit": "điểm"
+  },
+  "yen_jump_30d": {
+   "value": -3,
+   "unit": "%",
+   "note": "USD/JPY giảm mạnh = yên tăng mạnh, rủi ro gỡ carry trade"
+  },
+  "vn_cpi_target": {
+   "value": 4.5,
+   "unit": "%",
+   "note": "Mục tiêu lạm phát của Quốc hội"
+  },
+  "sjc_premium_high": {
+   "value": 10,
+   "unit": "triệu đồng/lượng"
+  }
+ },
+ "disclaimer": "Nhận định sinh tự động theo quy tắc cố định từ số liệu công khai, chỉ để tham khảo. Không phải tư vấn đầu tư cá nhân; tự chịu trách nhiệm với quyết định của mình."
+}

@@ -1,0 +1,168 @@
+{
+ "generatedAt": "2026-12-11 16:53",
+ "events": [
+  {
+   "date": "2026-12-06",
+   "title": "Việt Nam công bố số liệu kinh tế – xã hội tháng 11",
+   "region": "vietnam",
+   "impact": "medium",
+   "source": "Cục Thống kê (Bộ Tài chính)",
+   "url": "https://www.nso.gov.vn/bao-cao-tinh-hinh-kinh-te-xa-hoi-hang-thang/",
+   "method": "Ước tính theo lịch công bố định kỳ ngày 6 hằng tháng",
+   "note": "Ngày thực tế có thể lệch nếu trùng ngày nghỉ"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Fed (FOMC) công bố lãi suất + dự báo kinh tế, dot plot",
+   "region": "global",
+   "impact": "high",
+   "source": "Cục Dự trữ Liên bang Mỹ (Fed)",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "method": "Đọc từ lịch chính thức",
+   "note": ""
+  },
+  {
+   "date": "2026-12-18",
+   "title": "BOJ (Nhật) công bố chính sách tiền tệ",
+   "region": "global",
+   "impact": "high",
+   "source": "Ngân hàng Trung ương Nhật Bản (BOJ)",
+   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+   "method": "Đọc từ lịch chính thức",
+   "note": "Ảnh hưởng tới carry trade đồng yên"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Mỹ công bố GDP – GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+   "region": "global",
+   "impact": "medium",
+   "source": "Cục Phân tích Kinh tế Mỹ (BEA)",
+   "url": "https://www.bea.gov/news/schedule",
+   "method": "Đọc từ lịch chính thức",
+   "note": ""
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Mỹ công bố PCE (thước đo lạm phát Fed theo dõi) – Personal Income and Outlays, November 2026",
+   "region": "global",
+   "impact": "high",
+   "source": "Cục Phân tích Kinh tế Mỹ (BEA)",
+   "url": "https://www.bea.gov/news/schedule",
+   "method": "Đọc từ lịch chính thức",
+   "note": ""
+  },
+  {
+   "date": "2027-01-06",
+   "title": "Việt Nam công bố số liệu kinh tế – xã hội tháng 12 + GDP quý",
+   "region": "vietnam",
+   "impact": "high",
+   "source": "Cục Thống kê (Bộ Tài chính)",
+   "url": "https://www.nso.gov.vn/bao-cao-tinh-hinh-kinh-te-xa-hoi-hang-thang/",
+   "method": "Ước tính theo lịch công bố định kỳ ngày 6 hằng tháng",
+   "note": "Ngày thực tế có thể lệch nếu trùng ngày nghỉ"
+  },
+  {
+   "date": "2027-01-22",
+   "title": "BOJ (Nhật) công bố chính sách tiền tệ + báo cáo triển vọng",
+   "region": "global",
+   "impact": "high",
+   "source": "Ngân hàng Trung ương Nhật Bản (BOJ)",
+   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+   "method": "Đọc từ lịch chính thức",
+   "note": "Ảnh hưởng tới carry trade đồng yên"
+  },
+  {
+   "date": "2027-01-27",
+   "title": "Fed (FOMC) công bố lãi suất",
+   "region": "global",
+   "impact": "high",
+   "source": "Cục Dự trữ Liên bang Mỹ (Fed)",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "method": "Đọc từ lịch chính thức",
+   "note": ""
+  },
+  {
+   "date": "2027-02-06",
+   "title": "Việt Nam công bố số liệu kinh tế – xã hội tháng 1",
+   "region": "vietnam",
+   "impact": "medium",
+   "source": "Cục Thống kê (Bộ Tài chính)",
+   "url": "https://www.nso.gov.vn/bao-cao-tinh-hinh-kinh-te-xa-hoi-hang-thang/",
+   "method": "Ước tính theo lịch công bố định kỳ ngày 6 hằng tháng",
+   "note": "Ngày thực tế có thể lệch nếu trùng ngày nghỉ"
+  },
+  {
+   "date": "2027-03-06",
+   "title": "Việt Nam công bố số liệu kinh tế – xã hội tháng 2",
+   "region": "vietnam",
+   "impact": "medium",
+   "source": "Cục Thống kê (Bộ Tài chính)",
+   "url": "https://www.nso.gov.vn/bao-cao-tinh-hinh-kinh-te-xa-hoi-hang-thang/",
+   "method": "Ước tính theo lịch công bố định kỳ ngày 6 hằng tháng",
+   "note": "Ngày thực tế có thể lệch nếu trùng ngày nghỉ"
+  },
+  {
+   "date": "2027-03-17",
+   "title": "Fed (FOMC) công bố lãi suất + dự báo kinh tế, dot plot",
+   "region": "global",
+   "impact": "high",
+   "source": "Cục Dự trữ Liên bang Mỹ (Fed)",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "method": "Đọc từ lịch chính thức",
+   "note": ""
+  },
+  {
+   "date": "2027-03-18",
+   "title": "BOJ (Nhật) công bố chính sách tiền tệ",
+   "region": "global",
+   "impact": "high",
+   "source": "Ngân hàng Trung ương Nhật Bản (BOJ)",
+   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+   "method": "Đọc từ lịch chính thức",
+   "note": "Ảnh hưởng tới carry trade đồng yên"
+  },
+  {
+   "date": "2027-04-28",
+   "title": "BOJ (Nhật) công bố chính sách tiền tệ + báo cáo triển vọng",
+   "region": "global",
+   "impact": "high",
+   "source": "Ngân hàng Trung ương Nhật Bản (BOJ)",
+   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+   "method": "Đọc từ lịch chính thức",
+   "note": "Ảnh hưởng tới carry trade đồng yên"
+  },
+  {
+   "date": "2027-04-28",
+   "title": "Fed (FOMC) công bố lãi suất",
+   "region": "global",
+   "impact": "high",
+   "source": "Cục Dự trữ Liên bang Mỹ (Fed)",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "method": "Đọc từ lịch chính thức",
+   "note": ""
+  },
+  {
+   "date": "2027-06-09",
+   "title": "Fed (FOMC) công bố lãi suất + dự báo kinh tế, dot plot",
+   "region": "global",
+   "impact": "high",
+   "source": "Cục Dự trữ Liên bang Mỹ (Fed)",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "method": "Đọc từ lịch chính thức",
+   "note": ""
+  },
+  {
+   "date": "2027-06-11",
+   "title": "BOJ (Nhật) công bố chính sách tiền tệ",
+   "region": "global",
+   "impact": "high",
+   "source": "Ngân hàng Trung ương Nhật Bản (BOJ)",
+   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+   "method": "Đọc từ lịch chính thức",
+   "note": "Ảnh hưởng tới carry trade đồng yên"
+  }
+ ],
+ "errors": [
+  "FRED: thiếu khóa nên chưa có lịch CPI và việc làm Mỹ (trang BLS chặn truy cập tự động)"
+ ]
+}
