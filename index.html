@@ -649,11 +649,19 @@
     if (ui.activeTab === 'overview') {
       const ps = Object.values(A.pillars);
       const tc = p => p.trend ? TREND[p.trend.dir].c : '#94a3b8';
-      mk('radarChart', { type: 'radar', data: { labels: ps.map(p => `${p.trend ? TREND[p.trend.dir].a + ' ' : ''}${p.title.replace(/ \(.*\)/, '')} (${p.score == null ? '—' : fmt(Math.round(p.score)) + '%'})`), datasets: [{
+      const SHORT = {
+        'Chính sách tiền tệ toàn cầu': 'Chính sách tiền tệ TC', 'Thanh khoản ngầm & lãi suất thực': 'Thanh khoản ngầm & LS thực',
+        'Tăng trưởng & lạm phát Mỹ': 'Tăng trưởng & LP Mỹ', 'Địa chính trị & hàng hóa': 'Địa chính trị & HH',
+        'Tiền tệ & tỷ giá Việt Nam': 'Tiền tệ & tỷ giá VN', 'Tăng trưởng Việt Nam': 'Tăng trưởng VN',
+        'Thương mại & thuế quan': 'Thương mại & thuế', 'Dòng vốn & thanh khoản VN': 'Dòng vốn & TK VN',
+        'Thị trường chứng khoán': 'Thị trường CK', 'Thị trường tiền điện tử': 'Thị trường crypto', 'Bất động sản Việt Nam': 'BĐS Việt Nam'
+      };
+      const short = t => { const b = t.replace(/ \(.*\)/, ''); return SHORT[b] || b; };
+      mk('radarChart', { type: 'radar', data: { labels: ps.map(p => `${p.trend ? TREND[p.trend.dir].a + ' ' : ''}${short(p.title)} (${p.score == null ? '—' : fmt(Math.round(p.score)) + '%'})`), datasets: [{
           label: 'Điểm', data: ps.map(p => p.score), backgroundColor: 'rgba(100,116,139,0.12)', borderColor: 'rgba(100,116,139,0.55)', borderWidth: 1.5,
           pointBackgroundColor: ps.map(tc), pointBorderColor: '#fff', pointBorderWidth: 1.5, pointRadius: 6, pointHoverRadius: 8, spanGaps: true }] },
         options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false },
-          tooltip: { callbacks: { label: c => { const p = ps[c.dataIndex], t = p.trend;
+          tooltip: { callbacks: { title: it => ps[it[0].dataIndex].title, label: c => { const p = ps[c.dataIndex], t = p.trend;
             return [`${fmt(c.raw)}/100 · ${p.label} (lớp ${p.layer})`, t ? `${TREND[t.dir].n}: ${signed(t.delta, 'điểm')} so với ${t.days} ngày trước` : 'Chưa đủ số để so sánh'];
           } } } },
           scales: { r: { min: 0, max: 100, ticks: { stepSize: 25, color: text, backdropColor: 'transparent', font: { size: 10 } }, grid: { color: grid }, angleLines: { color: grid },
