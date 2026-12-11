@@ -649,7 +649,7 @@
     if (ui.activeTab === 'overview') {
       const ps = Object.values(A.pillars);
       const tc = p => p.trend ? TREND[p.trend.dir].c : '#94a3b8';
-      mk('radarChart', { type: 'radar', data: { labels: ps.map(p => `${p.trend ? TREND[p.trend.dir].a + ' ' : ''}${p.title.replace(/ \(.*\)/, '')}`), datasets: [{
+      mk('radarChart', { type: 'radar', data: { labels: ps.map(p => `${p.trend ? TREND[p.trend.dir].a + ' ' : ''}${p.title.replace(/ \(.*\)/, '')} (${p.score == null ? '—' : fmt(Math.round(p.score)) + '%'})`), datasets: [{
           label: 'Điểm', data: ps.map(p => p.score), backgroundColor: 'rgba(100,116,139,0.12)', borderColor: 'rgba(100,116,139,0.55)', borderWidth: 1.5,
           pointBackgroundColor: ps.map(tc), pointBorderColor: '#fff', pointBorderWidth: 1.5, pointRadius: 6, pointHoverRadius: 8, spanGaps: true }] },
         options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false },
