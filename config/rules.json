@@ -153,6 +153,7 @@
   "assetBlend": {"macro": 0.6, "market": 0.4},
   "minCoverage": 0.6,
   "bands": {"good": 55, "bad": 45},
+  "pillarTrend": {"lookback": 7, "flat": 2, "note": "Xu hướng trụ cột: điểm hôm nay trừ điểm tính từ số liệu 7 ngày trước; lệch dưới 2 điểm coi là đứng im"},
 
   "stances": {
     "good_good": "Vĩ mô và thị trường cùng thuận: tham khảo giữ tỷ trọng ở nửa trên biên độ, vẫn đặt điểm chốt lời/cắt lỗ.",

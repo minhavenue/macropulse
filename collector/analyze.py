@@ -113,6 +113,22 @@ class Data:
             return None if back[1] == 0 else (last_v / back[1] - 1) * 100
         return last_v - back[1]
 
+    def as_of(self, days):
+        """Bản dữ liệu lùi về `days` ngày trước: chỉ dùng lịch sử đến ngày đó."""
+        P = Data.__new__(Data)
+        P.hist_dir, P.today, P._h, P.ind = self.hist_dir, self.today - timedelta(days=days), {}, {}
+        cutoff = P.today.isoformat()
+        for k, e in self.ind.items():
+            s = [p for p in self.series(k) if p[0] <= cutoff]
+            P._h[k] = s
+            e2 = dict(e)
+            if s and e.get("status") in USABLE:
+                e2.update(value=s[-1][1], asOf=s[-1][0])
+            else:
+                e2["value"] = None
+            P.ind[k] = e2
+        return P
+
     def ma_gap(self, k, n):
         s = self.series(k)
         if len(s) < n:
@@ -265,6 +281,25 @@ def run(latest, rules, hist_dir, overrides=None, today=None):
                         "factors": p["factors"], "coverage": round(len(av) / len(p["factors"]), 2),
                         "missing": [F[k]["name"] for k in p["factors"] if not F[k]["available"]]}
 
+    # Xu hướng trụ cột: so điểm hôm nay với điểm tính lại từ số liệu `lookback` ngày trước,
+    # chỉ trên các yếu tố có số ở cả hai thời điểm.
+    PT = rules.get("pillarTrend", {"lookback": 7, "flat": 2})
+    Dp = D.as_of(PT["lookback"])
+    Fp = {}
+    for fid, f in rules["factors"].items():
+        try:
+            Fp[fid] = eval_factor(fid, f, Dp)
+        except Exception:
+            Fp[fid] = {"available": False}
+    for pid, p in rules["pillars"].items():
+        both = [k for k in p["factors"] if F[k]["available"] and Fp[k].get("available")]
+        if not both:
+            pillars[pid]["trend"] = None
+            continue
+        delta = round(sum(F[k]["score"] - Fp[k]["score"] for k in both) / len(both), 1)
+        pillars[pid]["trend"] = {"delta": delta, "days": PT["lookback"], "factors": len(both),
+                                 "dir": "flat" if abs(delta) < PT["flat"] else "up" if delta > 0 else "down"}
+
     assets = {}
     for aid, a in rules["assets"].items():
         ms, mc, mcon = weighted(a["macro"], F)
@@ -410,6 +445,9 @@ def main(argv):
         if a["missing"]:
             print("    Thiếu số:", ", ".join(a["missing"]))
     print("Trụ cột:", "; ".join(f'{p["title"]} {fmt(p["score"])} ({p["label"]})' for p in res["pillars"].values()))
+    print("Xu hướng trụ cột:", "; ".join(
+        f'{p["title"]} {p["trend"]["dir"]} {signed(p["trend"]["delta"], "")}' if p.get("trend") else f'{p["title"]} —'
+        for p in res["pillars"].values()))
     for al in res["alerts"]["active"]:
         print(f'[{al["level"]}] {al["title"]}: {" và ".join(c["text"] for c in al["conditions"])} → {al["action"]}')
     print("Chưa đánh giá được:", ", ".join(a["title"] for a in res["alerts"]["unevaluated"]))

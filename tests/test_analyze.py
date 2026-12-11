@@ -138,6 +138,17 @@ class Engine(unittest.TestCase):
         self.assertGreaterEqual(cash(b), cash(a))
         self.assertLess(b["overall"]["score"], a["overall"]["score"])
 
+    def test_pillar_trend(self):
+        """Xu hướng trụ cột: so với điểm tính từ số liệu 7 ngày trước."""
+        P = self.run_()["pillars"]
+        self.assertEqual(P["global_growth"]["trend"]["dir"], "flat")  # đầu vào không đổi
+        self.assertEqual(P["global_growth"]["trend"]["days"], 7)
+        up = self.run_({"btc": 95000})["pillars"]["crypto"]["trend"]  # BTC bật mạnh hôm nay
+        self.assertEqual(up["dir"], "up")
+        self.assertGreater(up["delta"], 2)
+        down = self.run_({"btc": 20000})["pillars"]["crypto"]["trend"]
+        self.assertIn(down["dir"], ("down", "flat"))  # đã ở đáy thang điểm thì có thể không giảm thêm
+
     def test_unusable_status_ignored(self):
         self.latest["indicators"]["dxy"]["status"] = "suspect"
         res = self.run_()
