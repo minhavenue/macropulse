@@ -1,16 +1,6 @@
 {
- "generatedAt": "2026-12-13 20:43",
+ "generatedAt": "2026-12-14 21:41",
  "events": [
-  {
-   "date": "2026-12-06",
-   "title": "Việt Nam công bố số liệu kinh tế – xã hội tháng 11",
-   "region": "vietnam",
-   "impact": "medium",
-   "source": "Cục Thống kê (Bộ Tài chính)",
-   "url": "https://www.nso.gov.vn/bao-cao-tinh-hinh-kinh-te-xa-hoi-hang-thang/",
-   "method": "Ước tính theo lịch công bố định kỳ ngày 6 hằng tháng",
-   "note": "Ngày thực tế có thể lệch nếu trùng ngày nghỉ"
-  },
   {
    "date": "2026-12-09",
    "title": "Fed (FOMC) công bố lãi suất + dự báo kinh tế, dot plot",
