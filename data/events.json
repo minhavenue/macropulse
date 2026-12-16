@@ -1,16 +1,6 @@
 {
- "generatedAt": "2026-12-16 18:51",
+ "generatedAt": "2026-12-17 02:03",
  "events": [
-  {
-   "date": "2026-12-09",
-   "title": "Fed (FOMC) công bố lãi suất + dự báo kinh tế, dot plot",
-   "region": "global",
-   "impact": "high",
-   "source": "Cục Dự trữ Liên bang Mỹ (Fed)",
-   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-   "method": "Đọc từ lịch chính thức",
-   "note": ""
-  },
   {
    "date": "2026-12-18",
    "title": "BOJ (Nhật) công bố chính sách tiền tệ",
