@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-19 12:33",
- "dataGeneratedAt": "2026-12-19 12:33",
+ "generatedAt": "2026-12-20 12:28",
+ "dataGeneratedAt": "2026-12-20 12:27",
  "overrides": {},
  "headline": "Chỉ số vĩ mô tổng hợp 52,8/100 – Trung tính. 0 cảnh báo nguy hiểm, 3 cảnh báo chú ý. Kịch bản có xác suất cao nhất: Cơ sở: thắt chặt kéo dài, không đổ vỡ (55%).",
  "overall": {
@@ -11,11 +11,11 @@
   "vn_equity": {
    "id": "vn_equity",
    "title": "Chứng khoán Việt Nam",
-   "macro": 50.1,
+   "macro": 50.3,
    "macroCoverage": 0.87,
    "market": 31.4,
    "marketCoverage": 1.0,
-   "composite": 42.6,
+   "composite": 42.7,
    "stanceKey": "neutral_bad",
    "stance": "Thị trường yếu, vĩ mô chưa rõ hướng: ưu tiên quản trị rủi ro, giảm dần tỷ trọng.",
    "macroLabel": "Trung tính",
@@ -33,7 +33,7 @@
     "Lãi suất huy động 12 tháng",
     "Căng thẳng tín dụng (chênh lệch HY)"
    ],
-   "text": "Chứng khoán Việt Nam: vĩ mô trung tính (50,1 điểm), thị trường yếu (31,4 điểm). Thị trường yếu, vĩ mô chưa rõ hướng: ưu tiên quản trị rủi ro, giảm dần tỷ trọng.",
+   "text": "Chứng khoán Việt Nam: vĩ mô trung tính (50,3 điểm), thị trường yếu (31,4 điểm). Thị trường yếu, vĩ mô chưa rõ hướng: ưu tiên quản trị rủi ro, giảm dần tỷ trọng.",
    "basedOn": [
     "foreign_net_20d",
     "vn_export_ytd_growth",
@@ -46,19 +46,19 @@
    "title": "Tiền điện tử",
    "macro": 34.4,
    "macroCoverage": 0.85,
-   "market": 23.2,
+   "market": 23.0,
    "marketCoverage": 0.75,
-   "composite": 29.9,
+   "composite": 29.8,
    "stanceKey": "bad_bad",
    "stance": "Cả vĩ mô và thị trường đều bất lợi: tham khảo tỷ trọng ở cận dưới, ưu tiên tiền mặt và tài sản phòng thủ; chỉ mua thăm dò khi có tín hiệu đảo chiều.",
    "macroLabel": "Bất lợi",
    "marketLabel": "Rất yếu",
    "supports": [
-    "Đòn bẩy crypto (funding rate) (63 điểm: Funding rate BTC (8 giờ) 0,0041 %)",
+    "Đòn bẩy crypto (funding rate) (62,2 điểm: Funding rate BTC (8 giờ) 0,0056 %)",
     "Biến động thị trường (VIX) (64,8 điểm: Chỉ số biến động VIX 17,39 điểm)"
    ],
    "headwinds": [
-    "Xu hướng Bitcoin (10 điểm: Bitcoin 46.956 USD, cách TB 200 phiên -31,96 %)",
+    "Xu hướng Bitcoin (10 điểm: Bitcoin 46.304 USD, cách TB 200 phiên -32,8 %)",
     "Dòng tiền ETF Bitcoin (20 phiên) (17,8 điểm: Dòng tiền ETF BTC (20 phiên) -4.442 triệu USD)"
    ],
    "missing": [
@@ -67,7 +67,7 @@
     "Tăng trưởng stablecoin (30 ngày)",
     "Open interest BTC (7 ngày)"
    ],
-   "text": "Tiền điện tử: vĩ mô bất lợi (34,4 điểm), thị trường rất yếu (23,2 điểm). Cả vĩ mô và thị trường đều bất lợi: tham khảo tỷ trọng ở cận dưới, ưu tiên tiền mặt và tài sản phòng thủ; chỉ mua thăm dò khi có tín hiệu đảo chiều.",
+   "text": "Tiền điện tử: vĩ mô bất lợi (34,4 điểm), thị trường rất yếu (23 điểm). Cả vĩ mô và thị trường đều bất lợi: tham khảo tỷ trọng ở cận dưới, ưu tiên tiền mặt và tài sản phòng thủ; chỉ mua thăm dò khi có tín hiệu đảo chiều.",
    "basedOn": [
     "btc",
     "btc_etf_flow_20d",
@@ -78,11 +78,11 @@
   "real_estate": {
    "id": "real_estate",
    "title": "Bất động sản Việt Nam",
-   "macro": 62.0,
+   "macro": 62.3,
    "macroCoverage": 0.45,
    "market": 46.3,
    "marketCoverage": 1.0,
-   "composite": 55.7,
+   "composite": 55.9,
    "stanceKey": "insufficient",
    "stance": "Chưa đủ dữ liệu để kết luận (độ phủ dữ liệu thấp).",
    "macroLabel": "Thuận lợi",
@@ -93,7 +93,7 @@
    ],
    "headwinds": [
     "Độ rộng rổ cổ phiếu BĐS (trên TB 50 phiên) (25,2 điểm: 2/11 mã trên TB 50 phiên (18,18 %))",
-    "Tỷ giá USD/VND (36,4 điểm: USD/VND – Vietcombank bán ra 26.250 VND; 30 ngày +1,2 %)"
+    "Tỷ giá USD/VND (37,9 điểm: USD/VND – Vietcombank bán ra 26.250 VND; 30 ngày +1,04 %)"
    ],
    "missing": [
     "Lãi suất liên ngân hàng qua đêm",
@@ -101,7 +101,7 @@
     "Lãi suất vay mua nhà",
     "Tín dụng BĐS"
    ],
-   "text": "Bất động sản Việt Nam: vĩ mô thuận lợi (62 điểm), thị trường đi ngang (46,3 điểm). Chưa đủ dữ liệu để kết luận (độ phủ dữ liệu thấp).",
+   "text": "Bất động sản Việt Nam: vĩ mô thuận lợi (62,3 điểm), thị trường đi ngang (46,3 điểm). Chưa đủ dữ liệu để kết luận (độ phủ dữ liệu thấp).",
    "basedOn": [
     "ip_bcm",
     "ip_idc",
@@ -237,7 +237,7 @@
    "id": "asia",
    "title": "Châu Á (Trung Quốc, Nhật/carry trade)",
    "layer": "A",
-   "score": 55.4,
+   "score": 55.3,
    "label": "Thuận lợi",
    "factors": [
     "yen_carry",
@@ -246,7 +246,7 @@
    "coverage": 1.0,
    "missing": [],
    "trend": {
-    "delta": -2.4,
+    "delta": -2.5,
     "days": 7,
     "factors": 2,
     "dir": "down"
@@ -256,7 +256,7 @@
    "id": "vn_monetary",
    "title": "Tiền tệ & tỷ giá Việt Nam",
    "layer": "A",
-   "score": 56.6,
+   "score": 57.1,
    "label": "Trung tính",
    "factors": [
     "vn_fx",
@@ -271,7 +271,7 @@
     "Lãi suất huy động 12 tháng"
    ],
    "trend": {
-    "delta": 1.6,
+    "delta": 1.5,
     "days": 7,
     "factors": 3,
     "dir": "flat"
@@ -357,7 +357,7 @@
    "id": "crypto",
    "title": "Thị trường tiền điện tử",
    "layer": "B",
-   "score": 30.3,
+   "score": 30.0,
    "label": "Yếu",
    "factors": [
     "btc_trend",
@@ -372,7 +372,7 @@
     "Open interest BTC (7 ngày)"
    ],
    "trend": {
-    "delta": 0.2,
+    "delta": -0.2,
     "days": 7,
     "factors": 3,
     "dir": "flat"
@@ -640,16 +640,16 @@
      "name": "USD/CNY",
      "value": 6.7034,
      "unit": "CNY",
-     "asOf": "2026-12-19 10:30",
+     "asOf": "2026-12-20 10:30",
      "source": "Yahoo Finance (không chính thức)",
      "url": "https://finance.yahoo.com/quote/CNY%3DX",
      "status": "ok"
     }
    ],
    "missing": [],
-   "x": 0.5369,
-   "score": 48.3,
-   "detail": "USD/CNY thay đổi 30 ngày: +0,5369 %",
+   "x": 0.5535,
+   "score": 48.1,
+   "detail": "USD/CNY thay đổi 30 ngày: +0,5535 %",
    "staleInputs": [],
    "label": "Trung tính"
   },
@@ -663,17 +663,17 @@
      "name": "USD/VND – Vietcombank bán ra",
      "value": 26250.0,
      "unit": "VND",
-     "asOf": "2026-12-19",
+     "asOf": "2026-12-20",
      "source": "Vietcombank",
      "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
      "status": "ok"
     }
    ],
    "missing": [],
-   "trendAdj": -12.0,
+   "trendAdj": -10.4,
    "x": 26250.0,
-   "score": 36.4,
-   "detail": "USD/VND – Vietcombank bán ra 26.250 VND; 30 ngày +1,2 %",
+   "score": 37.9,
+   "detail": "USD/VND – Vietcombank bán ra 26.250 VND; 30 ngày +1,04 %",
    "staleInputs": [],
    "label": "Bất lợi"
   },
@@ -687,7 +687,7 @@
      "name": "USD/VND – Vietcombank bán ra",
      "value": 26250.0,
      "unit": "VND",
-     "asOf": "2026-12-19",
+     "asOf": "2026-12-20",
      "source": "Vietcombank",
      "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
      "status": "ok"
@@ -943,18 +943,18 @@
     {
      "id": "btc",
      "name": "Bitcoin",
-     "value": 46956.043381,
+     "value": 46304.412836,
      "unit": "USD",
-     "asOf": "2026-12-19 12:32",
+     "asOf": "2026-12-20 12:26",
      "source": "CoinGecko",
      "url": "https://www.coingecko.com/en/coins/bitcoin",
      "status": "ok"
     }
    ],
    "missing": [],
-   "x": -31.9591,
+   "x": -32.7979,
    "score": 10.0,
-   "detail": "Bitcoin 46.956 USD, cách TB 200 phiên -31,96 %",
+   "detail": "Bitcoin 46.304 USD, cách TB 200 phiên -32,8 %",
    "staleInputs": [],
    "label": "Rất bất lợi"
   },
@@ -998,18 +998,18 @@
     {
      "id": "btc_funding",
      "name": "Funding rate BTC (8 giờ)",
-     "value": 0.004053,
+     "value": 0.005644,
      "unit": "%",
-     "asOf": "2026-12-19 15:00",
+     "asOf": "2026-12-20 15:00",
      "source": "Okx",
      "url": "https://www.okx.com/trade-market/funding/swap",
      "status": "ok"
     }
    ],
    "missing": [],
-   "x": 0.0041,
-   "score": 63.0,
-   "detail": "Funding rate BTC (8 giờ) 0,0041 %",
+   "x": 0.0056,
+   "score": 62.2,
+   "detail": "Funding rate BTC (8 giờ) 0,0056 %",
    "staleInputs": [],
    "label": "Thuận lợi"
   },
@@ -1307,15 +1307,15 @@
     "action": "Trong quá khứ thường gần vùng đáy ngắn hạn, nhưng không phải tín hiệu mua chắc chắn; chỉ tích lũy nhỏ, chia nhiều lần.",
     "conditions": [
      {
-      "text": "Chỉ số Sợ hãi & Tham lam 12 điểm <= 15 điểm",
+      "text": "Chỉ số Sợ hãi & Tham lam 13 điểm <= 15 điểm",
       "result": true,
       "refs": [
        {
         "id": "fear_greed",
         "name": "Chỉ số Sợ hãi & Tham lam",
-        "value": 12.0,
+        "value": 13.0,
         "unit": "điểm",
-        "asOf": "2026-12-19",
+        "asOf": "2026-12-20",
         "source": "alternative.me",
         "url": "https://alternative.me/crypto/fear-and-greed-index/",
         "status": "ok"
@@ -1389,7 +1389,7 @@
         "name": "USD/VND – Vietcombank bán ra",
         "value": 26250.0,
         "unit": "VND",
-        "asOf": "2026-12-19",
+        "asOf": "2026-12-20",
         "source": "Vietcombank",
         "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
         "status": "ok"
@@ -1397,7 +1397,7 @@
       ]
      },
      {
-      "text": "USD/VND – Vietcombank bán ra thay đổi 30 ngày 1,2 % > 1 %",
+      "text": "USD/VND – Vietcombank bán ra thay đổi 30 ngày 1,04 % > 1 %",
       "result": true,
       "refs": [
        {
@@ -1405,7 +1405,7 @@
         "name": "USD/VND – Vietcombank bán ra",
         "value": 26250.0,
         "unit": "VND",
-        "asOf": "2026-12-19",
+        "asOf": "2026-12-20",
         "source": "Vietcombank",
         "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
         "status": "ok"
@@ -1429,7 +1429,7 @@
         "name": "USD/VND – Vietcombank bán ra",
         "value": 26250.0,
         "unit": "VND",
-        "asOf": "2026-12-19",
+        "asOf": "2026-12-20",
         "source": "Vietcombank",
         "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
         "status": "ok"
@@ -1599,15 +1599,15 @@
     "action": "Rủi ro quét thanh lý: cắt đòn bẩy phái sinh.",
     "conditions": [
      {
-      "text": "Funding rate BTC (8 giờ) 0,0041 % > 0,05 %",
+      "text": "Funding rate BTC (8 giờ) 0,0056 % > 0,05 %",
       "result": false,
       "refs": [
        {
         "id": "btc_funding",
         "name": "Funding rate BTC (8 giờ)",
-        "value": 0.004053,
+        "value": 0.005644,
         "unit": "%",
-        "asOf": "2026-12-19 15:00",
+        "asOf": "2026-12-20 15:00",
         "source": "Okx",
         "url": "https://www.okx.com/trade-market/funding/swap",
         "status": "ok"
@@ -1639,15 +1639,15 @@
     "action": "Cân nhắc chốt lời một phần.",
     "conditions": [
      {
-      "text": "Chỉ số Sợ hãi & Tham lam 12 điểm >= 85 điểm",
+      "text": "Chỉ số Sợ hãi & Tham lam 13 điểm >= 85 điểm",
       "result": false,
       "refs": [
        {
         "id": "fear_greed",
         "name": "Chỉ số Sợ hãi & Tham lam",
-        "value": 12.0,
+        "value": 13.0,
         "unit": "điểm",
-        "asOf": "2026-12-19",
+        "asOf": "2026-12-20",
         "source": "alternative.me",
         "url": "https://alternative.me/crypto/fear-and-greed-index/",
         "status": "ok"
@@ -1843,7 +1843,7 @@
           "name": "USD/VND – Vietcombank bán ra",
           "value": 26250.0,
           "unit": "VND",
-          "asOf": "2026-12-19",
+          "asOf": "2026-12-20",
           "source": "Vietcombank",
           "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
           "status": "ok"
@@ -2139,7 +2139,7 @@
           "name": "USD/VND – Vietcombank bán ra",
           "value": 26250.0,
           "unit": "VND",
-          "asOf": "2026-12-19",
+          "asOf": "2026-12-20",
           "source": "Vietcombank",
           "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
           "status": "ok"
@@ -2245,7 +2245,7 @@
       10,
       25
      ],
-     "reason": "điểm 42,6"
+     "reason": "điểm 42,7"
     },
     {
      "id": "global_equity",
@@ -2265,7 +2265,7 @@
       0,
       3
      ],
-     "reason": "điểm 29,9"
+     "reason": "điểm 29,8"
     },
     {
      "id": "real_estate",
@@ -2307,7 +2307,7 @@
       15,
       35
      ],
-     "reason": "điểm 42,6"
+     "reason": "điểm 42,7"
     },
     {
      "id": "global_equity",
@@ -2327,7 +2327,7 @@
       0,
       8
      ],
-     "reason": "điểm 29,9"
+     "reason": "điểm 29,8"
     },
     {
      "id": "real_estate",
@@ -2369,7 +2369,7 @@
       20,
       40
      ],
-     "reason": "điểm 42,6"
+     "reason": "điểm 42,7"
     },
     {
      "id": "global_equity",
@@ -2389,7 +2389,7 @@
       5,
       20
      ],
-     "reason": "điểm 29,9"
+     "reason": "điểm 29,8"
     },
     {
      "id": "real_estate",
@@ -2474,7 +2474,7 @@
        "name": "USD/VND – Vietcombank bán ra",
        "value": 26250.0,
        "unit": "VND",
-       "asOf": "2026-12-19",
+       "asOf": "2026-12-20",
        "source": "Vietcombank",
        "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
        "status": "ok"
@@ -2490,7 +2490,7 @@
        "name": "USD/VND – Vietcombank bán ra",
        "value": 26250.0,
        "unit": "VND",
-       "asOf": "2026-12-19",
+       "asOf": "2026-12-20",
        "source": "Vietcombank",
        "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
        "status": "ok"
@@ -2577,15 +2577,15 @@
      ]
     },
     {
-     "text": "Funding rate BTC (8 giờ) 0,0041 % > 0,05 %",
+     "text": "Funding rate BTC (8 giờ) 0,0056 % > 0,05 %",
      "result": false,
      "refs": [
       {
        "id": "btc_funding",
        "name": "Funding rate BTC (8 giờ)",
-       "value": 0.004053,
+       "value": 0.005644,
        "unit": "%",
-       "asOf": "2026-12-19 15:00",
+       "asOf": "2026-12-20 15:00",
        "source": "Okx",
        "url": "https://www.okx.com/trade-market/funding/swap",
        "status": "ok"
