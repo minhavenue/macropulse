@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23 13:22",
+ "generatedAt": "2026-12-23 22:55",
  "events": [
   {
    "date": "2026-12-18",
@@ -10,26 +10,6 @@
    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
    "method": "Đọc từ lịch chính thức",
    "note": "Ảnh hưởng tới carry trade đồng yên"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Mỹ công bố GDP – GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
-   "region": "global",
-   "impact": "medium",
-   "source": "Cục Phân tích Kinh tế Mỹ (BEA)",
-   "url": "https://www.bea.gov/news/schedule",
-   "method": "Đọc từ lịch chính thức",
-   "note": ""
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Mỹ công bố PCE (thước đo lạm phát Fed theo dõi) – Personal Income and Outlays, November 2026",
-   "region": "global",
-   "impact": "high",
-   "source": "Cục Phân tích Kinh tế Mỹ (BEA)",
-   "url": "https://www.bea.gov/news/schedule",
-   "method": "Đọc từ lịch chính thức",
-   "note": ""
   },
   {
    "date": "2027-01-06",
