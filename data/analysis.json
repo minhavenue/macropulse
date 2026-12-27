@@ -1,21 +1,21 @@
 {
- "generatedAt": "2026-12-26 13:24",
- "dataGeneratedAt": "2026-12-26 13:24",
+ "generatedAt": "2026-12-27 13:15",
+ "dataGeneratedAt": "2026-12-27 13:15",
  "overrides": {},
- "headline": "Chỉ số vĩ mô tổng hợp 53,8/100 – Trung tính. 0 cảnh báo nguy hiểm, 2 cảnh báo chú ý. Kịch bản có xác suất cao nhất: Cơ sở: thắt chặt kéo dài, không đổ vỡ (54%).",
+ "headline": "Chỉ số vĩ mô tổng hợp 54,4/100 – Trung tính. 0 cảnh báo nguy hiểm, 2 cảnh báo chú ý. Kịch bản có xác suất cao nhất: Cơ sở: thắt chặt kéo dài, không đổ vỡ (54%).",
  "overall": {
-  "score": 53.8,
+  "score": 54.4,
   "label": "Trung tính"
  },
  "assets": {
   "vn_equity": {
    "id": "vn_equity",
    "title": "Chứng khoán Việt Nam",
-   "macro": 52.4,
-   "macroCoverage": 0.82,
+   "macro": 53.7,
+   "macroCoverage": 0.87,
    "market": 32.4,
    "marketCoverage": 1.0,
-   "composite": 44.4,
+   "composite": 45.2,
    "stanceKey": "neutral_bad",
    "stance": "Thị trường yếu, vĩ mô chưa rõ hướng: ưu tiên quản trị rủi ro, giảm dần tỷ trọng.",
    "macroLabel": "Trung tính",
@@ -29,12 +29,11 @@
     "Dòng vốn khối ngoại (20 phiên) (30,7 điểm: Khối ngoại ròng (20 phiên) -7.997 tỷ đồng)"
    ],
    "missing": [
-    "Khoảng cách tới trần biên độ tỷ giá",
     "Lãi suất liên ngân hàng qua đêm",
     "Lãi suất huy động 12 tháng",
     "Căng thẳng tín dụng (chênh lệch HY)"
    ],
-   "text": "Chứng khoán Việt Nam: vĩ mô trung tính (52,4 điểm), thị trường yếu (32,4 điểm). Thị trường yếu, vĩ mô chưa rõ hướng: ưu tiên quản trị rủi ro, giảm dần tỷ trọng.",
+   "text": "Chứng khoán Việt Nam: vĩ mô trung tính (53,7 điểm), thị trường yếu (32,4 điểm). Thị trường yếu, vĩ mô chưa rõ hướng: ưu tiên quản trị rủi ro, giảm dần tỷ trọng.",
    "basedOn": [
     "foreign_net_20d",
     "vn_export_ytd_growth",
@@ -47,19 +46,19 @@
    "title": "Tiền điện tử",
    "macro": 35.1,
    "macroCoverage": 0.85,
-   "market": 28.0,
+   "market": 27.6,
    "marketCoverage": 0.75,
-   "composite": 32.3,
+   "composite": 32.1,
    "stanceKey": "bad_bad",
    "stance": "Cả vĩ mô và thị trường đều bất lợi: tham khảo tỷ trọng ở cận dưới, ưu tiên tiền mặt và tài sản phòng thủ; chỉ mua thăm dò khi có tín hiệu đảo chiều.",
    "macroLabel": "Bất lợi",
    "marketLabel": "Rất yếu",
    "supports": [
     "Biến động thị trường (VIX) (74,4 điểm: Chỉ số biến động VIX 14,82 điểm)",
-    "Đòn bẩy crypto (funding rate) (65,2 điểm: Funding rate BTC (8 giờ) -0,0008 %)"
+    "Đòn bẩy crypto (funding rate) (62,6 điểm: Funding rate BTC (8 giờ) 0,0048 %)"
    ],
    "headwinds": [
-    "Xu hướng Bitcoin (11,5 điểm: Bitcoin 48.934 USD, cách TB 200 phiên -28,51 %)",
+    "Xu hướng Bitcoin (11,9 điểm: Bitcoin 49.207 USD, cách TB 200 phiên -28,05 %)",
     "Lãi suất thực 10 năm (13,9 điểm: Lãi suất thực 10 năm (TIPS) 2,87 %)"
    ],
    "missing": [
@@ -68,7 +67,7 @@
     "Tăng trưởng stablecoin (30 ngày)",
     "Open interest BTC (7 ngày)"
    ],
-   "text": "Tiền điện tử: vĩ mô bất lợi (35,1 điểm), thị trường rất yếu (28 điểm). Cả vĩ mô và thị trường đều bất lợi: tham khảo tỷ trọng ở cận dưới, ưu tiên tiền mặt và tài sản phòng thủ; chỉ mua thăm dò khi có tín hiệu đảo chiều.",
+   "text": "Tiền điện tử: vĩ mô bất lợi (35,1 điểm), thị trường rất yếu (27,6 điểm). Cả vĩ mô và thị trường đều bất lợi: tham khảo tỷ trọng ở cận dưới, ưu tiên tiền mặt và tài sản phòng thủ; chỉ mua thăm dò khi có tín hiệu đảo chiều.",
    "basedOn": [
     "btc",
     "btc_funding",
@@ -79,11 +78,11 @@
   "real_estate": {
    "id": "real_estate",
    "title": "Bất động sản Việt Nam",
-   "macro": 66.1,
+   "macro": 66.3,
    "macroCoverage": 0.45,
    "market": 36.6,
    "marketCoverage": 1.0,
-   "composite": 54.3,
+   "composite": 54.4,
    "stanceKey": "insufficient",
    "stance": "Chưa đủ dữ liệu để kết luận (độ phủ dữ liệu thấp).",
    "macroLabel": "Thuận lợi",
@@ -102,7 +101,7 @@
     "Lãi suất vay mua nhà",
     "Tín dụng BĐS"
    ],
-   "text": "Bất động sản Việt Nam: vĩ mô thuận lợi (66,1 điểm), thị trường yếu (36,6 điểm). Chưa đủ dữ liệu để kết luận (độ phủ dữ liệu thấp).",
+   "text": "Bất động sản Việt Nam: vĩ mô thuận lợi (66,3 điểm), thị trường yếu (36,6 điểm). Chưa đủ dữ liệu để kết luận (độ phủ dữ liệu thấp).",
    "basedOn": [
     "ip_bcm",
     "ip_idc",
@@ -123,7 +122,7 @@
   "global_equity": {
    "id": "global_equity",
    "title": "Chứng khoán quốc tế",
-   "macro": 42.8,
+   "macro": 42.9,
    "macroCoverage": 0.85,
    "market": 51.7,
    "marketCoverage": 1.0,
@@ -143,7 +142,7 @@
    "missing": [
     "Căng thẳng tín dụng (chênh lệch HY)"
    ],
-   "text": "Chứng khoán quốc tế: vĩ mô bất lợi (42,8 điểm), thị trường đi ngang (51,7 điểm). Vĩ mô bất lợi: tham khảo giữ tỷ trọng thấp, ưu tiên phòng thủ.",
+   "text": "Chứng khoán quốc tế: vĩ mô bất lợi (42,9 điểm), thị trường đi ngang (51,7 điểm). Vĩ mô bất lợi: tham khảo giữ tỷ trọng thấp, ưu tiên phòng thủ.",
    "basedOn": [
     "real10y",
     "spx",
@@ -157,7 +156,7 @@
    "id": "fed_policy",
    "title": "Chính sách tiền tệ toàn cầu",
    "layer": "A",
-   "score": 24.0,
+   "score": 23.8,
    "label": "Căng thẳng",
    "factors": [
     "fed_rate",
@@ -166,7 +165,7 @@
    "coverage": 1.0,
    "missing": [],
    "trend": {
-    "delta": 0.9,
+    "delta": 0.8,
     "days": 7,
     "factors": 2,
     "dir": "flat"
@@ -220,7 +219,7 @@
    "id": "geopolitics",
    "title": "Địa chính trị & hàng hóa",
    "layer": "A",
-   "score": 50.3,
+   "score": 51.2,
    "label": "Trung tính",
    "factors": [
     "oil"
@@ -228,17 +227,17 @@
    "coverage": 1.0,
    "missing": [],
    "trend": {
-    "delta": 1.4,
+    "delta": 2.3,
     "days": 7,
     "factors": 1,
-    "dir": "flat"
+    "dir": "up"
    }
   },
   "asia": {
    "id": "asia",
    "title": "Châu Á (Trung Quốc, Nhật/carry trade)",
    "layer": "A",
-   "score": 57.3,
+   "score": 57.2,
    "label": "Thuận lợi",
    "factors": [
     "yen_carry",
@@ -257,7 +256,7 @@
    "id": "vn_monetary",
    "title": "Tiền tệ & tỷ giá Việt Nam",
    "layer": "A",
-   "score": 61.0,
+   "score": 65.1,
    "label": "Nới lỏng",
    "factors": [
     "vn_fx",
@@ -266,16 +265,15 @@
     "vn_deposit",
     "vn_inflation"
    ],
-   "coverage": 0.4,
+   "coverage": 0.6,
    "missing": [
-    "Khoảng cách tới trần biên độ tỷ giá",
     "Lãi suất liên ngân hàng qua đêm",
     "Lãi suất huy động 12 tháng"
    ],
    "trend": {
-    "delta": 9.2,
+    "delta": 8.1,
     "days": 7,
-    "factors": 2,
+    "factors": 3,
     "dir": "up"
    }
   },
@@ -359,7 +357,7 @@
    "id": "crypto",
    "title": "Thị trường tiền điện tử",
    "layer": "B",
-   "score": 35.1,
+   "score": 34.4,
    "label": "Yếu",
    "factors": [
     "btc_trend",
@@ -374,7 +372,7 @@
     "Open interest BTC (7 ngày)"
    ],
    "trend": {
-    "delta": 4.9,
+    "delta": 4.4,
     "days": 7,
     "factors": 3,
     "dir": "up"
@@ -481,7 +479,7 @@
     {
      "id": "dxy",
      "name": "Chỉ số USD (DXY)",
-     "value": 106.064,
+     "value": 106.124,
      "unit": "điểm",
      "asOf": "2026-12-25 06:04",
      "source": "Yahoo Finance (không chính thức)",
@@ -490,10 +488,10 @@
     }
    ],
    "missing": [],
-   "trendAdj": -7.7,
-   "x": 106.064,
-   "score": 18.0,
-   "detail": "Chỉ số USD (DXY) 106,1 điểm; 30 ngày +2,31 %",
+   "trendAdj": -7.9,
+   "x": 106.124,
+   "score": 17.6,
+   "detail": "Chỉ số USD (DXY) 106,1 điểm; 30 ngày +2,37 %",
    "staleInputs": [],
    "label": "Rất bất lợi"
   },
@@ -593,7 +591,7 @@
     {
      "id": "brent",
      "name": "Dầu Brent",
-     "value": 88.22,
+     "value": 87.94,
      "unit": "USD/thùng",
      "asOf": "2026-12-25 01:43",
      "source": "Yahoo Finance (không chính thức)",
@@ -602,10 +600,10 @@
     }
    ],
    "missing": [],
-   "trendAdj": 6.8,
-   "x": 88.22,
-   "score": 50.3,
-   "detail": "Dầu Brent 88,22 USD/thùng; 30 ngày -6,75 %",
+   "trendAdj": 7.0,
+   "x": 87.94,
+   "score": 51.2,
+   "detail": "Dầu Brent 87,94 USD/thùng; 30 ngày -7,05 %",
    "staleInputs": [],
    "label": "Trung tính"
   },
@@ -640,18 +638,18 @@
     {
      "id": "usdcny",
      "name": "USD/CNY",
-     "value": 6.6803,
+     "value": 6.6808,
      "unit": "CNY",
-     "asOf": "2026-12-26 11:31",
+     "asOf": "2026-12-27 10:30",
      "source": "Yahoo Finance (không chính thức)",
      "url": "https://finance.yahoo.com/quote/CNY%3DX",
      "status": "ok"
     }
    ],
    "missing": [],
-   "x": 0.2446,
-   "score": 51.9,
-   "detail": "USD/CNY thay đổi 30 ngày: +0,2446 %",
+   "x": 0.2521,
+   "score": 51.8,
+   "detail": "USD/CNY thay đổi 30 ngày: +0,2521 %",
    "staleInputs": [],
    "label": "Trung tính"
   },
@@ -665,28 +663,52 @@
      "name": "USD/VND – Vietcombank bán ra",
      "value": 26100.0,
      "unit": "VND",
-     "asOf": "2026-12-26",
+     "asOf": "2026-12-27",
      "source": "Vietcombank",
      "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
      "status": "ok"
     }
    ],
    "missing": [],
-   "trendAdj": -3.5,
+   "trendAdj": -2.7,
    "x": 26100.0,
-   "score": 54.9,
-   "detail": "USD/VND – Vietcombank bán ra 26.100 VND; 30 ngày +0,346 %",
+   "score": 55.6,
+   "detail": "USD/VND – Vietcombank bán ra 26.100 VND; 30 ngày +0,2689 %",
    "staleInputs": [],
-   "label": "Trung tính"
+   "label": "Thuận lợi"
   },
   "vn_fx_band": {
    "id": "vn_fx_band",
    "name": "Khoảng cách tới trần biên độ tỷ giá",
-   "available": false,
-   "basedOn": [],
-   "missing": [
-    "usdvnd_central"
-   ]
+   "available": true,
+   "basedOn": [
+    {
+     "id": "usdvnd_vcb_sell",
+     "name": "USD/VND – Vietcombank bán ra",
+     "value": 26100.0,
+     "unit": "VND",
+     "asOf": "2026-12-27",
+     "source": "Vietcombank",
+     "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
+     "status": "ok"
+    },
+    {
+     "id": "usdvnd_central",
+     "name": "Tỷ giá trung tâm NHNN",
+     "value": 25701.0,
+     "unit": "VND",
+     "asOf": "2026-12-26",
+     "source": "Ngân hàng Nhà nước Việt Nam",
+     "url": "https://sbv.gov.vn/t%E1%BB%B7-gi%C3%A1",
+     "status": "ok"
+    }
+   ],
+   "missing": [],
+   "x": 1.5525,
+   "score": 72.6,
+   "detail": "USD/VND – Vietcombank bán ra 26.100 cao hơn Tỷ giá trung tâm NHNN 25.701: +1,55 %",
+   "staleInputs": [],
+   "label": "Rất thuận lợi"
   },
   "vn_interbank": {
    "id": "vn_interbank",
@@ -921,18 +943,18 @@
     {
      "id": "btc",
      "name": "Bitcoin",
-     "value": 48933.894367,
+     "value": 49206.694206,
      "unit": "USD",
-     "asOf": "2026-12-26 13:22",
+     "asOf": "2026-12-27 13:13",
      "source": "CoinGecko",
      "url": "https://www.coingecko.com/en/coins/bitcoin",
      "status": "ok"
     }
    ],
    "missing": [],
-   "x": -28.5111,
-   "score": 11.5,
-   "detail": "Bitcoin 48.934 USD, cách TB 200 phiên -28,51 %",
+   "x": -28.052,
+   "score": 11.9,
+   "detail": "Bitcoin 49.207 USD, cách TB 200 phiên -28,05 %",
    "staleInputs": [],
    "label": "Rất bất lợi"
   },
@@ -976,18 +998,18 @@
     {
      "id": "btc_funding",
      "name": "Funding rate BTC (8 giờ)",
-     "value": -0.000848,
+     "value": 0.004751,
      "unit": "%",
-     "asOf": "2026-12-26 15:00",
+     "asOf": "2026-12-27 15:00",
      "source": "Okx",
      "url": "https://www.okx.com/trade-market/funding/swap",
      "status": "ok"
     }
    ],
    "missing": [],
-   "x": -0.0008,
-   "score": 65.2,
-   "detail": "Funding rate BTC (8 giờ) -0,0008 %",
+   "x": 0.0048,
+   "score": 62.6,
+   "detail": "Funding rate BTC (8 giờ) 0,0048 %",
    "staleInputs": [],
    "label": "Thuận lợi"
   },
@@ -1227,7 +1249,7 @@
        {
         "id": "dxy",
         "name": "Chỉ số USD (DXY)",
-        "value": 106.064,
+        "value": 106.124,
         "unit": "điểm",
         "asOf": "2026-12-25 06:04",
         "source": "Yahoo Finance (không chính thức)",
@@ -1237,41 +1259,17 @@
       ]
      },
      {
-      "text": "Chỉ số USD (DXY) thay đổi 30 ngày 2,31 % > 1 %",
+      "text": "Chỉ số USD (DXY) thay đổi 30 ngày 2,37 % > 1 %",
       "result": true,
       "refs": [
        {
         "id": "dxy",
         "name": "Chỉ số USD (DXY)",
-        "value": 106.064,
+        "value": 106.124,
         "unit": "điểm",
         "asOf": "2026-12-25 06:04",
         "source": "Yahoo Finance (không chính thức)",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
-        "status": "ok"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "fear_extreme",
-    "level": "info",
-    "title": "Tâm lý crypto sợ hãi cực độ",
-    "action": "Trong quá khứ thường gần vùng đáy ngắn hạn, nhưng không phải tín hiệu mua chắc chắn; chỉ tích lũy nhỏ, chia nhiều lần.",
-    "conditions": [
-     {
-      "text": "Chỉ số Sợ hãi & Tham lam 15 điểm <= 15 điểm",
-      "result": true,
-      "refs": [
-       {
-        "id": "fear_greed",
-        "name": "Chỉ số Sợ hãi & Tham lam",
-        "value": 15.0,
-        "unit": "điểm",
-        "asOf": "2026-12-26",
-        "source": "alternative.me",
-        "url": "https://alternative.me/crypto/fear-and-greed-index/",
         "status": "ok"
        }
       ]
@@ -1343,7 +1341,7 @@
         "name": "USD/VND – Vietcombank bán ra",
         "value": 26100.0,
         "unit": "VND",
-        "asOf": "2026-12-26",
+        "asOf": "2026-12-27",
         "source": "Vietcombank",
         "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
         "status": "ok"
@@ -1351,7 +1349,7 @@
       ]
      },
      {
-      "text": "USD/VND – Vietcombank bán ra thay đổi 30 ngày 0,346 % > 1 %",
+      "text": "USD/VND – Vietcombank bán ra thay đổi 30 ngày 0,2689 % > 1 %",
       "result": false,
       "refs": [
        {
@@ -1359,9 +1357,43 @@
         "name": "USD/VND – Vietcombank bán ra",
         "value": 26100.0,
         "unit": "VND",
-        "asOf": "2026-12-26",
+        "asOf": "2026-12-27",
         "source": "Vietcombank",
         "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "usdvnd_band",
+    "level": "danger",
+    "title": "Tỷ giá sát trần biên độ",
+    "action": "Khả năng NHNN can thiệp (bán USD, hút tiền) làm lãi suất liên ngân hàng tăng: thận trọng với cổ phiếu và BĐS.",
+    "conditions": [
+     {
+      "text": "USD/VND – Vietcombank bán ra so với Tỷ giá trung tâm NHNN 1,55 % > 4,5 %",
+      "result": false,
+      "refs": [
+       {
+        "id": "usdvnd_vcb_sell",
+        "name": "USD/VND – Vietcombank bán ra",
+        "value": 26100.0,
+        "unit": "VND",
+        "asOf": "2026-12-27",
+        "source": "Vietcombank",
+        "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
+        "status": "ok"
+       },
+       {
+        "id": "usdvnd_central",
+        "name": "Tỷ giá trung tâm NHNN",
+        "value": 25701.0,
+        "unit": "VND",
+        "asOf": "2026-12-26",
+        "source": "Ngân hàng Nhà nước Việt Nam",
+        "url": "https://sbv.gov.vn/t%E1%BB%B7-gi%C3%A1",
         "status": "ok"
        }
       ]
@@ -1399,13 +1431,13 @@
     "action": "Rủi ro lạm phát chi phí đẩy: hạn chế nhóm hưởng bất lợi từ giá nhiên liệu (hàng không, vận tải).",
     "conditions": [
      {
-      "text": "Dầu Brent 88,22 USD/thùng > 95 USD/thùng",
+      "text": "Dầu Brent 87,94 USD/thùng > 95 USD/thùng",
       "result": false,
       "refs": [
        {
         "id": "brent",
         "name": "Dầu Brent",
-        "value": 88.22,
+        "value": 87.94,
         "unit": "USD/thùng",
         "asOf": "2026-12-25 01:43",
         "source": "Yahoo Finance (không chính thức)",
@@ -1423,13 +1455,13 @@
     "action": "Kịch bản tiêu cực đang mạnh lên: ưu tiên tiền mặt, vàng.",
     "conditions": [
      {
-      "text": "Dầu Brent 88,22 USD/thùng > 110 USD/thùng",
+      "text": "Dầu Brent 87,94 USD/thùng > 110 USD/thùng",
       "result": false,
       "refs": [
        {
         "id": "brent",
         "name": "Dầu Brent",
-        "value": 88.22,
+        "value": 87.94,
         "unit": "USD/thùng",
         "asOf": "2026-12-25 01:43",
         "source": "Yahoo Finance (không chính thức)",
@@ -1495,15 +1527,15 @@
     "action": "Rủi ro quét thanh lý: cắt đòn bẩy phái sinh.",
     "conditions": [
      {
-      "text": "Funding rate BTC (8 giờ) -0,0008 % > 0,05 %",
+      "text": "Funding rate BTC (8 giờ) 0,0048 % > 0,05 %",
       "result": false,
       "refs": [
        {
         "id": "btc_funding",
         "name": "Funding rate BTC (8 giờ)",
-        "value": -0.000848,
+        "value": 0.004751,
         "unit": "%",
-        "asOf": "2026-12-26 15:00",
+        "asOf": "2026-12-27 15:00",
         "source": "Okx",
         "url": "https://www.okx.com/trade-market/funding/swap",
         "status": "ok"
@@ -1577,21 +1609,45 @@
     ]
    },
    {
+    "id": "fear_extreme",
+    "level": "info",
+    "title": "Tâm lý crypto sợ hãi cực độ",
+    "action": "Trong quá khứ thường gần vùng đáy ngắn hạn, nhưng không phải tín hiệu mua chắc chắn; chỉ tích lũy nhỏ, chia nhiều lần.",
+    "conditions": [
+     {
+      "text": "Chỉ số Sợ hãi & Tham lam 16 điểm <= 15 điểm",
+      "result": false,
+      "refs": [
+       {
+        "id": "fear_greed",
+        "name": "Chỉ số Sợ hãi & Tham lam",
+        "value": 16.0,
+        "unit": "điểm",
+        "asOf": "2026-12-27",
+        "source": "alternative.me",
+        "url": "https://alternative.me/crypto/fear-and-greed-index/",
+        "status": "ok"
+       }
+      ]
+     }
+    ]
+   },
+   {
     "id": "greed_extreme",
     "level": "warn",
     "title": "Tâm lý crypto tham lam cực độ",
     "action": "Cân nhắc chốt lời một phần.",
     "conditions": [
      {
-      "text": "Chỉ số Sợ hãi & Tham lam 15 điểm >= 85 điểm",
+      "text": "Chỉ số Sợ hãi & Tham lam 16 điểm >= 85 điểm",
       "result": false,
       "refs": [
        {
         "id": "fear_greed",
         "name": "Chỉ số Sợ hãi & Tham lam",
-        "value": 15.0,
+        "value": 16.0,
         "unit": "điểm",
-        "asOf": "2026-12-26",
+        "asOf": "2026-12-27",
         "source": "alternative.me",
         "url": "https://alternative.me/crypto/fear-and-greed-index/",
         "status": "ok"
@@ -1675,40 +1731,6 @@
   ],
   "unevaluated": [
    {
-    "id": "usdvnd_band",
-    "level": "danger",
-    "title": "Tỷ giá sát trần biên độ",
-    "action": "Khả năng NHNN can thiệp (bán USD, hút tiền) làm lãi suất liên ngân hàng tăng: thận trọng với cổ phiếu và BĐS.",
-    "conditions": [
-     {
-      "text": "USD/VND – Vietcombank bán ra so với Tỷ giá trung tâm NHNN: thiếu số",
-      "result": null,
-      "refs": [
-       {
-        "id": "usdvnd_vcb_sell",
-        "name": "USD/VND – Vietcombank bán ra",
-        "value": 26100.0,
-        "unit": "VND",
-        "asOf": "2026-12-26",
-        "source": "Vietcombank",
-        "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
-        "status": "ok"
-       },
-       {
-        "id": "usdvnd_central",
-        "name": "Tỷ giá trung tâm NHNN",
-        "value": 25701.0,
-        "unit": "VND",
-        "asOf": "2026-12-25",
-        "source": null,
-        "url": null,
-        "status": "error"
-       }
-      ]
-     }
-    ]
-   },
-   {
     "id": "interbank_high",
     "level": "danger",
     "title": "Lãi suất liên ngân hàng tăng nóng",
@@ -1791,13 +1813,13 @@
       "result": true,
       "conditions": [
        {
-        "text": "Dầu Brent 88,22 USD/thùng < 95 USD/thùng",
+        "text": "Dầu Brent 87,94 USD/thùng < 95 USD/thùng",
         "result": true,
         "refs": [
          {
           "id": "brent",
           "name": "Dầu Brent",
-          "value": 88.22,
+          "value": 87.94,
           "unit": "USD/thùng",
           "asOf": "2026-12-25 01:43",
           "source": "Yahoo Finance (không chính thức)",
@@ -1821,7 +1843,7 @@
           "name": "USD/VND – Vietcombank bán ra",
           "value": 26100.0,
           "unit": "VND",
-          "asOf": "2026-12-26",
+          "asOf": "2026-12-27",
           "source": "Vietcombank",
           "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
           "status": "ok"
@@ -1865,7 +1887,7 @@
          {
           "id": "dxy",
           "name": "Chỉ số USD (DXY)",
-          "value": 106.064,
+          "value": 106.124,
           "unit": "điểm",
           "asOf": "2026-12-25 06:04",
           "source": "Yahoo Finance (không chính thức)",
@@ -1901,7 +1923,7 @@
          {
           "id": "dxy",
           "name": "Chỉ số USD (DXY)",
-          "value": 106.064,
+          "value": 106.124,
           "unit": "điểm",
           "asOf": "2026-12-25 06:04",
           "source": "Yahoo Finance (không chính thức)",
@@ -1991,7 +2013,7 @@
          {
           "id": "dxy",
           "name": "Chỉ số USD (DXY)",
-          "value": 106.064,
+          "value": 106.124,
           "unit": "điểm",
           "asOf": "2026-12-25 06:04",
           "source": "Yahoo Finance (không chính thức)",
@@ -2043,13 +2065,13 @@
       "result": false,
       "conditions": [
        {
-        "text": "Dầu Brent 88,22 USD/thùng > 110 USD/thùng",
+        "text": "Dầu Brent 87,94 USD/thùng > 110 USD/thùng",
         "result": false,
         "refs": [
          {
           "id": "brent",
           "name": "Dầu Brent",
-          "value": 88.22,
+          "value": 87.94,
           "unit": "USD/thùng",
           "asOf": "2026-12-25 01:43",
           "source": "Yahoo Finance (không chính thức)",
@@ -2117,7 +2139,7 @@
           "name": "USD/VND – Vietcombank bán ra",
           "value": 26100.0,
           "unit": "VND",
-          "asOf": "2026-12-26",
+          "asOf": "2026-12-27",
           "source": "Vietcombank",
           "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
           "status": "ok"
@@ -2133,13 +2155,13 @@
       "result": false,
       "conditions": [
        {
-        "text": "Dầu Brent 88,22 USD/thùng < 75 USD/thùng",
+        "text": "Dầu Brent 87,94 USD/thùng < 75 USD/thùng",
         "result": false,
         "refs": [
          {
           "id": "brent",
           "name": "Dầu Brent",
-          "value": 88.22,
+          "value": 87.94,
           "unit": "USD/thùng",
           "asOf": "2026-12-25 01:43",
           "source": "Yahoo Finance (không chính thức)",
@@ -2236,19 +2258,19 @@
     {
      "id": "cash",
      "name": "Tiền mặt/Trái phiếu",
-     "pct": 60,
+     "pct": 59,
      "band": null,
      "reason": "phần còn lại"
     },
     {
      "id": "vn_equity",
      "name": "CP Việt Nam",
-     "pct": 15,
+     "pct": 16,
      "band": [
       10,
       25
      ],
-     "reason": "điểm 44,4"
+     "reason": "điểm 45,2"
     },
     {
      "id": "global_equity",
@@ -2268,7 +2290,7 @@
       0,
       3
      ],
-     "reason": "điểm 32,3"
+     "reason": "điểm 32,1"
     },
     {
      "id": "real_estate",
@@ -2298,19 +2320,19 @@
     {
      "id": "cash",
      "name": "Tiền mặt/Trái phiếu",
-     "pct": 46,
+     "pct": 45,
      "band": null,
      "reason": "phần còn lại"
     },
     {
      "id": "vn_equity",
      "name": "CP Việt Nam",
-     "pct": 22,
+     "pct": 23,
      "band": [
       15,
       35
      ],
-     "reason": "điểm 44,4"
+     "reason": "điểm 45,2"
     },
     {
      "id": "global_equity",
@@ -2330,7 +2352,7 @@
       0,
       8
      ],
-     "reason": "điểm 32,3"
+     "reason": "điểm 32,1"
     },
     {
      "id": "real_estate",
@@ -2360,19 +2382,19 @@
     {
      "id": "cash",
      "name": "Tiền mặt/Trái phiếu",
-     "pct": 35,
+     "pct": 34,
      "band": null,
      "reason": "phần còn lại"
     },
     {
      "id": "vn_equity",
      "name": "CP Việt Nam",
-     "pct": 27,
+     "pct": 28,
      "band": [
       20,
       40
      ],
-     "reason": "điểm 44,4"
+     "reason": "điểm 45,2"
     },
     {
      "id": "global_equity",
@@ -2392,7 +2414,7 @@
       5,
       20
      ],
-     "reason": "điểm 32,3"
+     "reason": "điểm 32,1"
     },
     {
      "id": "real_estate",
@@ -2436,7 +2458,7 @@
       {
        "id": "dxy",
        "name": "Chỉ số USD (DXY)",
-       "value": 106.064,
+       "value": 106.124,
        "unit": "điểm",
        "asOf": "2026-12-25 06:04",
        "source": "Yahoo Finance (không chính thức)",
@@ -2477,7 +2499,7 @@
        "name": "USD/VND – Vietcombank bán ra",
        "value": 26100.0,
        "unit": "VND",
-       "asOf": "2026-12-26",
+       "asOf": "2026-12-27",
        "source": "Vietcombank",
        "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
        "status": "ok"
@@ -2485,15 +2507,15 @@
      ]
     },
     {
-     "text": "USD/VND – Vietcombank bán ra so với Tỷ giá trung tâm NHNN: thiếu số",
-     "result": null,
+     "text": "USD/VND – Vietcombank bán ra so với Tỷ giá trung tâm NHNN 1,55 % > 4,5 %",
+     "result": false,
      "refs": [
       {
        "id": "usdvnd_vcb_sell",
        "name": "USD/VND – Vietcombank bán ra",
        "value": 26100.0,
        "unit": "VND",
-       "asOf": "2026-12-26",
+       "asOf": "2026-12-27",
        "source": "Vietcombank",
        "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
        "status": "ok"
@@ -2503,10 +2525,10 @@
        "name": "Tỷ giá trung tâm NHNN",
        "value": 25701.0,
        "unit": "VND",
-       "asOf": "2026-12-25",
-       "source": null,
-       "url": null,
-       "status": "error"
+       "asOf": "2026-12-26",
+       "source": "Ngân hàng Nhà nước Việt Nam",
+       "url": "https://sbv.gov.vn/t%E1%BB%B7-gi%C3%A1",
+       "status": "ok"
       }
      ]
     }
@@ -2518,13 +2540,13 @@
    "status": "trong ngưỡng",
    "conditions": [
     {
-     "text": "Dầu Brent 88,22 USD/thùng > 95 USD/thùng",
+     "text": "Dầu Brent 87,94 USD/thùng > 95 USD/thùng",
      "result": false,
      "refs": [
       {
        "id": "brent",
        "name": "Dầu Brent",
-       "value": 88.22,
+       "value": 87.94,
        "unit": "USD/thùng",
        "asOf": "2026-12-25 01:43",
        "source": "Yahoo Finance (không chính thức)",
@@ -2580,15 +2602,15 @@
      ]
     },
     {
-     "text": "Funding rate BTC (8 giờ) -0,0008 % > 0,05 %",
+     "text": "Funding rate BTC (8 giờ) 0,0048 % > 0,05 %",
      "result": false,
      "refs": [
       {
        "id": "btc_funding",
        "name": "Funding rate BTC (8 giờ)",
-       "value": -0.000848,
+       "value": 0.004751,
        "unit": "%",
-       "asOf": "2026-12-26 15:00",
+       "asOf": "2026-12-27 15:00",
        "source": "Okx",
        "url": "https://www.okx.com/trade-market/funding/swap",
        "status": "ok"
