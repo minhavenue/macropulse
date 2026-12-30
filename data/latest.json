@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-30 13:57",
+ "generatedAt": "2026-12-31 00:18",
  "timezone": "Asia/Ho_Chi_Minh",
- "seconds": 6.3,
+ "seconds": 12.7,
  "httpCalls": 45,
  "repo": "minhavenue/macropulse",
  "summary": {
@@ -9,12 +9,11 @@
   "autoTotal": 71,
   "text": "58/71 nguồn tự động OK",
   "byStatus": {
-   "ok": 65,
+   "ok": 66,
    "error": 13,
    "stale": 1,
    "missing": 15,
-   "manual": 3,
-   "suspect": 1
+   "manual": 3
   },
   "failed": {
    "us_pce_yoy": [
@@ -67,11 +66,11 @@
    "unit": "%",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "fred: thiếu khóa FRED"
    ],
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "source": "Fed New York",
    "url": "https://www.newyorkfed.org/markets/reference-rates/effr",
    "note": "",
@@ -89,10 +88,6 @@
    },
    "spark": [
     [
-     "2026-08-18",
-     3.75
-    ],
-    [
      "2026-08-19",
      3.75
     ],
@@ -447,6 +442,10 @@
     [
      "2026-12-28",
      4.25
+    ],
+    [
+     "2026-12-29",
+     4.25
     ]
    ]
   },
@@ -457,11 +456,11 @@
    "unit": "%",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "fred: thiếu khóa FRED"
    ],
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "source": "Fed New York",
    "url": "https://www.newyorkfed.org/markets/reference-rates/effr",
    "note": "",
@@ -479,10 +478,6 @@
    },
    "spark": [
     [
-     "2026-08-18",
-     3.5
-    ],
-    [
      "2026-08-19",
      3.5
     ],
@@ -837,6 +832,10 @@
     [
      "2026-12-28",
      4.0
+    ],
+    [
+     "2026-12-29",
+     4.0
     ]
    ]
   },
@@ -847,9 +846,9 @@
    "unit": "%",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "source": "Fed New York",
    "url": "https://www.newyorkfed.org/markets/reference-rates/effr",
    "note": "",
@@ -865,10 +864,6 @@
    },
    "spark": [
     [
-     "2026-08-18",
-     3.63
-    ],
-    [
      "2026-08-19",
      3.63
     ],
@@ -1223,6 +1218,10 @@
     [
      "2026-12-28",
      4.14
+    ],
+    [
+     "2026-12-29",
+     4.14
     ]
    ]
   },
@@ -1233,27 +1232,23 @@
    "unit": "%",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "source": "Fed New York",
    "url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 4.22,
+   "value": 4.21,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "abs",
-    "d1": 0.0,
-    "d30": 0.24
+    "d1": -0.01,
+    "d30": 0.23
    },
    "spark": [
-    [
-     "2026-08-18",
-     3.65
-    ],
     [
      "2026-08-19",
      3.62
@@ -1609,6 +1604,10 @@
     [
      "2026-12-28",
      4.22
+    ],
+    [
+     "2026-12-29",
+     4.21
     ]
    ]
   },
@@ -1619,7 +1618,7 @@
    "unit": "%",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-29",
    "source": "Bộ Tài chính Mỹ (U.S. Treasury)",
@@ -2005,7 +2004,7 @@
    "unit": "%",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-29",
    "source": "Bộ Tài chính Mỹ (U.S. Treasury)",
@@ -2391,7 +2390,7 @@
    "unit": "%",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-29",
    "source": "Bộ Tài chính Mỹ (U.S. Treasury)",
@@ -2777,7 +2776,7 @@
    "unit": "%",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-29",
    "source": "Bộ Tài chính Mỹ (U.S. Treasury)",
@@ -3163,7 +3162,7 @@
    "unit": "%",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "method": "derived",
    "derivedFrom": [
     "us10y",
@@ -3551,7 +3550,7 @@
    "unit": "điểm %",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "method": "derived",
    "derivedFrom": [
     "us10y",
@@ -3939,7 +3938,7 @@
    "unit": "%",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-11-30",
    "source": "Cục Thống kê Lao động Mỹ (BLS)",
@@ -4049,7 +4048,7 @@
    "unit": "%",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-11-30",
    "source": "Cục Thống kê Lao động Mỹ (BLS)",
@@ -4159,7 +4158,7 @@
    "unit": "%",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "fred: thiếu khóa FRED"
    ],
@@ -4186,7 +4185,7 @@
    "unit": "%",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "fred: thiếu khóa FRED"
    ],
@@ -4213,7 +4212,7 @@
    "unit": "%",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-11-30",
    "source": "Cục Thống kê Lao động Mỹ (BLS)",
@@ -4375,7 +4374,7 @@
    "unit": "nghìn",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-11-30",
    "source": "Cục Thống kê Lao động Mỹ (BLS)",
@@ -4537,7 +4536,7 @@
    "unit": "%",
    "freq": "quarterly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "fred: thiếu khóa FRED"
    ],
@@ -4564,7 +4563,7 @@
    "unit": "nghìn tỷ USD",
    "freq": "weekly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "fred: thiếu khóa FRED"
    ],
@@ -4591,7 +4590,7 @@
    "unit": "tỷ USD",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "fred: thiếu khóa FRED"
    ],
@@ -4618,7 +4617,7 @@
    "unit": "tỷ USD",
    "freq": "weekly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "fred: thiếu khóa FRED"
    ],
@@ -4645,7 +4644,7 @@
    "unit": "%",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "fred: thiếu khóa FRED"
    ],
@@ -4672,7 +4671,7 @@
    "unit": "điểm %",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "fred: thiếu khóa FRED"
    ],
@@ -4699,7 +4698,7 @@
    "unit": "điểm",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "fred: thiếu khóa FRED"
    ],
@@ -4726,27 +4725,23 @@
    "unit": "điểm",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
-   "asOf": "2026-12-30 13:47",
+   "asOf": "2026-12-31 00:08",
    "source": "Yahoo Finance (không chính thức)",
    "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 106.774,
+   "value": 106.992,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": -0.03,
-    "d30": 2.28
+    "d1": 0.0,
+    "d30": 2.17
    },
    "spark": [
-    [
-     "2026-08-27",
-     99.160004
-    ],
     [
      "2026-08-28",
      99.699997
@@ -5101,7 +5096,11 @@
     ],
     [
      "2026-12-30",
-     106.774
+     106.991997
+    ],
+    [
+     "2026-12-31",
+     106.992
     ]
    ]
   },
@@ -5112,27 +5111,23 @@
    "unit": "điểm",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
-   "asOf": "2026-12-30 04:15",
+   "asOf": "2026-12-31 00:03",
    "source": "Yahoo Finance (không chính thức)",
    "url": "https://finance.yahoo.com/quote/%5EVIX",
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 15.55,
+   "value": 16.39,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": -0.0,
-    "d30": -29.19
+    "d1": 0.0,
+    "d30": -14.9
    },
    "spark": [
-    [
-     "2026-08-31",
-     14.92
-    ],
     [
      "2026-09-01",
      16.34
@@ -5487,7 +5482,11 @@
     ],
     [
      "2026-12-30",
-     15.55
+     16.389999
+    ],
+    [
+     "2026-12-31",
+     16.39
     ]
    ]
   },
@@ -5498,27 +5497,23 @@
    "unit": "điểm",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
-   "asOf": "2026-12-30 04:36",
+   "asOf": "2026-12-31 00:18",
    "source": "Yahoo Finance (không chính thức)",
    "url": "https://finance.yahoo.com/quote/%5EGSPC",
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 7393.4,
+   "value": 7348.38,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
     "d1": 0.0,
-    "d30": 0.66
+    "d30": -0.75
    },
    "spark": [
-    [
-     "2026-08-27",
-     7730.990234
-    ],
     [
      "2026-08-28",
      7711.759766
@@ -5873,7 +5868,11 @@
     ],
     [
      "2026-12-30",
-     7393.4
+     7348.379883
+    ],
+    [
+     "2026-12-31",
+     7348.38
     ]
    ]
   },
@@ -5884,27 +5883,23 @@
    "unit": "USD/thùng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
-   "asOf": "2026-12-30 13:46",
+   "asOf": "2026-12-31 00:04",
    "source": "Yahoo Finance (không chính thức)",
    "url": "https://finance.yahoo.com/quote/BZ%3DF",
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 86.22,
+   "value": 84.94,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": -3.52,
-    "d30": -9.87
+    "d1": -0.0,
+    "d30": -10.39
    },
    "spark": [
-    [
-     "2026-08-27",
-     89.699997
-    ],
     [
      "2026-08-28",
      89.309998
@@ -6259,7 +6254,11 @@
     ],
     [
      "2026-12-30",
-     86.22
+     84.940002
+    ],
+    [
+     "2026-12-31",
+     84.94
     ]
    ]
   },
@@ -6270,7 +6269,7 @@
    "unit": "USD/thùng",
    "freq": "weekly",
    "display": false,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "fred: thiếu khóa FRED"
    ],
@@ -6297,27 +6296,23 @@
    "unit": "USD/oz",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
-   "asOf": "2026-12-30 13:47",
+   "asOf": "2026-12-31 00:04",
    "source": "Yahoo Finance (không chính thức)",
    "url": "https://finance.yahoo.com/quote/GC%3DF",
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 3578.0,
+   "value": 3529.5,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": 0.39,
-    "d30": -2.4
+    "d1": 0.0,
+    "d30": -2.71
    },
    "spark": [
-    [
-     "2026-08-27",
-     4664.0
-    ],
     [
      "2026-08-28",
      4529.899902
@@ -6672,7 +6667,11 @@
     ],
     [
      "2026-12-30",
-     3578.0
+     3529.5
+    ],
+    [
+     "2026-12-31",
+     3529.5
     ]
    ]
   },
@@ -6683,27 +6682,23 @@
    "unit": "JPY",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
-   "asOf": "2026-12-30 13:57",
+   "asOf": "2026-12-31 00:18",
    "source": "Yahoo Finance (không chính thức)",
    "url": "https://finance.yahoo.com/quote/JPY%3DX",
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 162.438,
+   "value": 162.425,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": -0.09,
-    "d30": 1.8
+    "d1": -0.0,
+    "d30": 1.76
    },
    "spark": [
-    [
-     "2026-08-31",
-     160.121994
-    ],
     [
      "2026-09-01",
      159.746994
@@ -7058,7 +7053,11 @@
     ],
     [
      "2026-12-30",
-     162.438
+     162.425003
+    ],
+    [
+     "2026-12-31",
+     162.425
     ]
    ]
   },
@@ -7069,27 +7068,23 @@
    "unit": "CNY",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
-   "asOf": "2026-12-30 13:57",
+   "asOf": "2026-12-31 00:12",
    "source": "Yahoo Finance (không chính thức)",
    "url": "https://finance.yahoo.com/quote/CNY%3DX",
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 6.6622,
+   "value": 6.6523,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": -0.64,
-    "d30": -0.03
+    "d1": 0.0,
+    "d30": -0.18
    },
    "spark": [
-    [
-     "2026-09-04",
-     6.719
-    ],
     [
      "2026-09-07",
      6.7108
@@ -7444,7 +7439,11 @@
     ],
     [
      "2026-12-30",
-     6.6622
+     6.6523
+    ],
+    [
+     "2026-12-31",
+     6.6523
     ]
    ]
   },
@@ -7455,27 +7454,23 @@
    "unit": "USD",
    "freq": "intraday",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
-   "asOf": "2026-12-30 13:56",
+   "asOf": "2026-12-31 00:17",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/coins/bitcoin",
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 48639.500317,
+   "value": 48690.256031,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": -0.71,
-    "d30": -18.88
+    "d1": 1.35,
+    "d30": -18.24
    },
    "spark": [
-    [
-     "2026-10-02",
-     84841.666344
-    ],
     [
      "2026-10-03",
      84506.46896
@@ -7830,13 +7825,17 @@
     ],
     [
      "2026-12-30",
-     48639.500317
+     48039.530129
+    ],
+    [
+     "2026-12-31",
+     48690.256031
     ]
    ],
    "crosscheck": {
     "with": "btc_alt",
-    "date": "2026-12-30",
-    "diffPct": 0.044,
+    "date": "2026-12-31",
+    "diffPct": 0.16,
     "ok": true
    }
   },
@@ -7847,27 +7846,23 @@
    "unit": "USD",
    "freq": "intraday",
    "display": false,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
-   "asOf": "2026-12-30 13:57",
+   "asOf": "2026-12-31 00:18",
    "source": "Yahoo Finance (không chính thức)",
    "url": "https://finance.yahoo.com/quote/BTC-USD",
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 48618.23,
+   "value": 48612.41,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": 1.2,
-    "d30": -18.34
+    "d1": -0.0,
+    "d30": -18.47
    },
    "spark": [
-    [
-     "2026-10-02",
-     84497.210938
-    ],
     [
      "2026-10-03",
      84763.578125
@@ -8218,11 +8213,15 @@
     ],
     [
      "2026-12-29",
-     48041.13
+     48033.078125
     ],
     [
      "2026-12-30",
-     48618.23
+     48612.410156
+    ],
+    [
+     "2026-12-31",
+     48612.41
     ]
    ]
   },
@@ -8233,27 +8232,23 @@
    "unit": "USD",
    "freq": "intraday",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
-   "asOf": "2026-12-30 13:56",
+   "asOf": "2026-12-31 00:17",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/coins/ethereum",
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 1570.754182,
+   "value": 1569.229773,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": -0.17,
-    "d30": -5.08
+    "d1": 2.12,
+    "d30": -5.68
    },
    "spark": [
-    [
-     "2026-10-02",
-     2705.295903
-    ],
     [
      "2026-10-03",
      2667.950442
@@ -8608,7 +8603,11 @@
     ],
     [
      "2026-12-30",
-     1570.754182
+     1536.578942
+    ],
+    [
+     "2026-12-31",
+     1569.229773
     ]
    ]
   },
@@ -8619,20 +8618,20 @@
    "unit": "%",
    "freq": "intraday",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
-   "asOf": "2026-12-30 13:48",
+   "asOf": "2026-12-31 00:10",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts",
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 54.252011,
+   "value": 54.279547,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "abs",
-    "d1": 0.1043,
+    "d1": 0.0275,
     "d30": null
    },
    "spark": [
@@ -8715,6 +8714,10 @@
     [
      "2026-12-30",
      54.252011
+    ],
+    [
+     "2026-12-31",
+     54.279547
     ]
    ]
   },
@@ -8725,20 +8728,20 @@
    "unit": "tỷ USD",
    "freq": "intraday",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
-   "asOf": "2026-12-30 13:48",
+   "asOf": "2026-12-31 00:10",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts",
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 1804.141273,
+   "value": 1801.967247,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": 0.97,
+    "d1": -0.12,
     "d30": null
    },
    "spark": [
@@ -8821,6 +8824,10 @@
     [
      "2026-12-30",
      1804.141273
+    ],
+    [
+     "2026-12-31",
+     1801.967247
     ]
    ]
   },
@@ -8831,20 +8838,20 @@
    "unit": "tỷ USD",
    "freq": "intraday",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
-   "asOf": "2026-12-30",
+   "asOf": "2026-12-31",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/categories/stablecoins",
    "note": "USDT + USDC",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 238.341102,
+   "value": 238.37379,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": -0.05,
+    "d1": 0.01,
     "d30": null
    },
    "spark": [
@@ -8927,6 +8934,10 @@
     [
      "2026-12-30",
      238.341102
+    ],
+    [
+     "2026-12-31",
+     238.37379
     ]
    ]
   },
@@ -8937,24 +8948,24 @@
    "unit": "%",
    "freq": "intraday",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "funding: HTTP 451"
    ],
-   "asOf": "2026-12-30 15:00",
+   "asOf": "2026-12-31 07:00",
    "source": "Okx",
    "url": "https://www.okx.com/trade-market/funding/swap",
    "note": "",
    "method": "auto",
    "fallbackUsed": true,
-   "value": 0.004662,
+   "value": 0.003649,
    "status": "ok",
    "reasons": [
     "đang dùng nguồn dự phòng"
    ],
    "chg": {
     "type": "abs",
-    "d1": -0.0008,
+    "d1": -0.001,
     "d30": null
    },
    "spark": [
@@ -9037,6 +9048,10 @@
     [
      "2026-12-30",
      0.004662
+    ],
+    [
+     "2026-12-31",
+     0.003649
     ]
    ]
   },
@@ -9047,7 +9062,7 @@
    "unit": "BTC",
    "freq": "intraday",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "binance_oi: HTTP 451",
     "bybit_oi: HTTP 403"
@@ -9080,7 +9095,7 @@
    "unit": "điểm",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-30",
    "source": "alternative.me",
@@ -9466,12 +9481,12 @@
    "unit": "triệu USD",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-29",
    "source": "Farside Investors (không chính thức)",
    "url": "https://farside.co.uk/btc/",
-   "note": "",
+   "note": "Ngày 2026-12-30 còn 12 quỹ chưa báo, tạm tính +0.0 triệu USD (chưa dùng)",
    "method": "auto",
    "fallbackUsed": false,
    "value": -12.7,
@@ -9852,7 +9867,7 @@
    "unit": "triệu USD",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "method": "derived",
    "derivedFrom": [
     "btc_etf_flow"
@@ -10239,7 +10254,7 @@
    "unit": "triệu USD",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "method": "derived",
    "derivedFrom": [
     "btc_etf_flow"
@@ -10626,7 +10641,7 @@
    "unit": "điểm",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-30",
    "source": "VNDirect – dữ liệu sàn HOSE (không chính thức)",
@@ -10634,13 +10649,13 @@
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 1570.55,
+   "value": 1574.46,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": -0.07,
-    "d30": -4.97
+    "d1": 0.18,
+    "d30": -4.73
    },
    "spark": [
     [
@@ -11001,13 +11016,13 @@
     ],
     [
      "2026-12-30",
-     1570.55
+     1574.46
     ]
    ],
    "crosscheck": {
     "with": "vnindex_alt",
     "date": "2026-12-30",
-    "diffPct": 0.094,
+    "diffPct": 0.0,
     "ok": true
    }
   },
@@ -11018,7 +11033,7 @@
    "unit": "điểm",
    "freq": "daily",
    "display": false,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-30",
    "source": "Vietcap (không chính thức)",
@@ -11026,13 +11041,13 @@
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 1572.03,
+   "value": 1574.46,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": 0.02,
-    "d30": -4.88
+    "d1": 0.18,
+    "d30": -4.73
    },
    "spark": [
     [
@@ -11393,7 +11408,7 @@
     ],
     [
      "2026-12-30",
-     1572.03
+     1574.46
     ]
    ]
   },
@@ -11404,7 +11419,7 @@
    "unit": "tỷ đồng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-30",
    "source": "VNDirect – dữ liệu sàn HOSE (không chính thức)",
@@ -11412,13 +11427,13 @@
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 6127.685301,
+   "value": 10436.841076,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": -56.94,
-    "d30": -43.11
+    "d1": -26.67,
+    "d30": -3.11
    },
    "spark": [
     [
@@ -11779,7 +11794,7 @@
     ],
     [
      "2026-12-30",
-     6127.685301
+     10436.841076
     ]
    ]
   },
@@ -11790,7 +11805,7 @@
    "unit": "tỷ đồng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "method": "derived",
    "derivedFrom": [
     "hose_value"
@@ -11799,13 +11814,13 @@
    "source": "Tính từ: Giá trị giao dịch HOSE (không chính thức)",
    "url": null,
    "asOf": "2026-12-30",
-   "value": 13367.3816,
+   "value": 13582.8394,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": -2.76,
-    "d30": -11.2
+    "d1": -1.2,
+    "d30": -9.76
    },
    "spark": [
     [
@@ -12166,7 +12181,7 @@
     ],
     [
      "2026-12-30",
-     13367.3816
+     13582.8394
     ]
    ]
   },
@@ -12177,7 +12192,7 @@
    "unit": "tỷ đồng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-30",
    "source": "VNDirect – giao dịch khối ngoại (không chính thức)",
@@ -12185,13 +12200,13 @@
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 119.26272,
+   "value": 236.770748,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "abs",
-    "d1": -437.3272,
-    "d30": 749.7603
+    "d1": -319.8192,
+    "d30": 867.2683
    },
    "spark": [
     [
@@ -12552,7 +12567,7 @@
     ],
     [
      "2026-12-30",
-     119.26272
+     236.770748
     ]
    ]
   },
@@ -12563,7 +12578,7 @@
    "unit": "tỷ đồng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "method": "derived",
    "derivedFrom": [
     "foreign_net"
@@ -12572,13 +12587,13 @@
    "source": "Tính từ: Khối ngoại mua/bán ròng HOSE (không chính thức)",
    "url": null,
    "asOf": "2026-12-30",
-   "value": -4756.1178,
+   "value": -4638.6098,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "abs",
-    "d1": 1629.8164,
-    "d30": 6589.1948
+    "d1": 1747.3244,
+    "d30": 6706.7028
    },
    "spark": [
     [
@@ -12939,7 +12954,7 @@
     ],
     [
      "2026-12-30",
-     -4756.1178
+     -4638.6098
     ]
    ]
   },
@@ -12950,21 +12965,21 @@
    "unit": "VND",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
-   "asOf": "2026-12-30",
+   "asOf": "2026-12-31",
    "source": "Vietcombank",
    "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 26190.0,
+   "value": 26140.0,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": 0.15,
-    "d30": 0.61
+    "d1": -0.19,
+    "d30": -0.11
    },
    "spark": [
     [
@@ -13134,6 +13149,10 @@
     [
      "2026-12-30",
      26190.0
+    ],
+    [
+     "2026-12-31",
+     26140.0
     ]
    ]
   },
@@ -13144,21 +13163,21 @@
    "unit": "VND",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
-   "asOf": "2026-12-30",
+   "asOf": "2026-12-31",
    "source": "Vietcombank",
    "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 25810.0,
+   "value": 25760.0,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": 0.16,
-    "d30": 0.62
+    "d1": -0.19,
+    "d30": -0.12
    },
    "spark": [
     [
@@ -13328,6 +13347,10 @@
     [
      "2026-12-30",
      25810.0
+    ],
+    [
+     "2026-12-31",
+     25760.0
     ]
    ]
   },
@@ -13338,7 +13361,7 @@
    "unit": "VND",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-30",
    "source": "Ngân hàng Nhà nước Việt Nam",
@@ -13432,7 +13455,7 @@
    "unit": "triệu đồng/lượng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "sjc: HTTP 403"
    ],
@@ -13464,7 +13487,7 @@
    "unit": "triệu đồng/lượng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "sjc: HTTP 403"
    ],
@@ -13496,7 +13519,7 @@
    "unit": "triệu đồng/lượng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "method": "derived",
    "derivedFrom": [
     "gold",
@@ -13505,14 +13528,14 @@
    "errors": [],
    "source": "Tính từ: Vàng thế giới, USD/VND – Vietcombank bán ra (không chính thức)",
    "url": null,
-   "asOf": "2026-12-30",
-   "value": 112.979,
+   "asOf": "2026-12-31",
+   "value": 111.235,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": 0.54,
-    "d30": -1.79
+    "d1": -0.19,
+    "d30": -2.82
    },
    "spark": [
     [
@@ -13661,7 +13684,11 @@
     ],
     [
      "2026-12-30",
-     112.979
+     111.447
+    ],
+    [
+     "2026-12-31",
+     111.235
     ]
    ]
   },
@@ -13672,7 +13699,7 @@
    "unit": "triệu đồng/lượng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "method": "derived",
    "derivedFrom": [
     "sjc_sell",
@@ -13685,7 +13712,7 @@
    "value": 16.818,
    "status": "stale",
    "reasons": [
-    "số liệu cũ 19 ngày (ngưỡng 5 ngày)",
+    "số liệu cũ 20 ngày (ngưỡng 5 ngày)",
     "số đầu vào đang lỗi"
    ],
    "chg": {
@@ -13707,7 +13734,7 @@
    "unit": "%",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-11-30",
    "source": "Cục Thống kê (Bộ Tài chính)",
@@ -13737,7 +13764,7 @@
    "unit": "%",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-11-30",
    "source": "Cục Thống kê (Bộ Tài chính)",
@@ -13767,7 +13794,7 @@
    "unit": "%",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-11-30",
    "source": "Cục Thống kê (Bộ Tài chính)",
@@ -13797,7 +13824,7 @@
    "unit": "%",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-11-30",
    "source": "Cục Thống kê (Bộ Tài chính)",
@@ -13827,7 +13854,7 @@
    "unit": "tỷ USD",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-11-30",
    "source": "Cục Thống kê (Bộ Tài chính)",
@@ -13857,7 +13884,7 @@
    "unit": "%",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-11-30",
    "source": "Cục Thống kê (Bộ Tài chính)",
@@ -13887,7 +13914,7 @@
    "unit": "tỷ USD",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-11-30",
    "source": "Cục Thống kê (Bộ Tài chính)",
@@ -13917,7 +13944,7 @@
    "unit": "tỷ USD",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-11-30",
    "source": "Cục Thống kê (Bộ Tài chính)",
@@ -13947,7 +13974,7 @@
    "unit": "%",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-11-30",
    "source": "Cục Thống kê (Bộ Tài chính)",
@@ -13977,7 +14004,7 @@
    "unit": "nghìn tỷ đồng",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-11-30",
    "source": "Cục Thống kê (Bộ Tài chính)",
@@ -14007,7 +14034,7 @@
    "unit": "%",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-11-30",
    "source": "Cục Thống kê (Bộ Tài chính)",
@@ -14037,7 +14064,7 @@
    "unit": "%",
    "freq": "quarterly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "manual: chưa nhập tay"
    ],
@@ -14064,7 +14091,7 @@
    "unit": "%",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "manual: chưa nhập tay"
    ],
@@ -14091,7 +14118,7 @@
    "unit": "tỷ USD",
    "freq": "quarterly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "manual: chưa nhập tay"
    ],
@@ -14118,7 +14145,7 @@
    "unit": "%",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "manual: chưa nhập tay"
    ],
@@ -14145,7 +14172,7 @@
    "unit": "%",
    "freq": "weekly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "manual: chưa nhập tay"
    ],
@@ -14172,7 +14199,7 @@
    "unit": "%",
    "freq": "event",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-09",
    "source": "VIR – World Bank nâng dự báo GDP Việt Nam 2026 (nhập tay, không chính thức)",
@@ -14202,7 +14229,7 @@
    "unit": "lần",
    "freq": "event",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-09",
    "source": "Central Banking – dot plot FOMC 9/12/2026 (nhập tay, không chính thức)",
@@ -14232,7 +14259,7 @@
    "unit": "%",
    "freq": "event",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-11",
    "source": "investinglive (dẫn Kyodo) (nhập tay, không chính thức)",
@@ -14262,7 +14289,7 @@
    "unit": "điểm",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-30",
    "source": "VNDirect – dữ liệu sàn HOSE (không chính thức)",
@@ -14270,13 +14297,13 @@
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 3047.83,
+   "value": 3063.87,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": -0.17,
-    "d30": -0.16
+    "d1": 0.35,
+    "d30": 0.37
    },
    "spark": [
     [
@@ -14637,7 +14664,7 @@
     ],
     [
      "2026-12-30",
-     3047.83
+     3063.87
     ]
    ]
   },
@@ -14648,7 +14675,7 @@
    "unit": "điểm %",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "method": "derived",
    "derivedFrom": [
     "vnreal",
@@ -14658,13 +14685,13 @@
    "source": "Tính từ: Chỉ số ngành BĐS (VNREAL), VN-Index (không chính thức)",
    "url": null,
    "asOf": "2026-12-30",
-   "value": 4.8116,
+   "value": 5.1005,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "abs",
-    "d1": 1.3876,
-    "d30": 4.2924
+    "d1": 1.6765,
+    "d30": 4.5813
    },
    "spark": [
     [
@@ -15025,7 +15052,7 @@
     ],
     [
      "2026-12-30",
-     4.8116
+     5.1005
     ]
    ]
   },
@@ -15036,7 +15063,7 @@
    "unit": "nghìn đồng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-30",
    "source": "VNDirect – dữ liệu sàn (không chính thức)",
@@ -15044,13 +15071,13 @@
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 48.1,
+   "value": 48.6,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": 0.21,
-    "d30": -17.35
+    "d1": 1.25,
+    "d30": -16.49
    },
    "spark": [
     [
@@ -15411,7 +15438,7 @@
     ],
     [
      "2026-12-30",
-     48.1
+     48.6
     ]
    ]
   },
@@ -15422,7 +15449,7 @@
    "unit": "nghìn đồng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-30",
    "source": "VNDirect – dữ liệu sàn (không chính thức)",
@@ -15430,13 +15457,13 @@
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 244.3,
+   "value": 245.0,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": 0.12,
-    "d30": 6.22
+    "d1": 0.41,
+    "d30": 6.52
    },
    "spark": [
     [
@@ -15797,7 +15824,7 @@
     ],
     [
      "2026-12-30",
-     244.3
+     245.0
     ]
    ]
   },
@@ -15808,7 +15835,7 @@
    "unit": "nghìn đồng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-30",
    "source": "VNDirect – dữ liệu sàn (không chính thức)",
@@ -15816,13 +15843,13 @@
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 8.45,
+   "value": 8.6,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": -2.87,
-    "d30": -14.56
+    "d1": -1.15,
+    "d30": -13.04
    },
    "spark": [
     [
@@ -16183,7 +16210,7 @@
     ],
     [
      "2026-12-30",
-     8.45
+     8.6
     ]
    ]
   },
@@ -16194,7 +16221,7 @@
    "unit": "nghìn đồng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-30",
    "source": "VNDirect – dữ liệu sàn (không chính thức)",
@@ -16202,13 +16229,13 @@
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 11.9,
+   "value": 12.0,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": -2.06,
-    "d30": -15.0
+    "d1": -1.23,
+    "d30": -14.29
    },
    "spark": [
     [
@@ -16569,7 +16596,7 @@
     ],
     [
      "2026-12-30",
-     11.9
+     12.0
     ]
    ]
   },
@@ -16580,7 +16607,7 @@
    "unit": "nghìn đồng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-30",
    "source": "VNDirect – dữ liệu sàn (không chính thức)",
@@ -16966,7 +16993,7 @@
    "unit": "nghìn đồng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-30",
    "source": "VNDirect – dữ liệu sàn (không chính thức)",
@@ -16974,13 +17001,13 @@
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 16.6,
+   "value": 16.75,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": -2.35,
-    "d30": -24.89
+    "d1": -1.47,
+    "d30": -24.21
    },
    "spark": [
     [
@@ -17341,7 +17368,7 @@
     ],
     [
      "2026-12-30",
-     16.6
+     16.75
     ]
    ]
   },
@@ -17352,7 +17379,7 @@
    "unit": "nghìn đồng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-30",
    "source": "VNDirect – dữ liệu sàn (không chính thức)",
@@ -17360,13 +17387,13 @@
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 8.85,
+   "value": 9.0,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": -1.67,
-    "d30": -18.81
+    "d1": 0.0,
+    "d30": -17.43
    },
    "spark": [
     [
@@ -17727,7 +17754,7 @@
     ],
     [
      "2026-12-30",
-     8.85
+     9.0
     ]
    ]
   },
@@ -17738,7 +17765,7 @@
    "unit": "nghìn đồng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-30",
    "source": "VNDirect – dữ liệu sàn (không chính thức)",
@@ -17746,13 +17773,13 @@
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 7.7,
+   "value": 7.73,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": -0.26,
-    "d30": -17.74
+    "d1": 0.13,
+    "d30": -17.41
    },
    "spark": [
     [
@@ -18113,7 +18140,7 @@
     ],
     [
      "2026-12-30",
-     7.7
+     7.73
     ]
    ]
   },
@@ -18124,7 +18151,7 @@
    "unit": "nghìn đồng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-30",
    "source": "VNDirect – dữ liệu sàn (không chính thức)",
@@ -18132,13 +18159,13 @@
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 25.65,
+   "value": 25.7,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": -0.19,
-    "d30": -1.91
+    "d1": 0.0,
+    "d30": -1.72
    },
    "spark": [
     [
@@ -18499,7 +18526,7 @@
     ],
     [
      "2026-12-30",
-     25.65
+     25.7
     ]
    ]
   },
@@ -18510,7 +18537,7 @@
    "unit": "nghìn đồng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-30",
    "source": "VNDirect – dữ liệu sàn (không chính thức)",
@@ -18518,13 +18545,13 @@
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 34.1,
+   "value": 34.4,
    "status": "ok",
    "reasons": [],
    "chg": {
     "type": "pct",
-    "d1": 0.29,
-    "d30": -3.4
+    "d1": 1.18,
+    "d30": -2.55
    },
    "spark": [
     [
@@ -18885,7 +18912,7 @@
     ],
     [
      "2026-12-30",
-     34.1
+     34.4
     ]
    ]
   },
@@ -18896,7 +18923,7 @@
    "unit": "nghìn đồng",
    "freq": "daily",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [],
    "asOf": "2026-12-30",
    "source": "VNDirect – dữ liệu sàn (không chính thức)",
@@ -18904,15 +18931,15 @@
    "note": "",
    "method": "auto",
    "fallbackUsed": false,
-   "value": 23.35,
-   "status": "suspect",
+   "value": 23.2,
+   "status": "ok",
    "reasons": [
-    "nhảy 11.89% so với kỳ trước (ngưỡng 8%), cần xác minh"
+    "biến động lớn 12.45% so với kỳ trước, đã xác nhận qua 2 lần lấy"
    ],
    "chg": {
     "type": "pct",
-    "d1": -11.89,
-    "d30": -32.12
+    "d1": -12.45,
+    "d30": -32.56
    },
    "spark": [
     [
@@ -19273,7 +19300,7 @@
     ],
     [
      "2026-12-30",
-     23.35
+     23.2
     ]
    ]
   },
@@ -19284,7 +19311,7 @@
    "unit": "%",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "manual: chưa nhập tay"
    ],
@@ -19311,7 +19338,7 @@
    "unit": "%",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "manual: chưa nhập tay"
    ],
@@ -19338,7 +19365,7 @@
    "unit": "%",
    "freq": "quarterly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "manual: chưa nhập tay"
    ],
@@ -19365,7 +19392,7 @@
    "unit": "nghìn tỷ đồng",
    "freq": "monthly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "manual: chưa nhập tay"
    ],
@@ -19392,7 +19419,7 @@
    "unit": "căn",
    "freq": "quarterly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "manual: chưa nhập tay"
    ],
@@ -19419,7 +19446,7 @@
    "unit": "%",
    "freq": "quarterly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "manual: chưa nhập tay"
    ],
@@ -19446,7 +19473,7 @@
    "unit": "triệu đồng/m²",
    "freq": "quarterly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "manual: chưa nhập tay"
    ],
@@ -19473,7 +19500,7 @@
    "unit": "căn",
    "freq": "quarterly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "manual: chưa nhập tay"
    ],
@@ -19500,7 +19527,7 @@
    "unit": "%",
    "freq": "quarterly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "manual: chưa nhập tay"
    ],
@@ -19527,7 +19554,7 @@
    "unit": "triệu đồng/m²",
    "freq": "quarterly",
    "display": true,
-   "fetchedAt": "2026-12-30 13:57",
+   "fetchedAt": "2026-12-31 00:18",
    "errors": [
     "manual: chưa nhập tay"
    ],
