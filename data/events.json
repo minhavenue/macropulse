@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31 23:37",
+ "generatedAt": "2027-01-01 14:26",
  "events": [
   {
    "date": "2027-01-06",
@@ -32,6 +32,26 @@
    "note": ""
   },
   {
+   "date": "2027-01-28",
+   "title": "Mỹ công bố GDP – GDP (Advance Estimate), 4th Quarter and Year 2026",
+   "region": "global",
+   "impact": "medium",
+   "source": "Cục Phân tích Kinh tế Mỹ (BEA)",
+   "url": "https://www.bea.gov/news/schedule",
+   "method": "Đọc từ lịch chính thức",
+   "note": ""
+  },
+  {
+   "date": "2027-01-28",
+   "title": "Mỹ công bố PCE (thước đo lạm phát Fed theo dõi) – Personal Income and Outlays, December 2026",
+   "region": "global",
+   "impact": "high",
+   "source": "Cục Phân tích Kinh tế Mỹ (BEA)",
+   "url": "https://www.bea.gov/news/schedule",
+   "method": "Đọc từ lịch chính thức",
+   "note": ""
+  },
+  {
    "date": "2027-02-06",
    "title": "Việt Nam công bố số liệu kinh tế – xã hội tháng 1",
    "region": "vietnam",
@@ -40,6 +60,26 @@
    "url": "https://www.nso.gov.vn/bao-cao-tinh-hinh-kinh-te-xa-hoi-hang-thang/",
    "method": "Ước tính theo lịch công bố định kỳ ngày 6 hằng tháng",
    "note": "Ngày thực tế có thể lệch nếu trùng ngày nghỉ"
+  },
+  {
+   "date": "2027-02-25",
+   "title": "Mỹ công bố GDP – GDP (Second Estimate), 4th Quarter and Year 2026",
+   "region": "global",
+   "impact": "medium",
+   "source": "Cục Phân tích Kinh tế Mỹ (BEA)",
+   "url": "https://www.bea.gov/news/schedule",
+   "method": "Đọc từ lịch chính thức",
+   "note": ""
+  },
+  {
+   "date": "2027-02-25",
+   "title": "Mỹ công bố PCE (thước đo lạm phát Fed theo dõi) – Personal Income and Outlays, January 2027",
+   "region": "global",
+   "impact": "high",
+   "source": "Cục Phân tích Kinh tế Mỹ (BEA)",
+   "url": "https://www.bea.gov/news/schedule",
+   "method": "Đọc từ lịch chính thức",
+   "note": ""
   },
   {
    "date": "2027-03-06",
@@ -72,6 +112,36 @@
    "note": "Ảnh hưởng tới carry trade đồng yên"
   },
   {
+   "date": "2027-03-31",
+   "title": "Mỹ công bố GDP – GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 4th Quarter and Year 2026",
+   "region": "global",
+   "impact": "medium",
+   "source": "Cục Phân tích Kinh tế Mỹ (BEA)",
+   "url": "https://www.bea.gov/news/schedule",
+   "method": "Đọc từ lịch chính thức",
+   "note": ""
+  },
+  {
+   "date": "2027-03-31",
+   "title": "Mỹ công bố PCE (thước đo lạm phát Fed theo dõi) – Personal Income and Outlays, February 2027",
+   "region": "global",
+   "impact": "high",
+   "source": "Cục Phân tích Kinh tế Mỹ (BEA)",
+   "url": "https://www.bea.gov/news/schedule",
+   "method": "Đọc từ lịch chính thức",
+   "note": ""
+  },
+  {
+   "date": "2027-04-06",
+   "title": "Việt Nam công bố số liệu kinh tế – xã hội tháng 3 + GDP quý",
+   "region": "vietnam",
+   "impact": "high",
+   "source": "Cục Thống kê (Bộ Tài chính)",
+   "url": "https://www.nso.gov.vn/bao-cao-tinh-hinh-kinh-te-xa-hoi-hang-thang/",
+   "method": "Ước tính theo lịch công bố định kỳ ngày 6 hằng tháng",
+   "note": "Ngày thực tế có thể lệch nếu trùng ngày nghỉ"
+  },
+  {
    "date": "2027-04-28",
    "title": "BOJ (Nhật) công bố chính sách tiền tệ + báo cáo triển vọng",
    "region": "global",
@@ -88,6 +158,46 @@
    "impact": "high",
    "source": "Cục Dự trữ Liên bang Mỹ (Fed)",
    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "method": "Đọc từ lịch chính thức",
+   "note": ""
+  },
+  {
+   "date": "2027-04-29",
+   "title": "Mỹ công bố GDP – GDP (Advance Estimate), 1st Quarter 2027",
+   "region": "global",
+   "impact": "medium",
+   "source": "Cục Phân tích Kinh tế Mỹ (BEA)",
+   "url": "https://www.bea.gov/news/schedule",
+   "method": "Đọc từ lịch chính thức",
+   "note": ""
+  },
+  {
+   "date": "2027-04-29",
+   "title": "Mỹ công bố PCE (thước đo lạm phát Fed theo dõi) – Personal Income and Outlays, March 2027",
+   "region": "global",
+   "impact": "high",
+   "source": "Cục Phân tích Kinh tế Mỹ (BEA)",
+   "url": "https://www.bea.gov/news/schedule",
+   "method": "Đọc từ lịch chính thức",
+   "note": ""
+  },
+  {
+   "date": "2027-05-27",
+   "title": "Mỹ công bố GDP – GDP (Second Estimate) and Corporate Profits, 1st Quarter 2027",
+   "region": "global",
+   "impact": "medium",
+   "source": "Cục Phân tích Kinh tế Mỹ (BEA)",
+   "url": "https://www.bea.gov/news/schedule",
+   "method": "Đọc từ lịch chính thức",
+   "note": ""
+  },
+  {
+   "date": "2027-05-27",
+   "title": "Mỹ công bố PCE (thước đo lạm phát Fed theo dõi) – Personal Income and Outlays, April 2027",
+   "region": "global",
+   "impact": "high",
+   "source": "Cục Phân tích Kinh tế Mỹ (BEA)",
+   "url": "https://www.bea.gov/news/schedule",
    "method": "Đọc từ lịch chính thức",
    "note": ""
   },
@@ -110,6 +220,26 @@
    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
    "method": "Đọc từ lịch chính thức",
    "note": "Ảnh hưởng tới carry trade đồng yên"
+  },
+  {
+   "date": "2027-06-25",
+   "title": "Mỹ công bố GDP – GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 1st Quarter 2027",
+   "region": "global",
+   "impact": "medium",
+   "source": "Cục Phân tích Kinh tế Mỹ (BEA)",
+   "url": "https://www.bea.gov/news/schedule",
+   "method": "Đọc từ lịch chính thức",
+   "note": ""
+  },
+  {
+   "date": "2027-06-25",
+   "title": "Mỹ công bố PCE (thước đo lạm phát Fed theo dõi) – Personal Income and Outlays, May 2027",
+   "region": "global",
+   "impact": "high",
+   "source": "Cục Phân tích Kinh tế Mỹ (BEA)",
+   "url": "https://www.bea.gov/news/schedule",
+   "method": "Đọc từ lịch chính thức",
+   "note": ""
   }
  ],
  "errors": [
