@@ -1195,5 +1195,36 @@
    "sjc_sell": "sjc: HTTP 403",
    "sjc_buy": "sjc: HTTP 403"
   }
+ },
+ {
+  "at": "2027-01-02 13:55",
+  "seconds": 6.1,
+  "text": "54/71 nguồn tự động OK",
+  "byStatus": {
+   "ok": 60,
+   "error": 17,
+   "stale": 3,
+   "missing": 15,
+   "manual": 3
+  },
+  "failed": {
+   "us2y": "fred: thiếu khóa FRED",
+   "us10y": "fred: thiếu khóa FRED",
+   "us30y": "fred: thiếu khóa FRED",
+   "real10y": "fred: thiếu khóa FRED",
+   "us_pce_yoy": "fred: thiếu khóa FRED",
+   "us_core_pce_yoy": "fred: thiếu khóa FRED",
+   "us_gdp_qoq_saar": "fred: thiếu khóa FRED",
+   "fed_balance_sheet": "fred: thiếu khóa FRED",
+   "rrp": "fred: thiếu khóa FRED",
+   "tga": "fred: thiếu khóa FRED",
+   "m2_yoy": "fred: thiếu khóa FRED",
+   "hy_spread": "fred: thiếu khóa FRED",
+   "broad_dollar": "fred: thiếu khóa FRED",
+   "brent_eia": "fred: thiếu khóa FRED",
+   "btc_oi": "bybit_oi: HTTP 403",
+   "sjc_sell": "sjc: HTTP 403",
+   "sjc_buy": "sjc: HTTP 403"
+  }
  }
 ]
